@@ -1,0 +1,1646 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>얼룩말영어학원 수현T | ZEBRA THINK ARCADE 6종 통합팩 (72미션 확장판)</title>
+<style>
+  :root {
+    --navy: #1e3a5f;
+    --navy-dark: #132640;
+    --ice: #f3f6fa;
+    --surface: #ffffff;
+    --surface-2: #f8fafc;
+    --border: #d9e2ec;
+    --text: #102a43;
+    --text-sub: #486581;
+    --text-muted: #627d98;
+    --accent: #2563eb;
+    --accent-soft: #eff6ff;
+    --violet: #7c3aed;
+    --violet-soft: #f5f3ff;
+    --emerald: #059669;
+    --emerald-soft: #ecfdf5;
+    --amber: #d97706;
+    --amber-soft: #fffbeb;
+    --rose: #e11d48;
+    --rose-soft: #fff1f2;
+    --teal: #0f766e;
+    --teal-soft: #f0fdfa;
+    --shadow-sm: 0 2px 10px rgba(16, 42, 67, 0.06);
+    --shadow-md: 0 10px 28px rgba(16, 42, 67, 0.11);
+    --radius: 16px;
+  }
+  [data-theme="dark"] {
+    --navy: #3b82f6;
+    --navy-dark: #091322;
+    --ice: #0b1320;
+    --surface: #131f33;
+    --surface-2: #1b2b45;
+    --border: #273c5c;
+    --text: #f0f4f8;
+    --text-sub: #bcccdc;
+    --text-muted: #829ab1;
+    --accent: #60a5fa;
+    --accent-soft: rgba(96,165,250,0.16);
+    --violet: #a78bfa;
+    --violet-soft: rgba(167,139,250,0.16);
+    --emerald: #34d399;
+    --emerald-soft: rgba(52,211,153,0.15);
+    --amber: #fbbf24;
+    --amber-soft: rgba(251,191,36,0.15);
+    --rose: #fb7185;
+    --rose-soft: rgba(251,113,133,0.16);
+    --teal: #2dd4bf;
+    --teal-soft: rgba(45,212,191,0.14);
+    --shadow-sm: 0 2px 10px rgba(0,0,0,0.35);
+    --shadow-md: 0 10px 28px rgba(0,0,0,0.5);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif;
+    background: var(--ice);
+    color: var(--text);
+    line-height: 1.58;
+    min-height: 100vh;
+    transition: background 0.2s, color 0.2s;
+  }
+
+  /* 얼룩말 v2.1 5px 대각선 스트라이프 */
+  .zebra-stripe {
+    height: 6px;
+    width: 100%;
+    background: repeating-linear-gradient(-45deg, #1e3a5f 0px, #1e3a5f 5px, #ffffff 5px, #ffffff 10px);
+    position: sticky;
+    top: 0;
+    z-index: 80;
+  }
+  [data-theme="dark"] .zebra-stripe {
+    background: repeating-linear-gradient(-45deg, #3b82f6 0px, #3b82f6 5px, #0b1320 5px, #0b1320 10px);
+  }
+
+  header {
+    background: var(--surface);
+    border-bottom: 1px solid var(--border);
+    position: sticky;
+    top: 6px;
+    z-index: 70;
+    box-shadow: var(--shadow-sm);
+  }
+  .header-inner {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 12px 16px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    cursor: pointer;
+  }
+  .brand-logo {
+    width: 42px;
+    height: 42px;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #1e3a5f, #6d28d9);
+    color: #fff;
+    display: grid;
+    place-items: center;
+    font-size: 21px;
+    box-shadow: 0 4px 12px rgba(30,58,95,0.28);
+    flex-shrink: 0;
+  }
+  .brand h1 {
+    font-size: 1.08rem;
+    font-weight: 900;
+    letter-spacing: -0.02em;
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    flex-wrap: wrap;
+  }
+  .brand p { font-size: 0.76rem; color: var(--text-muted); }
+  .pill {
+    font-size: 0.7rem;
+    font-weight: 800;
+    padding: 2px 8px;
+    border-radius: 999px;
+    background: var(--violet-soft);
+    color: var(--violet);
+  }
+
+  .top-actions { display: flex; flex-wrap: wrap; gap: 7px; align-items: center; }
+
+  .btn {
+    border: 1px solid var(--border);
+    background: var(--surface-2);
+    color: var(--text);
+    padding: 7px 13px;
+    border-radius: 10px;
+    font-size: 0.82rem;
+    font-weight: 700;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    transition: all 0.15s ease;
+    white-space: nowrap;
+  }
+  .btn:hover:not(:disabled) { transform: translateY(-1px); border-color: var(--accent); color: var(--accent); }
+  .btn:disabled { opacity: 0.45; cursor: not-allowed; }
+  .btn-primary { background: #1e3a5f; color: #fff; border-color: #1e3a5f; }
+  .btn-primary:hover:not(:disabled) { background: #2c5282; color: #fff; border-color: #2c5282; }
+  [data-theme="dark"] .btn-primary { background: #2563eb; border-color: #2563eb; }
+  .btn-violet { background: var(--violet); color: #fff; border-color: var(--violet); }
+  .btn-violet:hover:not(:disabled) { opacity: 0.92; color: #fff; }
+  .btn-emerald { background: var(--emerald); color: #fff; border-color: var(--emerald); }
+  .btn-emerald:hover:not(:disabled) { opacity: 0.92; color: #fff; }
+  .btn-amber { background: var(--amber); color: #fff; border-color: var(--amber); }
+  .btn-amber:hover:not(:disabled) { opacity: 0.92; color: #fff; }
+  .btn-danger { background: var(--rose-soft); color: var(--rose); border-color: rgba(225,29,72,0.35); }
+  .btn-danger:hover:not(:disabled) { background: var(--rose); color: #fff; }
+  .btn-sm { padding: 5px 10px; font-size: 0.76rem; border-radius: 8px; }
+
+  /* 5종 게임 탭 네비게이션 */
+  .game-nav {
+    background: var(--surface-2);
+    border-bottom: 1px solid var(--border);
+    overflow-x: auto;
+  }
+  .game-nav-inner {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 8px 16px;
+    display: flex;
+    gap: 8px;
+  }
+  .nav-tab {
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--text-sub);
+    padding: 7px 12px;
+    border-radius: 999px;
+    font-size: 0.8rem;
+    font-weight: 800;
+    cursor: pointer;
+    white-space: nowrap;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    transition: all 0.15s;
+  }
+  .nav-tab:hover { border-color: var(--accent); color: var(--accent); }
+  .nav-tab.active { background: #1e3a5f; color: #fff; border-color: #1e3a5f; }
+  [data-theme="dark"] .nav-tab.active { background: #3b82f6; border-color: #3b82f6; }
+  .nav-count {
+    font-size: 0.68rem;
+    padding: 1px 6px;
+    border-radius: 999px;
+    background: rgba(128,128,128,0.16);
+  }
+  .nav-tab.active .nav-count { background: rgba(255,255,255,0.25); color: #fff; }
+
+  main {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 20px 16px 64px;
+  }
+
+  /* 허브 대시보드 */
+  .hero-stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 13px;
+    margin-bottom: 20px;
+  }
+  .stat-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 15px 16px;
+    box-shadow: var(--shadow-sm);
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+  }
+  .stat-top { display: flex; justify-content: space-between; font-size: 0.78rem; font-weight: 700; color: var(--text-muted); }
+  .stat-num { font-size: 1.4rem; font-weight: 900; letter-spacing: -0.02em; }
+  .bar-track { height: 8px; background: var(--surface-2); border: 1px solid var(--border); border-radius: 999px; overflow: hidden; }
+  .bar-fill { height: 100%; border-radius: 999px; transition: width 0.35s ease; }
+
+  .hub-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+  }
+  .hub-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 18px;
+    box-shadow: var(--shadow-sm);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 12px;
+    position: relative;
+    overflow: hidden;
+    transition: transform 0.16s, box-shadow 0.16s, border-color 0.16s;
+  }
+  .hub-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-md); border-color: var(--accent); }
+  .hub-bar { position: absolute; top: 0; left: 0; right: 0; height: 4px; }
+  .hub-head { display: flex; justify-content: space-between; align-items: center; }
+  .order-tag { font-size: 0.72rem; font-weight: 800; padding: 3px 9px; border-radius: 999px; }
+  .hub-title-row { display: flex; align-items: center; gap: 10px; margin-top: 6px; }
+  .hub-icon { width: 44px; height: 44px; border-radius: 12px; display: grid; place-items: center; font-size: 22px; flex-shrink: 0; }
+  .hub-title { font-size: 1.03rem; font-weight: 900; line-height: 1.25; }
+  .hub-sub { font-size: 0.76rem; color: var(--text-muted); margin-top: 2px; }
+  .hub-desc { font-size: 0.83rem; color: var(--text-sub); }
+  .tag-row { display: flex; flex-wrap: wrap; gap: 5px; }
+  .mini-tag { font-size: 0.7rem; font-weight: 700; padding: 2px 7px; border-radius: 6px; background: var(--surface-2); border: 1px solid var(--border); color: var(--text-muted); }
+
+  /* 게임 플레이 컨테이너 */
+  .stage-shell {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    padding: 20px;
+    box-shadow: var(--shadow-sm);
+  }
+  .stage-header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    padding-bottom: 14px;
+    margin-bottom: 16px;
+    border-bottom: 1px dashed var(--border);
+  }
+  .stage-dots {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  .case-dot {
+    width: 28px;
+    height: 28px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    background: var(--surface-2);
+    color: var(--text-sub);
+    font-size: 0.75rem;
+    font-weight: 800;
+    cursor: pointer;
+    display: grid;
+    place-items: center;
+  }
+  .case-dot.active { background: #1e3a5f; color: #fff; border-color: #1e3a5f; }
+  [data-theme="dark"] .case-dot.active { background: #3b82f6; border-color: #3b82f6; }
+  .case-dot.done { background: var(--emerald-soft); color: var(--emerald); border-color: var(--emerald); }
+  .case-dot.done.active { background: var(--emerald); color: #fff; }
+
+  .passage-box {
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--navy);
+    border-radius: 12px;
+    padding: 15px 17px;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 0.98rem;
+    line-height: 1.72;
+    color: var(--text);
+    margin-bottom: 14px;
+  }
+  .passage-box u { text-decoration-color: var(--rose); text-decoration-thickness: 2px; text-underline-offset: 3px; font-weight: 700; }
+
+  .callout {
+    border-radius: 12px;
+    padding: 12px 15px;
+    font-size: 0.86rem;
+    margin-bottom: 14px;
+    border: 1px solid var(--border);
+  }
+  .callout.emerald { background: var(--emerald-soft); border-color: rgba(5,150,105,0.35); }
+  .callout.violet { background: var(--violet-soft); border-color: rgba(124,58,237,0.35); }
+  .callout.amber { background: var(--amber-soft); border-color: rgba(217,119,6,0.35); }
+  .callout.rose { background: var(--rose-soft); border-color: rgba(225,29,72,0.35); }
+  .callout.accent { background: var(--accent-soft); border-color: rgba(37,99,235,0.35); }
+
+  .section-label {
+    font-size: 0.82rem;
+    font-weight: 900;
+    color: var(--text-sub);
+    margin: 14px 0 8px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .choice-list { display: flex; flex-direction: column; gap: 9px; margin-bottom: 14px; }
+  .choice-card {
+    border: 1.5px solid var(--border);
+    background: var(--surface-2);
+    border-radius: 12px;
+    padding: 12px 14px;
+    cursor: pointer;
+    transition: all 0.15s;
+    text-align: left;
+    color: var(--text);
+    font-size: 0.88rem;
+    line-height: 1.5;
+    width: 100%;
+  }
+  .choice-card:hover:not(:disabled) { border-color: var(--accent); background: var(--accent-soft); }
+  .choice-card.selected { border-color: var(--violet); background: var(--violet-soft); box-shadow: 0 0 0 2px rgba(124,58,237,0.18); }
+  .choice-card.correct { border-color: var(--emerald); background: var(--emerald-soft); }
+  .choice-card.wrong { border-color: var(--rose); background: var(--rose-soft); }
+  .choice-card:disabled { cursor: default; }
+
+  .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 14px; }
+  .three-col { display: grid; grid-template-columns: repeat(3, 1fr); gap: 11px; margin-bottom: 14px; }
+
+  .preview-trap {
+    border: 2px dashed var(--violet);
+    background: var(--violet-soft);
+    border-radius: 12px;
+    padding: 13px 16px;
+    font-family: Georgia, serif;
+    font-size: 0.96rem;
+    margin-bottom: 14px;
+  }
+
+  /* 시뮬레이션 게이지 */
+  .sim-meter-box {
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 14px;
+    margin-top: 12px;
+  }
+  .sim-bar-wrap {
+    height: 18px;
+    background: var(--border);
+    border-radius: 999px;
+    overflow: hidden;
+    margin: 8px 0;
+  }
+  .sim-bar-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #f59e0b, #e11d48);
+    transition: width 0.7s cubic-bezier(.2,.8,.2,1);
+    border-radius: 999px;
+  }
+
+  /* 수사대 단서 카드 */
+  .clue-card {
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 12px 14px;
+    background: var(--surface-2);
+    margin-bottom: 8px;
+  }
+  .clue-card.locked {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    opacity: 0.85;
+    border-style: dashed;
+  }
+  .clue-card.kill { border-left: 4px solid var(--amber); background: var(--amber-soft); }
+
+  /* 베팅 칩 버튼 */
+  .bet-row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 10px 0 14px; }
+  .bet-chip {
+    padding: 6px 14px;
+    border-radius: 999px;
+    border: 1.5px solid var(--amber);
+    background: var(--surface);
+    color: var(--amber);
+    font-weight: 800;
+    font-size: 0.82rem;
+    cursor: pointer;
+  }
+  .bet-chip.active { background: var(--amber); color: #fff; }
+
+  /* 나비효과 시스템 게이지 */
+  .sys-meters {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    margin-bottom: 14px;
+  }
+  .sys-meter {
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 9px 11px;
+  }
+  .sys-meter-head { display: flex; justify-content: space-between; font-size: 0.74rem; font-weight: 800; margin-bottom: 5px; }
+
+  /* 은유 트리 노드 */
+  .tree-visual {
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 16px;
+    text-align: center;
+    margin-bottom: 14px;
+  }
+  .root-node {
+    display: inline-block;
+    background: linear-gradient(135deg, #1e3a5f, #0f766e);
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 12px;
+    font-weight: 900;
+    font-size: 1.25rem;
+    box-shadow: 0 6px 18px rgba(15,118,110,0.28);
+  }
+  .branch-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-top: 14px;
+  }
+  .branch-node {
+    border: 1.5px dashed var(--border);
+    border-radius: 12px;
+    padding: 11px 13px;
+    background: var(--surface);
+    text-align: left;
+    opacity: 0.55;
+    transition: all 0.25s;
+  }
+  .branch-node.unlocked {
+    border-style: solid;
+    border-color: var(--emerald);
+    background: var(--emerald-soft);
+    opacity: 1;
+  }
+
+  .text-input {
+    width: 100%;
+    border: 1.5px solid var(--border);
+    background: var(--surface-2);
+    color: var(--text);
+    padding: 10px 12px;
+    border-radius: 10px;
+    font-size: 0.88rem;
+    outline: none;
+  }
+  .text-input:focus { border-color: var(--violet); }
+
+  /* 모달 */
+  .modal-backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(10,22,40,0.62);
+    backdrop-filter: blur(3px);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+    z-index: 120;
+  }
+  .modal-backdrop.open { display: flex; }
+  .modal {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    width: 100%;
+    max-width: 620px;
+    max-height: 86vh;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    box-shadow: 0 24px 60px rgba(0,0,0,0.35);
+  }
+  .modal-head {
+    padding: 15px 18px;
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .modal-body { padding: 16px 18px; overflow-y: auto; display: flex; flex-direction: column; gap: 12px; }
+  .modal-foot { padding: 12px 18px; border-top: 1px solid var(--border); display: flex; justify-content: flex-end; gap: 8px; flex-wrap: wrap; }
+  .report-ta {
+    width: 100%;
+    min-height: 220px;
+    border: 1px solid var(--border);
+    background: var(--surface-2);
+    color: var(--text);
+    border-radius: 10px;
+    padding: 11px;
+    font-family: ui-monospace, Menlo, Consolas, monospace;
+    font-size: 0.8rem;
+    line-height: 1.6;
+  }
+
+  .toast {
+    position: fixed;
+    bottom: 22px;
+    left: 50%;
+    transform: translateX(-50%) translateY(18px);
+    background: #102a43;
+    color: #fff;
+    padding: 10px 18px;
+    border-radius: 999px;
+    font-size: 0.84rem;
+    font-weight: 700;
+    opacity: 0;
+    pointer-events: none;
+    transition: all 0.25s;
+    z-index: 200;
+  }
+  .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+  footer {
+    text-align: center;
+    padding: 20px;
+    font-size: 0.76rem;
+    color: var(--text-muted);
+    border-top: 1px solid var(--border);
+  }
+
+  @media (max-width: 900px) {
+    .hero-stats { grid-template-columns: repeat(2, 1fr); }
+    .hub-grid { grid-template-columns: repeat(2, 1fr); }
+  }
+  @media (max-width: 640px) {
+    .hub-grid, .two-col, .three-col, .branch-grid, .sys-meters { grid-template-columns: 1fr; }
+    .stage-shell { padding: 14px; }
+  }
+</style>
+</head>
+<body>
+<div class="zebra-stripe"></div>
+
+<header>
+  <div class="header-inner">
+    <div class="brand" onclick="switchView('hub')">
+      <div class="brand-logo">🧠</div>
+      <div>
+        <h1>ZEBRA THINK ARCADE <span class="pill">고1~2 창의·호기심·사고력·반증 6종 통합팩</span></h1>
+        <p>얼룩말영어학원 수현T · 6개 게임 × 12스테이지 (총 72미션 · 상식·수능 완전확장판)</p>
+      </div>
+    </div>
+    <div class="top-actions">
+      <button class="btn" onclick="switchView('hub')">🏠 통합 허브</button>
+      <button class="btn btn-primary" onclick="openReportModal()">📊 수현T 리포트</button>
+      <button class="btn" id="themeBtn" onclick="toggleTheme()" title="라이트/다크 모드">🌙</button>
+    </div>
+  </div>
+  <nav class="game-nav" aria-label="게임 이동 탭">
+    <div class="game-nav-inner" id="gameNavInner"></div>
+  </nav>
+</header>
+
+<main id="appRoot"></main>
+
+<footer>
+  얼룩말영어학원 수현T · ZEBRA THINK ARCADE (v2.1 · 6-in-1 · 72 Missions) · 모든 진행도와 나만의 비유 기록은 브라우저 <code>localStorage</code>에 자동 저장됩니다.
+</footer>
+
+<!-- 수현T 제출용 리포트 모달 -->
+<div class="modal-backdrop" id="reportModal">
+  <div class="modal">
+    <div class="modal-head">
+      <h3>📊 수현T 제출용 창의·사고력 리포트</h3>
+      <button class="btn btn-sm" onclick="closeReportModal()">✕</button>
+    </div>
+    <div class="modal-body">
+      <div>
+        <label for="studentNameInput" style="font-size:0.78rem;font-weight:800;color:var(--text-sub);display:block;margin-bottom:5px;">학생 이름 / 반 (예: 박서준 / 고1-A반)</label>
+        <input id="studentNameInput" class="text-input" placeholder="이름과 반을 입력하세요" oninput="updateStudentName()" />
+      </div>
+      <textarea id="reportText" class="report-ta" readonly></textarea>
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;">
+        <span style="font-size:0.74rem;color:var(--text-muted);">모든 기록을 처음부터 다시 풀고 싶을 때만 초기화하세요.</span>
+        <button class="btn btn-sm btn-danger" id="resetBtn" onclick="safeReset()">🗑️ 진행도 초기화</button>
+      </div>
+    </div>
+    <div class="modal-foot">
+      <button class="btn btn-emerald" onclick="copyReport()">📋 카톡·문자 제출용 복사</button>
+      <button class="btn btn-primary" onclick="closeReportModal()">닫기</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script>
+const STORAGE_KEY = 'zebra_think_arcade_pack_v1';
+const DATA = {"g1": [{"id": "g1_1", "title": "기억의 재구성 (Memory as Reconstruction)", "level": "고1~2 · 빈칸/요지", "passage": "We tend to assume that memory works like a video recorder, storing intact footage that we simply replay later. Cognitive research, however, reveals that every act of recall is simultaneously an act of reconstruction. When we retrieve a past event, we unconsciously weave current beliefs and emotions into the original trace.", "correct": "Every time we recall a memory, present perspectives subtly reshape the original record.", "blueprints": [{"code": "[반] 극성 반전", "desc": "지문 속 핵심 단어를 유지하되 결론의 방향(재구성 ↔ 원본 보존)을 정반대로 뒤집기"}, {"code": "[짜] 키워드 짜깁기", "desc": "지문에 없는 '영상 편집 기술'이나 '망각 속도'를 끼워 넣어 그럴듯하게 위장하기"}, {"code": "[극] 극단 일반화", "desc": "'어느 정도 변형'을 '과거 기억은 100% 거짓'으로 과장하기"}], "partsA": [{"id": "a1", "text": "Frequent recall allows the brain to", "bait": "high", "note": "지문 핵심어 recall·brain을 자연스럽게 차용 (미끼력 최상)"}, {"id": "a2", "text": "Modern video cameras help scientists to", "bait": "low", "note": "비유 대상(video recorder)을 실제 주제로 착각하게 만듦 (너무 티 남)"}], "partsB": [{"id": "b1", "text": "preserve original sensory footage untouched by present emotions.", "code": "[반] 극성 반전", "power": 78, "grade": "S", "analysis": "지문의 핵심 단어(original, footage, emotions)를 그대로 쓰면서 '현재 감정이 섞인다'를 '영향받지 않고 보존한다'로 정교하게 반전시킨 S급 킬러 오답입니다!"}, {"id": "b2", "text": "erase every single factual detail from childhood within hours.", "code": "[극] 극단 일반화", "power": 46, "grade": "A", "analysis": "'every single'과 'within hours' 같은 극단 표현이 있어 중상위권 수험생은 눈치채고 소거할 수 있는 A급 오답입니다."}, {"id": "b3", "text": "record clearer audio clips during noisy laboratory interviews.", "code": "[짜] 키워드 짜깁기", "power": 18, "grade": "B", "analysis": "audio clips, noisy interviews 등 본문에 없는 낯선 단어가 많아 쉽게 걸러지는 B급 오답입니다."}], "dodgeTip": "실전 회피법: 선지에 본문 단어(footage, original, emotions)가 많을수록 의심하세요! 앞뒤 부정어(untouched by)가 극성을 뒤집었는지 1초 확인!"}, {"id": "g1_2", "title": "공유 공간의 역설 (Shared Spaces)", "level": "고1~2 · 제목/대의", "passage": "In several European towns, planners removed traffic lights, curbs, and lane markings from busy intersections. Although stripping away formal controls sounded reckless, accident rates dropped sharply. Without signs dictating right-of-way, drivers could no longer drive on autopilot; they slowed down, made eye contact with pedestrians, and negotiated safely.", "correct": "Removing rigid traffic controls can increase mutual attentiveness and reduce accidents.", "blueprints": [{"code": "[상] 인과·방향 역전", "desc": "규제 축소→주의력 증가의 방향을 '규제 강화→안전 확보'로 뒤집기"}, {"code": "[예] 지엽 디테일 왜곡", "desc": "유럽 도시라는 배경만 부각해 '유럽 운전 면허 제도'로 흐리기"}, {"code": "[반] 극성 반전", "desc": "불확실성이 주는 긍정적 각성을 '혼란과 사고 증가'로 반전시키기"}], "partsA": [{"id": "a1", "text": "Removing formal traffic signs at busy intersections", "bait": "high", "note": "본문 첫 문장의 핵심 행위를 그대로 유지 (최상급 미끼)"}, {"id": "a2", "text": "Installing brighter pedestrian curbs in quiet villages", "bait": "low", "note": "본문과 정반대 행위라 앞부분에서 바로 탈락"}], "partsB": [{"id": "b1", "text": "forces drivers into chaotic hesitation and raises collision risks.", "code": "[반] 통념 악용 반전", "power": 82, "grade": "S", "analysis": "수험생의 배경지식(신호등 없으면 위험할 것!)을 정확히 찔러 지문 내용(dropped sharply)을 덮어쓰게 만드는 최상급 S급 함정입니다!"}, {"id": "b2", "text": "works only in historic European towns with narrow stone roads.", "code": "[극] 범위 축소·극단화", "power": 54, "grade": "A", "analysis": "'only'로 조건을 좁힌 A급 함정입니다. 본문에 도로 폭이나 유럽 한정 근거는 없습니다."}, {"id": "b3", "text": "reduces municipal electricity costs for street lighting at night.", "code": "[짜] 키워드 짜깁기", "power": 22, "grade": "B", "analysis": "전기료 절감은 그럴듯해 보이지만 본문 논지(운전자 주의력)와 무관한 B급 함정입니다."}], "dodgeTip": "실전 회피법: 내 상식('신호등 없으면 위험하지!')과 지문 결과('사고가 급감했다')가 충돌할 때, 무조건 지문의 Yet/Although 뒤 결과를 따르세요!"}, {"id": "g1_3", "title": "선택의 역설 (Paradox of Choice)", "level": "고1 · 빈칸 추론", "passage": "We assume that abundant choice automatically boosts satisfaction. Yet in a supermarket study, shoppers shown twenty-four jam flavors were far less likely to buy a jar than those shown only six. Overwhelmed by comparisons and fear of regret, customers walked away empty-handed.", "correct": "Beyond a certain point, excessive options can paralyze decision-making.", "blueprints": [{"code": "[반] 극성 반전", "desc": "선택지 증가의 마비 효과를 '구매 의욕 자극'으로 뒤집기"}, {"code": "[예] 소재 지엽화", "desc": "일반 원리 대신 '잼 진열대 마케팅 비법'에만 가두기"}, {"code": "[짜] 원인 바꿔치기", "desc": "구매 포기 원인을 '비싼 가격'이나 '낮은 품질'로 슬쩍 바꾸기"}], "partsA": [{"id": "a1", "text": "Offering customers a wide variety of product options", "bait": "high", "note": "지문 도입의 통념 구조를 그대로 빌려옴 (미끼력 최상)"}, {"id": "a2", "text": "Selling homemade strawberry jam on weekend mornings", "bait": "low", "note": "본문에도 없는 딸기잼·주말을 넣어 너무 티 남"}], "partsB": [{"id": "b1", "text": "lowers purchase rates mainly because rare flavors cost far more.", "code": "[짜] 원인 바꿔치기", "power": 74, "grade": "S", "analysis": "앞부분 결과(lowers purchase rates)는 100% 맞게 두고, 뒷부분 원인(because ~ cost more)만 살짝 바꿔치기한 평가원 단골 S급 함정입니다!"}, {"id": "b2", "text": "guarantees stronger customer loyalty and higher repeat sales.", "code": "[반] 극성 반전", "power": 49, "grade": "A", "analysis": "통념 문장만 읽고 Yet 뒤를 놓친 학생을 낚는 A급 함정입니다."}, {"id": "b3", "text": "requires larger refrigerator shelves in neighborhood grocery stores.", "code": "[예] 지엽적 물류 해석", "power": 16, "grade": "B", "analysis": "심리 실험의 결론과 동떨어진 물리적 디테일이라 쉽게 소거됩니다."}], "dodgeTip": "실전 회피법: 선지가 절반은 맞고 절반(because 이하 원인)이 틀린 '반쪽 정답' 함정에 주의! 원인과 결과를 둘 다 지문과 대조하세요."}, {"id": "g1_4", "title": "산불 전면 진압의 역설 (Fire Suppression)", "level": "고2 · 대의/어휘", "passage": "For decades, forest agencies extinguished every small wildfire immediately to protect timber. Over time, however, dry brush and fallen branches piled up across the forest floor. When lightning eventually struck during a drought, that accumulated fuel fed uncontrollable megafires that destroyed ancient trees.", "correct": "Suppressing all minor fires allows dry fuel to build up, triggering catastrophic megafires.", "blueprints": [{"code": "[상] 인과 뒤집기", "desc": "전면 진압이 대형 산불을 막았다고 인과를 반대로 서술"}, {"code": "[짜] 외부 원인 삽입", "desc": "연료 축적 대신 '기후 변화로 인한 번개 증가'를 핵심 원인으로 삽입"}, {"code": "[극] 극단 결론", "desc": "'모든 소방 인력을 철수해야 한다'로 과장"}], "partsA": [{"id": "a1", "text": "Extinguishing every small forest fire immediately", "bait": "high", "note": "지문 첫 문장의 핵심 원인을 정확히 유지"}, {"id": "a2", "text": "Cutting down healthy ancient trees for urban furniture", "bait": "low", "note": "지문에 없는 가구 제작을 넣어 바로 걸림"}], "partsB": [{"id": "b1", "text": "prevents dangerous fuel buildup and shields ancient trees during droughts.", "code": "[반] 의도와 결과 뒤집기", "power": 79, "grade": "S", "analysis": "초기 정책의 '의도(protect timber)'와 최종 '결과(destroyed ancient trees)'를 교묘하게 뒤섞어 반전시킨 S급 오답입니다!"}, {"id": "b2", "text": "fails solely because lightning strikes have doubled over the past century.", "code": "[짜] 외부 원인 삽입", "power": 62, "grade": "A", "analysis": "본문에 나온 lightning 단어를 재활용해 진짜 원인(accumulated fuel)을 가린 A급 함정입니다."}, {"id": "b3", "text": "helps local campers enjoy cleaner hiking trails in autumn.", "code": "[짜] 무관한 혜택", "power": 14, "grade": "B", "analysis": "등산객·가을 등 무관한 소재로 오답률이 낮습니다."}], "dodgeTip": "실전 회피법: 정책의 '목적(to protect)'과 실제 '결과(however ~ destroyed)'를 혼동하지 않도록 시간 축(초기 vs 수십 년 후)을 분리해서 읽으세요."}, {"id": "g1_5", "title": "소유 효과 (Endowment Effect)", "level": "고2 · 함축/빈칸", "passage": "People consistently value an object far more once it belongs to them. In a classic study, students randomly handed a plain mug demanded nearly twice as much money to sell it as other students offered to buy the identical mug. Ownership triggers emotional attachment, making parting with an item feel like a painful loss.", "correct": "Mere ownership inflates perceived value because giving up a possession feels like a loss.", "blueprints": [{"code": "[짜] 조건 왜곡", "desc": "'무작위 소유'를 '직접 디자인하거나 오래 쓴 물건'으로 살짝 바꾸기"}, {"code": "[반] 극성 반전", "desc": "판매가가 구매가보다 낮다고 방향 뒤집기"}, {"code": "[예] 지엽화", "desc": "머그컵 디자인과 학생 소비 습관으로 축소"}], "partsA": [{"id": "a1", "text": "Students who already own an everyday object demand higher prices", "bait": "high", "note": "실험 결과를 그대로 가져와 신뢰도를 극대화"}, {"id": "a2", "text": "Shopkeepers who collect antique ceramics lower prices", "bait": "low", "note": "골동품 상인·가격 인하는 본문과 완전히 반대"}], "partsB": [{"id": "b1", "text": "only after spending years customizing it to match their personal taste.", "code": "[짜] 조건 왜곡", "power": 81, "grade": "S", "analysis": "본문의 핵심 조건인 'randomly handed(무작위로 그냥 받음)'를 '수년간 애써 꾸민 뒤에만(only after)'으로 바꾼 정교한 S급 함정입니다!"}, {"id": "b2", "text": "because they accurately research the mug's true manufacturing cost.", "code": "[반] 합리성 가정 반전", "power": 56, "grade": "A", "analysis": "감정적 애착(emotional attachment) 대신 합리적 원가 조사를 넣은 A급 함정입니다."}, {"id": "b3", "text": "whenever campus cafés run out of disposable paper cups.", "code": "[짜] 무관 상황", "power": 15, "grade": "B", "analysis": "캠퍼스 카페 일회용 컵은 본문과 무관한 B급 오답입니다."}], "dodgeTip": "실전 회피법: 실험 지문에서 'randomly(무작위로)', 'identical(동일한)' 같은 통제 조건 부사는 오답 선지를 쳐내는 결정적 칼날입니다."}, {"id": "g1_6", "title": "제약과 창의성 (Constraints & Creativity)", "level": "고2 · 빈칸/요지", "passage": "Creators often dream of unlimited budgets and total freedom. Yet when handed a blank canvas with zero limits, the mind frequently freezes or falls back on clichés. Tight constraints—such as writing a story in six words—force creators to abandon obvious paths and invent original solutions.", "correct": "Well-chosen limitations can stimulate originality by pushing minds beyond clichés.", "blueprints": [{"code": "[반] 통념 유지", "desc": "무한한 자유가 창의성을 극대화한다는 첫 문장 통념을 정답처럼 배치"}, {"code": "[극] 극단 과장", "desc": "'예산이 0원일수록 무조건 걸작이 나온다'로 과장"}, {"code": "[예] 지엽화", "desc": "'6단어 소설 쓰기 대회'에만 국한"}], "partsA": [{"id": "a1", "text": "Setting clear boundaries during a creative project", "bait": "high", "note": "제약(constraints)을 boundaries로 깔끔하게 패러프레이징"}, {"id": "a2", "text": "Canceling art classes to save school budgets", "bait": "low", "note": "예산 절감 목적의 수업 폐지는 본문 맥락 이탈"}], "partsB": [{"id": "b1", "text": "stifles original ideas unless creators first enjoy unlimited resources.", "code": "[반] 통념 회귀 함정", "power": 77, "grade": "S", "analysis": "'unless'라는 숨은 부정 접속사로 결국 '무한한 자원이 있어야 창의적'이라는 통념으로 되돌려 놓은 S급 함정입니다!"}, {"id": "b2", "text": "guarantees commercial success even when artists lack basic skills.", "code": "[극] 과잉 보장", "power": 48, "grade": "A", "analysis": "'guarantees commercial success'처럼 본문에 없는 상업적 성공 보장을 넣은 A급 함정입니다."}, {"id": "b3", "text": "works strictly for short six-word stories rather than visual art.", "code": "[예] 예시 한정", "power": 28, "grade": "B", "analysis": "예시(six words)만 떼어내 일반화를 막은 B급 함정입니다."}], "dodgeTip": "실전 회피법: 'unless(~하지 않는 한)'가 들어간 선지는 극성이 한 번 뒤집히므로 반드시 'if ~ not'으로 풀어서 확인하세요!"}, {"id": "g1_7", "title": "플라시보 효과와 뇌 화학 (Placebo Effect)", "level": "고1~2 · 대의/빈칸", "passage": "Patients given a harmless sugar pill often experience genuine relief from pain—a response called the placebo effect. Brain scans confirm that this relief is not imaginary: expecting treatment causes the nervous system to release its own natural painkillers, such as endorphins, which measurably calm pain signals.", "correct": "Expectation triggers measurable physical chemistry in the brain that genuinely eases pain.", "blueprints": [{"code": "[반] 극성 반전", "desc": "실제 물리적 화학 반응을 '순전한 기분 탓·상상'으로 뒤집기"}, {"code": "[짜] 원인 바꿔치기", "desc": "엔도르핀 분비 대신 '설탕 알약의 영양 성분'을 원인으로 삽입"}, {"code": "[극] 극단 결론", "desc": "'모든 의약품을 설탕 알약으로 대체해야 한다'로 과장"}], "partsA": [{"id": "a1", "text": "Brain-imaging studies of the placebo effect show that", "bait": "high", "note": "지문의 핵심 근거인 brain scans와 placebo effect를 그대로 차용"}, {"id": "a2", "text": "Sweet desserts served in hospital cafeterias ensure that", "bait": "low", "note": "설탕 알약(sugar pill)을 병원 디저트로 오독해 너무 티 남"}], "partsB": [{"id": "b1", "text": "patients merely pretend to feel better without any physical change in the brain.", "code": "[반] 극성 반전", "power": 80, "grade": "S", "analysis": "'not imaginary'와 'real physical chemistry'를 정면으로 뒤집어 평소 상식('플라시보=기분 탓')을 악용한 S급 함정입니다!"}, {"id": "b2", "text": "doctors should replace all surgical medicines with harmless sugar pills immediately.", "code": "[극] 극단 일반화", "power": 48, "grade": "A", "analysis": "'all surgical medicines'와 'immediately' 같은 과도한 처방으로 걸러지는 A급 함정입니다."}, {"id": "b3", "text": "sugar molecules travel straight to sore muscles to repair torn fibers.", "code": "[짜] 원인 바꿔치기", "power": 24, "grade": "B", "analysis": "설탕 분자의 근육 재생은 본문(endorphins)과 동떨어진 B급 오답입니다."}], "dodgeTip": "실전 회피법: 지문이 'Far from being imaginary / not imaginary'처럼 통념을 부정할 때, 기존 상식('기분 탓일 뿐')이 담긴 선지를 1순위로 소거하세요!"}, {"id": "g1_8", "title": "이케아 효과 (IKEA Effect)", "level": "고2 · 빈칸/어휘", "passage": "People place a disproportionately high value on items they helped assemble themselves—a tendency known as the IKEA effect. However, this inflated valuation disappears immediately if builders are forced to take apart what they made or fail to finish the assembly. Personal effort boosts perceived value only when it ends in successful completion.", "correct": "Self-assembly inflates perceived value only when the builder succeeds in completing the item.", "blueprints": [{"code": "[반] 조건 누락·반전", "desc": "'성공적 완성' 조건을 지우고 '실패해도 노력만 하면 가치 상승'으로 왜곡"}, {"code": "[짜] 소재 왜곡", "desc": "가구의 실제 내구성이나 원가 절감으로 초점 이동"}, {"code": "[극] 극단화", "desc": "'소비자는 완제품을 절대 사지 않는다'로 과장"}], "partsA": [{"id": "a1", "text": "Investing personal labor in assembling a product", "bait": "high", "note": "지문 핵심 행위(personal effort + assemble)를 자연스럽게 압축"}, {"id": "a2", "text": "Hiring professional carpenters to paint wooden desks", "bait": "low", "note": "직접 조립이 아닌 전문가 고용이라 도입부에서 즉시 탈락"}], "partsB": [{"id": "b1", "text": "raises perceived value even when the builder fails to complete the assembly.", "code": "[반] 조건 반전", "power": 83, "grade": "S", "analysis": "앞부분(raises perceived value)을 완벽히 맞힌 뒤 'only when complete' 조건을 'even when fails'로 슬쩍 뒤집은 최상급 S급 함정입니다!"}, {"id": "b2", "text": "improves the actual structural durability of inexpensive furniture.", "code": "[짜] 주관/객관 바꿔치기", "power": 58, "grade": "A", "analysis": "'인지된 가치(perceived value)'를 '실제 내구성(actual durability)'으로 바꾼 A급 함정입니다."}, {"id": "b3", "text": "prevents shoppers from ever purchasing pre-assembled household goods.", "code": "[극] 극단 일반화", "power": 19, "grade": "B", "analysis": "'never/ever'식 극단 단정이라 쉽게 소거되는 B급 오답입니다."}], "dodgeTip": "실전 회피법: 'perceived(인지된)'와 'actual(실제의)', 그리고 'only when(~할 때만)'과 'even when(~할 때조차)'의 차이를 칼같이 구분하세요!"}, {"id": "g1_9", "title": "매몰 비용 오류 (Sunk Cost Fallacy)", "level": "고1~2 · 요지/함축", "passage": "Once people pay a non-refundable fee for a boring movie or a failing project, that money is gone regardless of what they do next. Yet the sunk cost fallacy traps individuals into pouring fresh time and energy into bad ventures merely to avoid feeling they wasted past spending. Rational choice weighs future benefits rather than unrecoverable costs.", "correct": "Sound decisions should evaluate future value rather than trying to justify past unrecoverable spending.", "blueprints": [{"code": "[반] 합리성 방향 반전", "desc": "과거 비용을 지키기 위해 끝까지 밀어붙여야 합리적이라고 반전"}, {"code": "[예] 지엽화", "desc": "영화관 환불 규정 개선 문제로 축소"}, {"code": "[짜] 무관 원인", "desc": "인플레이션이나 이자율 변화로 초점 이탈"}], "partsA": [{"id": "a1", "text": "To make rational decisions about an ongoing project, people should", "bait": "high", "note": "지문 결론부의 rational choice 구문을 그대로 이어받음"}, {"id": "a2", "text": "Before booking weekend seats at a downtown cinema, viewers should", "bait": "low", "note": "단순 예시(영화표)를 주제처럼 부풀려 쉽게 걸림"}], "partsB": [{"id": "b1", "text": "invest extra resources until every dollar already spent is recovered.", "code": "[반] 함정 정당화", "power": 79, "grade": "S", "analysis": "지문이 비판하는 '매몰 비용 오류' 행동을 마치 '합리적 해결책'처럼 포장해 놓은 평가원 단골 S급 함정입니다!"}, {"id": "b2", "text": "abandon every long-term goal the very first time a minor delay appears.", "code": "[극] 극단 일반화", "power": 51, "grade": "A", "analysis": "회복 불가능한 실패가 아니라 '사소한 지연에도 모든 장기 목표 포기'로 과장한 A급 오답입니다."}, {"id": "b3", "text": "demand stricter refund policies for entertainment tickets nationwide.", "code": "[예] 예시 지엽화", "power": 17, "grade": "B", "analysis": "영화표 환불 정책은 본문 논지와 무관한 B급 오답입니다."}], "dodgeTip": "실전 회피법: 지문이 '비판하는 행동(trap)'을 선지가 '권장하는 행동(should)'으로 뒤바꿔 놓는 함정이 매우 흔합니다. 주체의 태도(+/-)를 꼭 확인하세요!"}, {"id": "g1_10", "title": "방관자 효과 (Bystander Effect)", "level": "고2 · 빈칸/대의", "passage": "Common sense suggests that a victim on a crowded street will receive help faster than on an empty road. Psychologists, however, uncovered the 'bystander effect': when many onlookers are present, responsibility feels divided among the crowd, making each individual less likely to intervene and silently assume someone else has already called for help.", "correct": "The presence of many bystanders diffuses personal responsibility and reduces each person's likelihood of helping.", "blueprints": [{"code": "[반] 통념 유지", "desc": "사람이 많을수록 구조 속도가 빨라진다는 첫 문장 통념을 그대로 배치"}, {"code": "[짜] 원인 바꿔치기", "desc": "책임 분산 대신 '구급차 도착 지연'이나 '무관심한 성격'으로 원인 변조"}, {"code": "[극] 극단화", "desc": "'군중 속에서는 단 한 명도 절대 돕지 않는다'로 과장"}], "partsA": [{"id": "a1", "text": "When an emergency unfolds in front of a large crowd,", "bait": "high", "note": "상황 설정을 정확히 유지해 수험생의 경계심을 낮춤"}, {"id": "a2", "text": "When pedestrians stroll calmly through an empty park,", "bait": "low", "note": "핵심 상황(대규모 군중)을 정반대로 바꿈"}], "partsB": [{"id": "b1", "text": "witnesses feel stronger personal duty and rush to intervene immediately.", "code": "[반] 통념 회귀", "power": 77, "grade": "S", "analysis": "'더 강한 개인 책임감'으로 지문(responsibility feels divided, less likely)을 정반대로 뒤집은 S급 함정입니다!"}, {"id": "b2", "text": "onlookers refuse to help mainly because they lack basic medical training.", "code": "[짜] 원인 바꿔치기", "power": 63, "grade": "A", "analysis": "그럴듯한 현실 이유(응급처치 기술 부족)를 끼워 넣어 진짜 원인(책임 분산)을 가린 A급 함정입니다."}, {"id": "b3", "text": "emergency sirens become too quiet to be heard over street traffic.", "code": "[짜] 무관 변수", "power": 15, "grade": "B", "analysis": "사이렌 소음은 본문에 전혀 없는 B급 오답입니다."}], "dodgeTip": "실전 회피법: 현실에서 그럴듯한 이유('응급처치법을 몰라서')라도 지문에 없으면 무조건 [짜] 오답! 지문 속 'responsibility feels divided'만 믿으세요."}, {"id": "g1_11", "title": "자이가르닉 효과와 계획 쓰기 (Zeigarnik Effect)", "level": "고2 · 빈칸/요약", "passage": "The human brain keeps interrupted, unfinished tasks buzzing in active memory while clearing completed ones—a pattern called the Zeigarnik effect. Interestingly, researchers discovered that you do not actually need to finish a nagging chore to quiet your mind; merely writing down a concrete plan for when and how to tackle it releases working memory from rehearsing it.", "correct": "Making a concrete plan frees the brain from obsessively rehearsing an unfinished task.", "blueprints": [{"code": "[반] 해결 조건 반전", "desc": "'반드시 일을 끝마쳐야만 뇌가 조용해진다'로 뒷부분 반전 누락"}, {"code": "[짜] 효과 왜곡", "desc": "계획을 쓰면 불안이 더 커진다고 반대로 서술"}, {"code": "[예] 지엽화", "desc": "종이 다이어리 브랜드 비교로 이탈"}], "partsA": [{"id": "a1", "text": "To stop the brain from constantly rehearsing an unfinished task,", "bait": "high", "note": "지문 핵심 문제 상황을 정확히 반영한 최상급 미끼"}, {"id": "a2", "text": "To help restaurant customers order desserts more quickly,", "bait": "low", "note": "본문에 없는 식당 손님 디저트로 이탈"}], "partsB": [{"id": "b1", "text": "people must complete the entire chore immediately rather than writing a plan.", "code": "[반] 반전 무시 함정", "power": 81, "grade": "S", "analysis": "1문장(미완료 과제가 맴돈다)만 보고 2문장(do not need to finish; merely writing a plan)을 놓친 수험생을 낚는 S급 함정입니다!"}, {"id": "b2", "text": "listing specific steps increases mental anxiety by exposing every remaining gap.", "code": "[반] 결과 반전", "power": 57, "grade": "A", "analysis": "계획 작성의 진정 효과(quiet your mind)를 불안 증가로 뒤집은 A급 함정입니다."}, {"id": "b3", "text": "deleting digital calendars erases long-term memories within minutes.", "code": "[짜] 무관 소재", "power": 14, "grade": "B", "analysis": "디지털 캘린더 삭제와 장기 기억 소멸은 본문 무관 B급 오답입니다."}], "dodgeTip": "실전 회피법: 'Interestingly / However / Yet' 뒤에 나오는 두 번째 발견이 진짜 결론인 경우가 90%입니다. 첫 문장 개념 정의에서 멈추지 마세요!"}, {"id": "g1_12", "title": "도덕적 면허 (Moral Licensing)", "level": "고2~3 · 빈칸/어휘", "passage": "We assume that doing a good deed makes future ethical conduct more likely. Yet in lab studies on 'moral licensing,' participants who first bought eco-friendly items in a virtual store were subsequently more willing to cheat for cash than conventional shoppers. Having boosted their moral self-image, people unconsciously feel they have earned credit permitting a slight ethical lapse.", "correct": "An initial virtuous choice can grant psychological permission for less ethical behavior afterward.", "blueprints": [{"code": "[반] 통념 회귀", "desc": "친환경 구매가 이후 정직성과 관대함을 높였다고 결과 반전"}, {"code": "[짜] 원인 왜곡", "desc": "친환경 제품이 비싸서 돈을 아끼려 속였다고 경제적 원인으로 변조"}, {"code": "[극] 극단화", "desc": "'친환경 제품은 사회 윤리를 완전히 파괴한다'로 과장"}], "partsA": [{"id": "a1", "text": "Participants who first made an eco-friendly purchase in the experiment", "bait": "high", "note": "실험 집단을 정확히 지칭해 높은 신뢰감 유도"}, {"id": "a2", "text": "Shoppers who avoided virtual stores during holiday sales", "bait": "low", "note": "본문에 없는 연휴 세일과 회피 집단을 제시"}], "partsB": [{"id": "b1", "text": "cheated more often strictly because eco-friendly goods drained their cash budgets.", "code": "[짜] 원인 바꿔치기", "power": 82, "grade": "S", "analysis": "앞부분 결과(cheated more often)는 맞혀 두고, 심리적 원인(moral credit)을 경제적 원인(drained budgets)으로 치환한 S급 킬러 오답입니다!"}, {"id": "b2", "text": "became noticeably more honest and generous in subsequent financial tasks.", "code": "[반] 통념 반전", "power": 53, "grade": "A", "analysis": "첫 문장 통념을 그대로 끌고 와 실험 결과를 반대로 뒤집은 A급 함정입니다."}, {"id": "b3", "text": "stopped recycling household plastics permanently after leaving the lab.", "code": "[짜] 지문 밖 추측", "power": 18, "grade": "B", "analysis": "가정 내 플라스틱 재활용 중단은 본문 근거가 없는 B급 오답입니다."}], "dodgeTip": "실전 회피법: 결과(cheated more)가 맞더라도 'strictly because ~' 이하의 인과 메커니즘이 지문의 심리 개념(moral credit)과 일치하는지 끝까지 검증하세요!"}], "g2": [{"id": "g2_1", "title": "사건 #01 · 어린이집 지각 벌금의 역설", "mystery": "한 어린이집이 늦게 오는 학부모를 줄이려고 '10분 지각 시 벌금 부과' 제도를 도입했다. 그런데 한 달 뒤, 학부모들의 지각이 오히려 두 배로 폭증했다. 왜?", "hypotheses": [{"id": "h1", "text": "벌금 액수가 너무 커서 화가 난 학부모들이 일부러 반항하며 늦게 왔다.", "correct": false}, {"id": "h2", "text": "벌금이 '도덕적 죄책감'을 '돈 내고 사는 연장 돌봄 서비스'로 바꿔 버렸기 때문이다.", "correct": true}, {"id": "h3", "text": "교사들이 벌금 수입을 늘리기 위해 퇴근 시간을 일부러 앞당겼기 때문이다.", "correct": false}], "clues": [{"en": "An Israeli daycare center struggled with parents arriving late to pick up their children.", "ko": "이스라엘의 한 어린이집은 아이를 데리러 늦게 오는 학부모들 때문에 골치를 앓았다."}, {"en": "To discourage tardiness, the managers introduced a modest monetary fine for every late pickup.", "ko": "지각을 막기 위해 원장은 늦게 데리러 올 때마다 소액의 금전적 벌금을 도입했다."}, {"en": "Before the fine, parents felt social guilt about making tired teachers stay after work.", "ko": "벌금 이전에는 학부모들이 피곤한 교사를 퇴근 후 붙잡아 두는 것에 사회적 죄책감을 느꼈다."}, {"en": "Once a price tag appeared, however, parents treated lateness not as a moral failure, but as a convenient service they could simply purchase.", "ko": "그러나 가격표가 붙자마자, 학부모들은 지각을 도덕적 잘못이 아니라 돈만 내면 살 수 있는 편리한 서비스로 여겼다.", "kill": true}], "insight": "사회적 규범(미안함·배려) 영역에 시장 규범(가격·벌금)을 끼워 넣으면, 도덕적 동기가 사라지고 계산적 거래로 대체되는 '구축 효과(Crowding-out Effect)'가 발생합니다."}, {"id": "g2_2", "title": "사건 #02 · 귀환 폭격기의 탄흔 미스터리", "mystery": "2차 세계대전 중 공군은 돌아온 폭격기들의 날개와 꼬리에 총알 구멍이 빼곡한 것을 보고 그곳에 강철 장갑을 덧대려 했다. 그런데 통계학자 왈드는 '총알 자국이 전혀 없는 엔진 부위를 보강하라'고 외쳤다. 왜?", "hypotheses": [{"id": "h1", "text": "날개에 강철을 붙이면 비행기가 너무 무거워져 이륙 자체가 불가능했기 때문이다.", "correct": false}, {"id": "h2", "text": "적군 전투기 조종사들이 앞으로는 엔진만 노리겠다는 암호가 해독되었기 때문이다.", "correct": false}, {"id": "h3", "text": "엔진에 맞은 비행기는 아예 추락해서 기지로 돌아오지 못했기 때문이다.", "correct": true}], "clues": [{"en": "Military analysts inspected bomber planes returning from combat to decide where to add heavy armor.", "ko": "군 분석가들은 전투에서 귀환한 폭격기를 조사해 무거운 장갑을 어디에 붙일지 결정하려 했다."}, {"en": "Because returning aircraft were riddled with bullet holes along their wings, officers proposed reinforcing those areas.", "ko": "귀환기 날개에 총알 구멍이 빼곡했기 때문에, 장교들은 그 부위를 보강하자고 제안했다."}, {"en": "Statistician Abraham Wald pointed out a fatal sampling error: they were examining only the survivors.", "ko": "통계학자 아브라함 왈드는 치명적 표본 오류를 지적했다: 그들은 '생존한 기체'만 보고 있었던 것이다."}, {"en": "Engines looked spotless not because enemy fire missed them, but because planes hit in the engine never made it back to be counted.", "ko": "엔진이 깨끗해 보인 것은 적탄이 빗나가서가 아니라, 엔진을 맞은 비행기는 집계될 수 있도록 돌아오지 못했기 때문이었다.", "kill": true}], "insight": "눈에 보이는 성공·생존 데이터만 보고 보이지 않는 실패·탈락 표본을 누락하는 오류를 '생존자 편향(Survivorship Bias)'이라고 합니다."}, {"id": "g2_3", "title": "사건 #03 · 차선을 늘렸는데 더 막히는 고속도로", "mystery": "극심한 출퇴근 정체를 없애기 위해 대도시가 수조 원을 들여 고속도로 차선을 2배로 넓혔다. 그런데 3년 뒤, 출퇴근 정체는 공사 전과 똑같거나 오히려 더 심해졌다. 왜?", "hypotheses": [{"id": "h1", "text": "도로가 넓어져 잠시 쾌적해지자 대중교통 이용자와 우회 운전자들이 다시 차를 몰고 쏟아져 나왔기 때문이다.", "correct": true}, {"id": "h2", "text": "차선이 늘어나면서 운전자들이 차선 변경을 더 자주 하다가 접촉 사고가 늘었기 때문이다.", "correct": false}, {"id": "h3", "text": "공사 이후 통행료가 내려가 화물 트럭들이 밤낮없이 도로를 점령했기 때문이다.", "correct": false}], "clues": [{"en": "City planners frequently assume that adding extra lanes to a congested highway will permanently end traffic jams.", "ko": "도시 계획가들은 흔히 정체된 고속도로에 차선을 추가하면 교통 체증이 영구히 끝날 것이라 가정한다."}, {"en": "Immediately after expansion, cars do move noticeably faster, making driving appear far more attractive.", "ko": "확장 직후에는 실제로 차들이 눈에 띄게 빨라져 운전이 훨씬 매력적으로 보인다."}, {"en": "Tempted by the smoother commute, people who once took subways or traveled off-peak switch back to peak-hour driving.", "ko": "쾌적해진 통근에 끌려 과거 지하철을 타거나 비혼잡 시간대에 이동하던 사람들이 출퇴근 운전으로 되돌아온다."}, {"en": "Economists call this 'induced demand': expanding supply lowers the time cost of driving, generating fresh traffic until congestion returns.", "ko": "경제학자들은 이를 '유발 수요'라 부른다: 공급 확대가 운전의 시간 비용을 낮춰, 정체가 돌아올 때까지 새 통행량을 만들어 낸다.", "kill": true}], "insight": "공급을 늘려 문제를 해결하려 할 때, 낮아진 비용이 숨어 있던 수요를 깨워 원래 상태로 되돌아가는 '유발 수요(Induced Demand)'의 원리입니다."}, {"id": "g2_4", "title": "사건 #04 · 30초 더 고통받았는데 덜 불쾌했던 실험", "mystery": "두 실험에서 참가자는 60초간 얼음물에 손을 넣었다. 두 번째 실험에서는 60초 뒤에 '조금 덜 차가운 물'에 30초를 더 넣었다(총 90초). 그런데 참가자들은 90초 실험을 오히려 더 덜 불쾌했다고 답했다. 왜?", "hypotheses": [{"id": "h1", "text": "90초쯤 지나면 손 신경이 완전히 마비되어 통증 자체를 못 느끼기 때문이다.", "correct": false}, {"id": "h2", "text": "기억하는 자아는 전체 길이가 아니라 '가장 강렬한 절정(Peak)'과 '마지막 순간(End)'으로 경험을 평가하기 때문이다.", "correct": true}, {"id": "h3", "text": "두 번째 실험에서는 참가자들이 이미 얼음물 온도를 예측해 심리적 대비가 되어 있었기 때문이다.", "correct": false}], "clues": [{"en": "Daniel Kahneman asked volunteers to hold one hand in painfully cold water for sixty seconds.", "ko": "다니엘 카너먼은 참가자들에게 60초 동안 고통스럽게 차가운 물에 한 손을 담그게 했다."}, {"en": "In a second trial, they endured the identical sixty seconds plus an extra thirty seconds as the water warmed slightly—still uncomfortable, just less biting.", "ko": "두 번째 시행에서는 똑같은 60초를 견딘 뒤, 물이 살짝 덜 차가워진 30초(여전히 불쾌하지만 덜 아린)를 추가로 견뎠다."}, {"en": "Logically, the longer trial contained strictly more total pain than the shorter one.", "ko": "논리적으로 더 긴 시행은 짧은 시행보다 총 고통량이 명백히 더 많았다."}, {"en": "Yet volunteers preferred repeating the longer trial because memory judges an episode mainly by its emotional peak and its closing moment, largely ignoring duration.", "ko": "그럼에도 참가자들은 긴 시행을 다시 하겠다고 택했는데, 기억은 전체 길이를 거의 무시하고 절정과 마지막 순간으로 경험을 평가하기 때문이다.", "kill": true}], "insight": "인간의 기억은 경험의 총합이 아니라 절정과 끝맺음에 지배되는 '피크-엔드 법칙(Peak-End Rule)'을 따릅니다."}, {"id": "g2_5", "title": "사건 #05 · 빠르고 완벽한 노트북 필기가 진 이유", "mystery": "대학 강의 실험에서 노트북 팀은 교수님 말씀을 거의 토씨 하나 안 빼고 다 받아 적었고, 손필기 팀은 속도가 느려 절반도 못 적었다. 그런데 일주일 뒤 개념 이해 시험에서는 손필기 팀이 압승했다. 왜?", "hypotheses": [{"id": "h1", "text": "노트북 화면의 블루라이트가 수업 중 학생들의 시각적 집중력을 분산시켰기 때문이다.", "correct": false}, {"id": "h2", "text": "손필기가 느리기 때문에 어쩔 수 없이 핵심을 걸러내고 자기 말로 압축·재진술하는 과정을 거쳤기 때문이다.", "correct": true}, {"id": "h3", "text": "손가락 근육을 움직이는 행위 자체가 단어 철자를 사진처럼 외우게 만들기 때문이다.", "correct": false}], "clues": [{"en": "Psychologists compared students taking lecture notes on laptops with those writing by hand in notebooks.", "ko": "심리학자들은 노트북으로 필기하는 학생과 공책에 손으로 필기하는 학생을 비교했다."}, {"en": "Because typing is far quicker, laptop users captured nearly every word the lecturer spoke verbatim.", "ko": "타이핑이 훨씬 빠르기 때문에 노트북 사용자는 강사의 말을 거의 문자 그대로 전부 받아 적었다."}, {"en": "Yet on conceptual questions tested a week later, the slower longhand writers consistently outscored the typists.", "ko": "그러나 일주일 뒤 치른 개념 문제에서는 속도가 느린 손필기 집단이 일관되게 더 높은 점수를 받았다."}, {"en": "Unable to transcribe everything, handwriters had to select main ideas and rephrase them in their own words—actively processing meaning rather than typing mindlessly.", "ko": "전부 받아 적을 수 없었기에 손필기 학생들은 핵심을 골라 자기 말로 재진술해야 했고, 기계적 받아쓰기 대신 의미를 능동 처리했다.", "kill": true}], "insight": "속도의 제약(손필기)이 오히려 수동적 복사(Verbatim)를 막고 능동적 패러프레이징을 강제하는 '생성 효과(Generation Effect)'를 일으킵니다."}, {"id": "g2_6", "title": "사건 #06 · 기내에서 토마토 주스가 더 맛있어지는 이유", "mystery": "평소 땅에서는 토마토 주스를 거의 찾지 않던 승객들도 비행기만 타면 유독 토마토 주스를 많이 주문하고 훨씬 맛있다고 느낀다. 기내식이 전반적으로 밍밍한데 왜 토마토 주스만 예외일까?", "hypotheses": [{"id": "h1", "text": "항공사들이 기내용 토마토 주스에 일반 마트 제품보다 설탕과 소금을 두 배 더 넣기 때문이다.", "correct": false}, {"id": "h2", "text": "건조한 공기와 낮은 기압이 단맛·짠맛 감각은 마비시키지만, 토마토의 감칠맛(우마미) 수용체는 그대로 유지되기 때문이다.", "correct": true}, {"id": "h3", "text": "비행기 엔진의 저주파 소음이 붉은색 음료에 대한 시각적 식욕을 강하게 자극하기 때문이다.", "correct": false}], "clues": [{"en": "Travelers often complain that airline meals taste strangely bland compared with restaurant food.", "ko": "여행객들은 흔히 기내식이 식당 음식에 비해 이상할 정도로 밍밍하다고 불평한다."}, {"en": "At cruising altitude, cabin humidity drops drier than a desert and reduced air pressure dulls nasal smell receptors.", "ko": "순항 고도에서는 기내 습도가 사막보다 건조해지고, 낮아진 기압이 코의 후각 수용체를 둔화시킨다."}, {"en": "As a result, human sensitivity to sweet and salty flavors plunges by roughly thirty percent in midair.", "ko": "그 결과 공중에서는 단맛과 짠맛에 대한 인간의 민감도가 약 30퍼센트 급감한다."}, {"en": "Receptors for savory 'umami' tastes, however, remain unaffected by cabin physics—making umami-rich tomato juice taste remarkably fuller above the clouds.", "ko": "그러나 감칠맛(우마미) 수용체는 기내 물리 환경의 영향을 받지 않아, 우마미가 풍부한 토마토 주스는 구름 위에서 유독 깊고 풍부하게 느껴진다.", "kill": true}], "insight": "우리가 '맛(flavor)'이라 부르는 감각의 80%는 후각과 환경 물리 조건에 좌우됩니다. 현상의 원인을 요리사가 아닌 '환경 시스템'에서 찾는 사고의 전환입니다."}, {"id": "g2_7", "title": "사건 #07 · 늑대를 풀었더니 강의 물길이 바뀐 공원", "mystery": "70년간 늑대가 사라졌던 미국 옐로스톤 국립공원에 생물학자들이 회색늑대 무리를 다시 풀어 놓았다. 그러자 몇 년 뒤 사슴 숫자만 줄어든 게 아니라, 놀랍게도 공원을 흐르는 '강의 물길과 강둑 지형' 자체가 안정되며 바뀌었다. 육식동물이 어떻게 강 지형을 바꿨을까?", "hypotheses": [{"id": "h1", "text": "늑대 무리가 강둑을 파헤쳐 굴을 만들면서 물의 흐름을 물리적으로 막았기 때문이다.", "correct": false}, {"id": "h2", "text": "늑대의 공포로 사슴이 강가를 떠나자 버드나무 숲이 되살아나 뿌리로 토양 침식을 막고 비버 댐까지 돌아왔기 때문이다.", "correct": true}, {"id": "h3", "text": "늑대가 도입된 해에 공원 강수량이 평소보다 두 배 늘어나 강폭이 자연히 좁아졌기 때문이다.", "correct": false}], "clues": [{"en": "In 1995, wildlife biologists reintroduced gray wolves into Yellowstone National Park after a seventy-year absence.", "ko": "1995년 야생 생물학자들은 70년간 자취를 감췄던 옐로스톤 국립공원에 회색늑대를 재도입했다."}, {"en": "The wolves' impact went far beyond hunting: the mere fear of predators drove elk away from open valley riverbanks.", "ko": "늑대의 영향은 사냥 숫자를 훨씬 넘어섰다: 포식자에 대한 두려움만으로 사슴(엘크)들이 탁 트인 계곡 강가를 떠났다."}, {"en": "With elk no longer grazing freely along the streams, willow and aspen saplings shot up, anchoring the eroding soil with their roots.", "ko": "사슴이 더 이상 강가에서 풀을 뜯지 않자 버드나무와 사시나무 묘목이 무성히 자라 뿌리로 침식되던 토양을 붙잡았다."}, {"en": "Beavers soon returned to build dams from the thriving willows, reshaping river channels and proving how a single keystone species can transform an entire landscape.", "ko": "곧 비버가 돌아와 번성한 버드나무로 댐을 지어 강 수로를 바꾸었고, 단 하나의 핵심종이 지형 전체를 바꿀 수 있음을 입증했다.", "kill": true}], "insight": "상위 포식자 하나의 변화가 먹이 사슬 아래로 연쇄 파급되어 지형까지 바꾸는 현상을 '영양 단계 연쇄 효과(Trophic Cascade)'라고 합니다."}, {"id": "g2_8", "title": "사건 #08 · 체스 대가가 5초 만에 판을 통째로 외웠는데 실패한 순간", "mystery": "심리학자들이 체스 그랜드마스터에게 실제 경기 중반 체스판을 5초간 보여 주었더니 25개 말의 위치를 거의 완벽히 복원했다. 그런데 똑같은 말을 '무작위로' 흩어 놓고 5초간 보여 주자, 그랜드마스터의 기억력이 일반 초보자와 똑같이 곤두박질쳤다. 왜?", "hypotheses": [{"id": "h1", "text": "체스 대가들은 타고난 사진 기억력이 아니라, 익숙한 전략 패턴을 의미 덩어리(청크)로 묶어 기억하기 때문이다.", "correct": true}, {"id": "h2", "text": "무작위 배치에서는 체스 말의 색깔이 너무 어지럽게 섞여 시야가 흐려졌기 때문이다.", "correct": false}, {"id": "h3", "text": "대가들이 무작위 배치를 규칙 위반으로 여겨 실험 협조를 일부러 거부했기 때문이다.", "correct": false}], "clues": [{"en": "Psychologists William Chase and Herbert Simon tested whether chess grandmasters simply possess superhuman photographic memory.", "ko": "심리학자 체이스와 사이먼은 체스 대가들이 단순히 초인적인 사진 기억력을 가졌는지 시험했다."}, {"en": "Shown a realistic mid-game board for just five seconds, grandmasters reconstructed nearly every piece accurately while novices struggled.", "ko": "실제 경기 중반 체스판을 단 5초간 보여 주자, 초보자가 헤매는 동안 대가들은 거의 모든 말을 정확히 복원했다."}, {"en": "Yet when the exact same pieces were scattered randomly in patterns impossible in real play, the grandmasters' advantage vanished completely.", "ko": "그러나 똑같은 말을 실제 경기에서 불가능한 패턴으로 무작위 배치하자, 대가들의 우위는 완전히 사라졌다."}, {"en": "Experts recall more not because they own larger raw memory storage, but because years of study let them group familiar pieces into meaningful strategic 'chunks.'", "ko": "전문가가 더 많이 기억하는 이유는 타고난 저장 용량이 커서가 아니라, 수년간의 학습으로 친숙한 말을 의미 있는 전략적 '청크(덩어리)'로 묶기 때문이다.", "kill": true}], "insight": "전문성의 핵심은 생짜 암기 용량이 아니라 정보를 의미 구조로 묶는 '청킹(Chunking)'입니다. 영어 독해도 단어 암기가 아닌 구문 청킹으로 뚫립니다."}, {"id": "g2_9", "title": "사건 #09 · 아무도 안 사는 '중간 사이즈 팝콘'을 메뉴에 남겨 두는 이유", "mystery": "영화관 매점에서 소(3달러)·대(7달러) 두 가지만 팔 때는 손님 대부분이 3달러 소 사이즈를 샀다. 그런데 아무도 잘 사지 않는 '중(6.5달러)' 사이즈를 메뉴에 끼워 넣자, 갑자기 7달러 대 사이즈 판매가 폭발했다. 왜?", "hypotheses": [{"id": "h1", "text": "중간 사이즈 컵이 너무 얇고 불편하게 제작되어 손님들이 어쩔 수 없이 큰 컵을 샀기 때문이다.", "correct": false}, {"id": "h2", "text": "6.5달러 중간 사이즈가 '미끼(Decoy)' 역할을 해, 단 50센트만 더 내는 7달러 대 사이즈를 엄청난 이득처럼 보이게 만들었기 때문이다.", "correct": true}, {"id": "h3", "text": "메뉴가 세 가지로 늘어나면 사람들이 가격을 읽기 귀찮아 무조건 맨 오른쪽 상품을 고르기 때문이다.", "correct": false}], "clues": [{"en": "Movie theaters frequently keep a middle cup size on the menu even when almost nobody buys it.", "ko": "영화관들은 거의 아무도 사지 않는데도 메뉴판에 중간 사이즈 컵을 자주 유지한다."}, {"en": "When offered only a $3 small popcorn and a $7 large popcorn, most shoppers picked the small one as $7 felt too steep.", "ko": "3달러 소형과 7달러 대형만 제시했을 때, 대부분은 7달러가 너무 비싸다고 느껴 소형을 골랐다."}, {"en": "Once researchers added a $6.50 medium option, buyers abruptly flooded toward the $7 large bag.", "ko": "연구진이 6.5달러짜리 중형 옵션을 추가하자, 구매자들은 갑자기 7달러 대형 봉지로 몰렸다."}, {"en": "Economists call this third choice a 'decoy': it is not meant to be bought itself, but to reshape how buyers compare the other two options.", "ko": "경제학자들은 이 세 번째 선택지를 '미끼(Decoy)'라 부른다: 스스로 팔리려는 게 아니라, 다른 두 선택지를 비교하는 기준을 비틀기 위해 설계된 것이다.", "kill": true}], "insight": "인간의 가치 판단은 절대적 기준이 아니라 주변 선택지와의 상대 비교에 흔들리는 '미끼 효과(Decoy Effect)'에 크게 좌우됩니다."}, {"id": "g2_10", "title": "사건 #10 · 19세기 의사들이 '염소수 손 씻기'를 하자 산모 사망률이 폭락한 이유", "mystery": "1840년대 비엔나 종합병원에서 의사들이 진료하는 제1산과 병동의 산모 사망률이 조산사 병동보다 무려 3배나 높았다. 의사들이 더 뛰어난 교육을 받았는데 왜 의사 병동이 훨씬 치명적이었을까?", "hypotheses": [{"id": "h1", "text": "의사들이 시신 부검실에서 나온 뒤 손을 씻지 않고 곧장 분만실 산모를 진찰해 보이지 않는 병원균을 옮겼기 때문이다.", "correct": true}, {"id": "h2", "text": "제1산과 병동의 창문이 북쪽을 향해 있어 겨울철 실내 온도가 훨씬 낮았기 때문이다.", "correct": false}, {"id": "h3", "text": "조산사 병동에는 원래 건강하고 젊은 산모들만 골라서 입원시켰기 때문이다.", "correct": false}], "clues": [{"en": "In 1847, physician Ignaz Semmelweis noticed that mothers in the doctors' maternity ward died at three times the rate of those in the midwives' ward.", "ko": "1847년 의사 이그나츠 제멜바이스는 의사 병동의 산모 사망률이 조산사 병동의 세 배에 달한다는 사실을 발견했다."}, {"en": "Both wards shared the same climate, food, and patient backgrounds—yet one daily routine set the two groups apart.", "ko": "두 병동은 기후·식단·환자 배경이 모두 같았지만, 단 하나의 일상 동선이 두 집단을 갈랐다."}, {"en": "Doctors routinely walked straight from conducting autopsies on dead bodies to delivering babies without washing their hands.", "ko": "의사들은 일상적으로 시신 부검을 마친 뒤 손을 씻지 않은 채 곧바로 아기를 받으러 걸어갔다."}, {"en": "Suspecting invisible contaminants clung to their skin, Semmelweis ordered staff to scrub with chlorinated lime—and mortality plunged within months.", "ko": "피부에 보이지 않는 오염물이 붙어 있다고 의심한 제멜바이스가 염소수로 손 씻기를 명령하자, 사망률은 몇 달 만에 급락했다.", "kill": true}], "insight": "두 집단의 조건이 같을 때 결과를 가르는 '단 하나의 차이 변수(통제 비교)'를 찾아낸 과학적 인과 추론의 고전 사례입니다."}, {"id": "g2_11", "title": "사건 #11 · 비 한 방울 안 오는 사막에서 딱정벌레가 매일 아침 물을 마시는 비법", "mystery": "아프리카 나미브 사막은 지구에서 가장 건조해 연못도 비도 거의 없다. 그런데 이곳의 작은 딱정벌레는 매일 새벽 모래언덕 꼭대기에 올라 물구나무를 서듯 등을 바람 쪽으로 기울이고 신선한 물을 벌컥벌컥 마신다. 어디서 물이 생겼을까?", "hypotheses": [{"id": "h1", "text": "모래언덕 꼭대기 지하 1m 아래에 숨어 있는 지하수를 긴 다리로 퍼 올리기 때문이다.", "correct": false}, {"id": "h2", "text": "등껍질의 친수성 돌기가 바다 안개 방울을 모으고, 주변의 발수성 수로가 물방울을 입으로 흘려보내기 때문이다.", "correct": true}, {"id": "h3", "text": "밤사이 사막의 선인장 잎에 맺힌 이슬을 등에 짊어지고 언덕 위로 올라오기 때문이다.", "correct": false}], "clues": [{"en": "In Africa's Namib Desert, rainfall is virtually nonexistent, yet a small darkling beetle thrives without ever locating a pond.", "ko": "아프리카 나미브 사막에는 비가 사실상 내리지 않지만, 작은 딱정벌레는 연못을 찾지 않고도 번성한다."}, {"en": "Each dawn, as cool ocean fog drifts inland, the beetle climbs a dune ridge and tilts its back directly into the breeze.", "ko": "매일 새벽 차가운 바다 안개가 내륙으로 밀려오면, 딱정벌레는 모래언덕 능선에 올라 등을 바람 쪽으로 기울인다."}, {"en": "Its wing covers combine two opposite textures: water-attracting bumps collect microscopic fog droplets until they merge into heavy beads.", "ko": "그 등껍질은 정반대 성질의 두 질감을 결합한다: 물을 끌어당기는(친수성) 돌기가 미세 안개 방울을 모아 무거운 물방울로 합친다."}, {"en": "Surrounding waxy, water-repelling channels then funnel those fresh droplets straight down into the beetle's mouth—inspiring modern fog-harvesting nets.", "ko": "이어 주변의 왁스질 발수(소수성) 수로가 신선한 물방울을 곧장 입으로 흘려보내며, 이는 현대의 안개 포집망 발명에 영감을 주었다.", "kill": true}], "insight": "상반된 두 성질(친수성 수집 + 소수성 운반)을 하나의 표면에 결합한 생체모방(Biomimicry)의 걸작입니다."}, {"id": "g2_12", "title": "사건 #12 · 도서관보다 적당한 카페 소음에서 창의적 해법이 더 잘 나온 이유", "mystery": "연구진이 참가자들을 '완벽히 조용한 방', '카페 수준의 적당한 소음(70dB)', '시끄러운 공사장 소음(85dB)' 세 방에 나누어 창의적 퍼즐을 풀게 했다. 결과는 뜻밖에도 무음 방이 아니라 '적당한 카페 소음 방'이 압도적 1위였다. 왜?", "hypotheses": [{"id": "h1", "text": "카페 소음 방에 커피 향을 몰래 뿌려 두어 참가자들의 카페인 각성 효과가 나타났기 때문이다.", "correct": false}, {"id": "h2", "text": "적당한 배경 소음이 약간의 인지적 마찰을 일으켜 뇌가 뻔한 일상 습관에서 벗어나 더 넓고 추상적인 연상을 하도록 밀어 주기 때문이다.", "correct": true}, {"id": "h3", "text": "조용한 방에서는 참가자들이 너무 편안해져 실험 도중 절반 이상이 잠들어 버렸기 때문이다.", "correct": false}], "clues": [{"en": "Researchers assigned volunteers to solve creative association puzzles under three sound levels: silent, moderate café chatter, and loud noise.", "ko": "연구진은 참가자들을 무음, 적당한 카페 소음, 시끄러운 소음 세 조건에 배정해 창의적 연상 퍼즐을 풀게 했다."}, {"en": "As expected, loud 85-decibel noise overwhelmed working memory and sharply harmed performance.", "ko": "예상대로 85데시벨의 시끄러운 소음은 작업 기억을 압도해 수행 능력을 크게 떨어뜨렸다."}, {"en": "Surprisingly, however, the moderate 70-decibel group generated significantly more original solutions than the completely silent room.", "ko": "그러나 놀랍게도 적당한 70데시벨 집단이 완전히 조용한 방보다 훨씬 더 독창적인 해법을 많이 만들어 냈다."}, {"en": "Psychologists concluded that mild ambient noise introduces just enough processing friction to nudge the mind out of narrow routine habits toward broader, abstract thinking.", "ko": "심리학자들은 약한 배경 소음이 뇌를 좁은 일상 습관에서 밀어내 더 넓고 추상적인 사고로 이끌 만큼의 딱 알맞은 처리 마찰을 제공한다고 결론지었다.", "kill": true}], "insight": "무조건 0(무음)이나 100(폭음)이 최선이 아니라, 적정 지점에서 최대 효율이 나오는 '역U자 곡선(골디락스 원리)'의 대표 사례입니다."}], "g3": [{"id": "g3_1", "title": "융합 #01 · 무균 놀이터 × 힌트 학습 앱", "domainA": "도시공학 · 발달심리", "textA": "City planners lowered climbing frames and covered playgrounds in flat rubber to remove every physical risk. Yet children raised in hyper-safe parks grew more anxious and struggled to judge real bodily limits.", "domainB": "인지심리 · 학습과학", "textB": "Study apps provide instant hints and pop-up answers so students glide smoothly without frustration. However, researchers warn that frictionless study weakens long-term retrieval compared with wrestling through errors.", "schemas": [{"id": "s1", "text": "감당 가능한 마찰·불편을 완전히 제거하면 단기 편의를 얻는 대신 장기적 자생력·역량이 약화된다.", "correct": true}, {"id": "s2", "text": "디지털 기기의 과도한 사용은 어린이들의 야외 신체 활동 시간을 심각하게 줄인다.", "correct": false, "trap": "[짜] 두 지문을 '스마트폰 vs 야외활동'으로 임의 연결"}, {"id": "s3", "text": "안전 규칙과 학습 도구는 항상 전문가가 엄격하게 통제해야 사고를 예방할 수 있다.", "correct": false, "trap": "[반] 과잉 보호·통제의 역설을 반대로 해석"}], "bridges": [{"id": "br1", "text": "매번 음성 GPS 안내만 따라 운전하던 사람이 폰 배터리가 꺼지자 익숙한 동네에서도 길을 완전히 잃어버렸다.", "correct": true, "why": "길 찾기라는 '건강한 인지 마찰'을 GPS가 제거해 공간 지각 능력이 퇴화한 동일 구조!"}, {"id": "br2", "text": "공공 도서관이 무료 코딩 강좌를 열어 지역 주민들의 취업률을 높였다.", "correct": false, "why": "접근성 확대의 순기능으로, 마찰 제거의 역설과는 다른 구조입니다."}, {"id": "br3", "text": "비행기 조종사가 착륙 전 체크리스트를 꼼꼼히 확인해 대형 사고를 막았다.", "correct": false, "why": "치명적 오류를 막는 안전 절차의 순기능 사례입니다."}], "analogyPrompt": "이 원리를 내 일상(게임·운동·우정)에 빗대어 1줄 비유로 남겨 보세요!"}, {"id": "g3_2", "title": "융합 #02 · 유전자 중복성 × 창고 예비 재고", "domainA": "진화생물학", "textA": "Duplicate genes look wasteful at first glance, yet when a harmful mutation hits one gene, the backup copy sustains the vital task—and even lets life evolve novel capabilities safely.", "domainB": "공급망 경제학", "textB": "Hyper-efficient factories eliminate spare inventory to maximize quarterly profits. When a port strike strikes a single link, however, lean systems shatter overnight, whereas modest backup stock keeps networks alive.", "schemas": [{"id": "s1", "text": "평시에는 비효율적 낭비처럼 보이는 여유분(중복성)이 위기 시 시스템 붕괴를 막는 핵심 보험이다.", "correct": true}, {"id": "s2", "text": "자연 생태계는 인간 공장보다 항상 더 적은 자원으로 더 높은 단기 수익을 낸다.", "correct": false, "trap": "[짜] 단기 수익 비교는 본문에 없음"}, {"id": "s3", "text": "유전적 돌연변이와 항구 파업은 사전에 완벽히 예측해 100% 차단할 수 있다.", "correct": false, "trap": "[반] 충격은 예측 불가하므로 여유분이 필요함"}], "bridges": [{"id": "br1", "text": "병원이 평소에 거의 쓰지 않는 비상 발전기와 예비 산소 탱크를 유지하는 비용을 감수한다.", "correct": true, "why": "평시엔 유휴 자산처럼 보이지만 정전 위기 시 생존을 지키는 '여유분(Redundancy)' 동일 구조!"}, {"id": "br2", "text": "인기 식당이 메뉴를 20개에서 3개로 줄여 조리 속도를 높였다.", "correct": false, "why": "단순화를 통한 집중 사례로, 예비 보험 구조와 다릅니다."}, {"id": "br3", "text": "시험 전날 밤을 새워 벼락치기를 했더니 다음 날 핵심 공식을 까먹었다.", "correct": false, "why": "수면 부족과 기억 정착의 문제입니다."}], "analogyPrompt": "‘낭비처럼 보이지만 나를 지켜 주는 나만의 여유분’을 한 줄로 적어 보세요!"}, {"id": "g3_3", "title": "융합 #03 · 1:1 축척 지도 × 과학 모델", "domainA": "지리학 · 지도학", "textA": "A map drawn at an exact one-to-one scale would cover the entire territory it tried to represent, offering zero navigational advantage over staring at the raw landscape itself.", "domainB": "과학철학 · 모델링", "textB": "Scientific models earn their explanatory power through strategic omission. By stripping away irrelevant noise and distorting minor details, abstraction reveals hidden relationships buried in messy data.", "schemas": [{"id": "s1", "text": "모든 세부를 완벽히 복사하는 것이 아니라 불필요한 정보를 의도적으로 생략·단순화해야 이해와 활용이 가능해진다.", "correct": true}, {"id": "s2", "text": "현대 지도와 과학 이론은 기술이 부족해서 어쩔 수 없이 부정확한 왜곡을 포함한다.", "correct": false, "trap": "[반] 결함이 아니라 의도적·전략적 조건임"}, {"id": "s3", "text": "데이터의 양이 많을수록 인간의 인지적 이해 속도는 비례해서 빨라진다.", "correct": false, "trap": "[반] 과도한 세부는 핵심 관계를 가림"}], "bridges": [{"id": "br1", "text": "지하철 노선도가 실제 터널의 굽은 곡선과 정확한 거리를 무시하고 직선과 환승역 중심으로 단순화해 그려진다.", "correct": true, "why": "실제 지형을 의도적으로 왜곡·생략함으로써 승객의 길 찾기 효율을 극대화한 동일 스키마!"}, {"id": "br2", "text": "박물관이 고대 도자기의 미세한 균열까지 3D 스캐너로 완벽히 복제해 보관한다.", "correct": false, "why": "보존 목적의 1:1 충실 복제로, 전략적 생략과 반대입니다."}, {"id": "br3", "text": "화가가 튜브 물감 덕분에 야외로 나가 변하는 햇빛을 직접 그렸다.", "correct": false, "why": "도구 혁신이 예술 사조를 바꾼 사례입니다."}], "analogyPrompt": "공부할 때 ‘과감히 버렸더니 오히려 더 잘 보였던 것’을 한 줄로 적어 보세요!"}, {"id": "g3_4", "title": "융합 #04 · 연잎 미세 돌기 × 상어 피부 홈", "domainA": "식물생체모방", "textA": "A lotus leaf is not smooth at all; millions of microscopic waxy bumps force water droplets to bead into spheres and roll away, sweeping mud off cleanly—inspiring self-cleaning skyscraper glass.", "domainB": "유체역학 · 해양생물", "textB": "Beneath a microscope, shark skin consists of tiny tooth-like ridges that break up swirling water drag, helping sharks glide faster—inspiring fuel-saving coatings for ship hulls.", "schemas": [{"id": "s1", "text": "매끄러운 평면보다 정교한 미세 요철(거친 구조)이 오히려 마찰·오염을 줄여 뛰어난 기능을 발휘할 수 있다.", "correct": true}, {"id": "s2", "text": "수중 생물들은 천적의 공격을 방어하기 위해 단단한 갑옷 피부를 진화시켰다.", "correct": false, "trap": "[짜] 연잎은 식물이며 방어 갑옷이 핵심이 아님"}, {"id": "s3", "text": "표면이 매끈할수록 물과 공기의 저항이 항상 최소화된다.", "correct": false, "trap": "[반] 매끈함 통념을 뒤집는 사례"}], "bridges": [{"id": "br1", "text": "골프공 표면에 수백 개의 오목한 홈(딤플)을 파 놓으면 매끈한 공보다 공기 저항이 줄어 훨씬 멀리 날아간다.", "correct": true, "why": "겉보기 매끈함 대신 미세 요철 구조로 유체 저항을 획기적으로 줄인 완벽한 동일 원리!"}, {"id": "br2", "text": "겨울철 빙판길에 모래를 뿌려 신발이 미끄러지지 않게 마찰력을 높였다.", "correct": false, "why": "저항·마찰을 '줄이는' 게 아니라 '높이는' 반대 방향입니다."}, {"id": "br3", "text": "도시 지붕에 하얀 페인트를 칠해 햇빛을 반사해 실내 온도를 낮췄다.", "correct": false, "why": "빛 반사율(알베도) 원리로 미세 요철과 다릅니다."}], "analogyPrompt": "‘겉보기엔 투박하거나 울퉁불퉁하지만 알고 보니 천재적인 설계’를 하나 떠올려 보세요!"}, {"id": "g3_5", "title": "융합 #05 · 체스 대가의 청킹 × 언어의 은유 틀", "domainA": "인지과학 · 전문가 기억", "textA": "Chess grandmasters reconstruct realistic mid-game boards effortlessly not because of larger raw memory, but because they group familiar pieces into meaningful strategic 'chunks.'", "domainB": "구술문학 · 기억 구조", "textB": "Ancient oral poets recited thousands of lines without scripts by organizing abstract events into rhythmic meters and fixed heroic formulas that acted as cognitive scaffolding.", "schemas": [{"id": "s1", "text": "인간의 기억과 사고력은 생짜 암기 용량이 아니라, 정보를 의미 있는 구조와 패턴으로 묶어내는 능력에서 극대화된다.", "correct": true}, {"id": "s2", "text": "고대 시인들과 체스 선수들은 선천적으로 남들보다 두 배 큰 뇌 용량을 타고났다.", "correct": false, "trap": "[반] 선천적 대용량이 아니라 구조화 기술이 핵심"}, {"id": "s3", "text": "문자 기록이 발명되면서 인간의 전략적 사고 능력은 완전히 퇴화했다.", "correct": false, "trap": "[극/짜] 체스 지문과 무관하며 과장됨"}], "bridges": [{"id": "br1", "text": "영어 독해 고수가 문장을 단어 하나씩 끊지 않고, 본선 뼈대와 수식어 덩어리(이원 괄호 청크)로 묶어 한눈에 이해한다.", "correct": true, "why": "낱개 정보(단어/말)를 의미 단위(청크)로 구조화해 작업 기억의 한계를 돌파하는 동일 원리!"}, {"id": "br2", "text": "무작위로 섞인 16자리 비밀번호를 암기 앱으로 매일 50번씩 소리 내어 외웠다.", "correct": false, "why": "구조화 없는 무작위 기계적 암기입니다."}, {"id": "br3", "text": "음악을 들으며 산책했더니 운동 피로감이 평소보다 줄어들었다.", "correct": false, "why": "주의 분산 효과로 구조화 기억과 무관합니다."}], "analogyPrompt": "내가 암기할 때 써먹는 ‘나만의 묶기(청킹) 비법’을 한 줄로 적어 보세요!"}, {"id": "g3_6", "title": "융합 #06 · 아카이브의 선택성 × 데이터셋의 범주화", "domainA": "역사학 · 기록 보관", "textA": "Archives are not neutral mirrors of the past. Limited space and institutional priorities force archivists to choose what survives and what is discarded—leaving historical silences.", "domainB": "데이터 과학 · 통계학", "textB": "Raw data never speak for themselves. Before a number enters a spreadsheet, humans decide what counts as measurable and how categories are bounded, silently erasing alternative distinctions.", "schemas": [{"id": "s1", "text": "객관적이고 중립적으로 보이는 기록과 수치조차, 무엇을 남기고 분류할지에 대한 인간의 선행적 선택이 이미 스며 있다.", "correct": true}, {"id": "s2", "text": "역사 문서와 통계 표는 모두 조작된 거짓이므로 학문적 근거로 삼아서는 안 된다.", "correct": false, "trap": "[극] 전면 불신이 아니라 비판적 독해 촉구"}, {"id": "s3", "text": "디지털 저장 공간이 무한해지면 인류의 모든 편향은 저절로 사라진다.", "correct": false, "trap": "[짜] 분류·범주화 선택 문제는 공간과 별개"}], "bridges": [{"id": "br1", "text": "평면 세계지도(메르카토르 도법)가 수학적 계산으로 그려졌지만, 어느 대륙을 중심에 두고 크게 보일지에 시대적 관점이 담겨 있다.", "correct": true, "why": "객관적 도구처럼 보이는 표상(기록·데이터·지도) 안에 숨은 선택과 관점이 담긴 동일 스키마!"}, {"id": "br2", "text": "공장 기계가 매시간 똑같은 규격의 볼트를 1,000개씩 생산한다.", "correct": false, "why": "물리적 표준 생산으로 정보 선택·해석 문제와 다릅니다."}, {"id": "br3", "text": "산호초가 수온 상승으로 공생 조류를 내보내며 하얗게 변하는 백화 현상을 겪는다.", "correct": false, "why": "자연 생태 반응입니다."}], "analogyPrompt": "일상에서 ‘객관적인 척하지만 사실 누군가의 기준이 숨어 있는 것’을 하나 적어 보세요!"}, {"id": "g3_7", "title": "융합 #07 · 물총새 부리 고속열차 × 흰개미집 자연 환기", "domainA": "철도공학 · 조류학", "textA": "Japan's flat-nosed bullet trains caused thunderous booms exiting tunnels. Modeling the train's nose after a kingfisher's narrow beak—which dives into water with zero splash—eliminated the boom and cut electricity use.", "domainB": "건축학 · 생태공학", "textB": "African termite mounds keep indoor temperatures steady despite scorching savanna swings via tiny wind-driven tunnels. Architects copied this passive airflow to design office towers using 90% less air-conditioning.", "schemas": [{"id": "s1", "text": "수백만 년의 진화로 검증된 자연 생물의 구조 원리를 인간 공학에 옮겨 오면 에너지와 소음 같은 난제를 혁신적으로 풀 수 있다.", "correct": true}, {"id": "s2", "text": "현대 건축과 고속철도는 야생 동물의 서식지를 파괴하는 가장 큰 원인이다.", "correct": false, "trap": "[짜] 환경 파괴는 두 지문의 공통 논지가 아님"}, {"id": "s3", "text": "강력한 전기 모터와 대형 에어컨을 투입해야만 극한 환경의 공학 문제를 해결할 수 있다.", "correct": false, "trap": "[반] 오히려 전기·냉방 에너지를 대폭 줄인 자연 원리 모방"}], "bridges": [{"id": "br1", "text": "엔지니어가 산책 중 개 털에 달라붙은 우엉 열매의 미세 갈고리를 현미경으로 관찰해 벨크로(찍찍이)를 발명했다.", "correct": true, "why": "자연의 진화적 구조(우엉 갈고리)를 관찰해 인간 기술로 전이한 완벽한 생체모방(Biomimicry) 동일 스키마!"}, {"id": "br2", "text": "도시에 나무를 베고 아스팔트 도로를 넓혔더니 여름철 열섬 현상이 심해졌다.", "correct": false, "why": "자연 원리 모방이 아니라 인공 포장 부작용 사례입니다."}, {"id": "br3", "text": "학생이 시험 전날 형광펜으로 교과서 전체를 칠했더니 핵심이 보이지 않았다.", "correct": false, "why": "학습 전략의 비효율성 사례입니다."}], "analogyPrompt": "자연 속에서 공학 아이디어로 훔쳐 오고 싶은 동물·식물의 능력을 한 줄로 적어 보세요!"}, {"id": "g3_8", "title": "융합 #08 · QWERTY 자판 고착 × 철도 표준 궤간", "domainA": "기술사 · 표준화", "textA": "The QWERTY keyboard was arranged in the 1870s to prevent mechanical typewriter bars from jamming. Although faster layouts exist today, billions of glass touchscreens keep QWERTY because retraining everyone costs too much.", "domainB": "교통사 · 경제사", "textB": "Many modern railway tracks still follow a track width originally set to match nineteenth-century horse-drawn coal wagons. Once tunnels, bridges, and trains locked into that width, switching to wider, stabler tracks became prohibitively expensive.", "schemas": [{"id": "s1", "text": "초기의 역사적 우연으로 굳어진 표준은 더 우수한 대안이 나와도 막대한 전환 비용 때문에 그대로 유지되는 '경로 의존성'을 띤다.", "correct": true}, {"id": "s2", "text": "기술 시장에서는 언제나 가장 빠르고 효율적인 설계가 옛 방식을 즉시 대체한다.", "correct": false, "trap": "[반] 더 나은 대안이 있어도 옛 표준이 유지되는 현상"}, {"id": "s3", "text": "19세기 기계 공학자들은 현대 디지털 엔지니어보다 훨씬 뛰어난 예측력을 가졌다.", "correct": false, "trap": "[짜] 예측력이 아니라 전환 비용(lock-in)이 원인"}], "bridges": [{"id": "br1", "text": "영어 철자법이 수백 년 전 발음 변화 이후 비합리적으로 남았지만, 전 세계 교과서·사전·출판물을 바꿀 수 없어 그대로 쓰인다.", "correct": true, "why": "초기 관습이 거대한 네트워크에 잠겨(Lock-in) 비효율이 남아도 교체하기 어려운 완벽한 경로 의존성 동일 스키마!"}, {"id": "br2", "text": "스마트폰이 등장하자 몇 년 만에 필름 카메라 시장이 급격히 축소되었다.", "correct": false, "why": "신기술이 구기술을 빠르게 대체한 사례로 경로 고착과 반대입니다."}, {"id": "br3", "text": "해상 크로노미터 발명으로 선원들이 정확한 경도를 측정하게 되었다.", "correct": false, "why": "기술적 난제 돌파 사례입니다."}], "analogyPrompt": "‘더 좋은 방법이 있는데도 다들 익숙해서 못 바꾸는 일상 속 QWERTY’를 하나 적어 보세요!"}, {"id": "g3_9", "title": "융합 #09 · 스포트라이트 효과 × 행위자-관찰자 편향", "domainA": "사회심리 · 자기인식", "textA": "Students wearing an embarrassing T-shirt into a lecture hall estimated half the room noticed it, yet fewer than a quarter looked up. Living at the center of our own mental stage makes us exaggerate how closely others watch us.", "domainB": "귀인이론 · 인지심리", "textB": "When athletes miss a shot, they blame external conditions like a slippery floor; when teammates make the exact same error, they blame carelessness. We feel our own situational pressures directly, whereas we see only another person's face.", "schemas": [{"id": "s1", "text": "인간은 '자기 시점의 내부 정보'에만 과도하게 접근할 수 있기 때문에, 나와 타인을 바라보는 해석 사이에 구조적 비대칭 편향이 생긴다.", "correct": true}, {"id": "s2", "text": "운동선수와 대학생은 타인의 외모나 실수에 대해 평균보다 훨씬 가혹한 평가를 내린다.", "correct": false, "trap": "[예] 특정 집단의 성격 문제가 아니라 보편적 시점 비대칭"}, {"id": "s3", "text": "사람들은 대부분 자신보다 타인의 감정을 더 정확하고 객관적으로 파악한다.", "correct": false, "trap": "[반] 자기 중심 시야로 인한 왜곡이 핵심"}], "bridges": [{"id": "br1", "text": "내가 약속에 5분 늦으면 '차가 갑자기 막혀서 어쩔 수 없었다'고 여기지만, 친구가 5분 늦으면 '시간 관념이 없는 사람'으로 판단한다.", "correct": true, "why": "나의 상황 정보는 선명하고 타인의 상황 정보는 보이지 않아 발생하는 동일한 시점 비대칭 편향!"}, {"id": "br2", "text": "전문가가 기초 동작을 자동화해 초보자에게 설명할 때 중간 단계를 건너뛴다.", "correct": false, "why": "지식의 저주(자동화로 인한 망각) 사례로 약간 다른 축입니다."}, {"id": "br3", "text": "무료 시식 치즈를 받아먹고 나니 미안해서 한 팩을 사게 되었다.", "correct": false, "why": "상호성 원리 사례입니다."}], "analogyPrompt": "‘내 입장과 남의 입장의 카메라 각도 차이’를 느꼈던 경험을 한 줄로 적어 보세요!"}, {"id": "g3_10", "title": "융합 #10 · 아스팔트 산란 곤충 × 유리 빌딩 충돌 철새", "domainA": "행동생태학 · 곤충학", "textA": "Aquatic insects locate ponds by scanning for polarized light reflected off water. When humans pave dry parking lots with dark asphalt that mimics that exact sheen, insects lay eggs on hot pavement where no larva survives.", "domainB": "조류생태학 · 도시환경", "textB": "Nocturnal migrating songbirds evolved over millennia to navigate by faint starlight. Towering glass skyscrapers lit brightly until dawn hijack that ancient guidance instinct, luring millions of birds into fatal collisions.", "schemas": [{"id": "s1", "text": "오랜 진화 동안 생존을 지켜 주던 본능적 감각 신호가 급격한 인공 환경에 의해 납치되면서 오히려 치명적 함정으로 돌변한다.", "correct": true}, {"id": "s2", "text": "야생 동물들은 지능이 낮아 자연 상태에서도 생존에 유리한 서식지를 찾지 못한다.", "correct": false, "trap": "[반] 자연에서는 매우 정교하고 유용했던 생존 본능임"}, {"id": "s3", "text": "도시의 아스팔트와 야간 조명은 야생 생물의 새로운 번식지를 넓혀 준다.", "correct": false, "trap": "[반] 치명적 생존 위협(생태적 함정)이 핵심"}], "bridges": [{"id": "br1", "text": "달빛 반사만 보고 바다로 기어가도록 진화한 갓 부화한 바다거북이, 해변 호텔의 밝은 인공조명을 바다로 착각해 내륙으로 기어가다 탈수된다.", "correct": true, "why": "진화적 감각 나침반(달빛)을 인공 환경(호텔 불빛)이 납치해 생존을 위협하는 완벽한 '생태적 함정(Ecological Trap)' 동일 스키마!"}, {"id": "br2", "text": "고래 사체가 심해 바닥에 가라앉아 수십 년간 심해 생물들의 오아시스가 된다.", "correct": false, "why": "자연 생태계의 영양 순환 사례입니다."}, {"id": "br3", "text": "다시마 숲이 바닷물 속 이산화탄소를 흡수해 해안 침식을 막는다.", "correct": false, "why": "해양 생태계의 기후 보호 기능입니다."}], "analogyPrompt": "현대인의 뇌에서도 ‘옛 생존 본능이 현대 환경에 납치된 사례’(예: 설탕·쇼츠 알림)를 한 줄로 적어 보세요!"}, {"id": "g3_11", "title": "융합 #11 · 숲속 균류 네트워크 × 기러기 V자 편대", "domainA": "산림생태학", "textA": "Rather than competing strictly alone, forest trees link roots via underground fungal threads ('Wood Wide Web'), sending carbon to shaded seedlings and sharing chemical alerts against incoming pests.", "domainB": "동물행동학 · 유체역학", "textB": "Migrating geese fly in a V-formation so trailing birds ride the wingtip updraft, extending range by 70%. When the front leader tires cutting undisturbed air, it drops back and a rested flockmate rotates forward.", "schemas": [{"id": "s1", "text": "자연은 무자비한 단독 경쟁만의 무대가 아니라, 자원 공유와 역할 교대라는 정교한 협력을 통해 집단 전체의 생존 효율을 극대화한다.", "correct": true}, {"id": "s2", "text": "생태계에서는 가장 힘센 한 개체가 모든 자원을 독점해야 무리가 살아남는다.", "correct": false, "trap": "[반] 독점이 아니라 나눔·교대 협력이 핵심"}, {"id": "s3", "text": "식물과 조류는 인간과 똑같은 음성 언어를 사용해 이동 계획을 합의한다.", "correct": false, "trap": "[짜] 음성 언어가 아니라 화학 신호·기류 활용"}], "bridges": [{"id": "br1", "text": "영하 40도 남극 겨울에 황제펭귄 수천 마리가 빽빽이 뭉쳐 열 손실을 절반으로 줄이고, 바깥쪽 추운 펭귄과 안쪽 펭귄이 파도처럼 자리를 교대한다.", "correct": true, "why": "개별 경쟁 대신 에너지 공유와 순환 교대로 극한 생존을 돌파하는 완벽한 생태 협력 동일 스키마!"}, {"id": "br2", "text": "박쥐와 나방이 초음파 탐지와 교란 클릭으로 수백만 년째 치열한 군비 경쟁을 벌인다.", "correct": false, "why": "종간 포식-방어 군비 경쟁 사례입니다."}, {"id": "br3", "text": "식물이 애벌레 씹는 진동을 감지해 잎에 쓴 방어 물질을 분비한다.", "correct": false, "why": "개체의 화학적 자기 방어 사례입니다."}], "analogyPrompt": "학교 팀플이나 친구 관계에서 ‘기러기 선두 교대’처럼 작동하는 좋은 협력 방식을 한 줄로 적어 보세요!"}, {"id": "g3_12", "title": "융합 #12 · 근육 미세 파열과 휴식 × 수면 중 뇌 기억 정착", "domainA": "스포츠생리학", "textA": "Muscles do not actually grow stronger during intense lifting; workouts create microscopic tears. Real strength develops afterward during rest days, when the body repairs and rebuilds fibers thicker than before.", "domainB": "수면신경과학", "textB": "Sleep is not a passive shutdown. During deep sleep, brain spaces widen to flush out toxic waste while the brain replays newly learned facts and strengthens fragile memory circuits—so all-nighters actually impair recall.", "schemas": [{"id": "s1", "text": "진짜 성장과 실력 정착은 쉼 없이 몰아붙이는 활동 순간이 아니라, 자극 이후의 충분한 휴식과 회복 주기 속에서 완성된다.", "correct": true}, {"id": "s2", "text": "운동과 공부 모두 하루도 쉬지 않고 투입 시간을 늘릴수록 성과가 정비례한다.", "correct": false, "trap": "[반] 휴식 무시는 부상과 기억 저하 유발"}, {"id": "s3", "text": "격렬한 운동이나 낯선 학습 자극 없이 잠만 많이 자면 근력과 지식이 저절로 늘어난다.", "correct": false, "trap": "[반] 앞선 자극(미세 파열·학습)과 뒤따르는 회복의 짝이 필요"}], "bridges": [{"id": "br1", "text": "교사가 질문을 던진 뒤 바로 답을 재촉하지 않고 3~5초간 침묵의 멈춤을 주자, 학생들의 사고가 깊어지고 논리적 답변이 쏟아졌다.", "correct": true, "why": "자극 투입 직후 '멈춤과 처리 시간'을 확보해야 진짜 내면화와 성장이 일어나는 동일 원리!"}, {"id": "br2", "text": "운동 전 차가운 근육에 긴 정적 스트레칭을 했더니 순간 점프력이 살짝 떨어졌다.", "correct": false, "why": "준비운동 방식의 차이로, 회복기 성장과는 다른 축입니다."}, {"id": "br3", "text": "시험 전날 밤새워 공부했더니 다음 날 아침 평소보다 집중력이 더 맑아졌다.", "correct": false, "why": "지문 내용과 정반대인 거짓 사례입니다."}], "analogyPrompt": "‘쉬는 시간이 낭비가 아니라 실력이 굳는 시간’임을 체감했던 경험을 한 줄로 적어 보세요!"}], "g4": [{"id": "g4_1", "title": "시뮬레이션 #01 · 병원 생존율 100% 랭킹제", "context": "A government health agency decides to publish hospital rankings based strictly on a single number: surgical survival rate.", "flip": "조건 비틀기: 모든 병원의 예산과 평판이 오직 '수술 생존율 순위' 단 하나로만 결정된다면?", "stage1": {"q": "STEP 1 (1차 즉각 반응): 병원 경영진과 외과 팀은 당장 어떤 선택을 하게 될까?", "opts": [{"text": "생존율 수치를 지키기 위해 사망 위험이 높은 중증 응급 환자의 수술을 은밀히 거절하거나 타 병원으로 넘긴다.", "correct": true, "delta": [5, -30, -10]}, {"text": "모든 병원이 중증 희귀질환 환자를 서로 먼저 받겠다고 경쟁한다.", "correct": false, "delta": [-10, 0, 0]}, {"text": "수술실 조명과 대기실 인테리어를 화려하게 바꾼다.", "correct": false, "delta": [0, -5, 0]}]}, "stage2": {"q": "STEP 2 (2차 역설 부작용): 1년 뒤 사회 전체에는 어떤 나비효과가 터질까?", "opts": [{"text": "표면적인 병원 평균 생존율은 올라가지만, 정작 수술이 가장 절실한 위중증 환자들이 치료받지 못해 전체 사망률이 악화된다.", "correct": true, "delta": [-15, -25, -5]}, {"text": "가벼운 감기 환자들의 병원 방문이 줄어 의료비가 절반으로 떨어진다.", "correct": false, "delta": [0, 0, 0]}, {"text": "모든 외과 의사가 내과로 전과해 수술 자체가 사라진다.", "correct": false, "delta": [-20, 0, 0]}]}, "stage3": {"q": "STEP 3 (시스템 균형 규칙 설계): 평가의 투명성은 지키면서 중증 환자 기피를 막는 최선의 규칙은?", "opts": [{"text": "환자의 중증도를 반영한 '위험도 보정 생존율'을 도입하고, 고난도 수술 수용 병원에 별도 가산점을 준다.", "correct": true, "delta": [30, 35, 25]}, {"text": "병원 평가 제도 자체를 완전히 폐지하고 어떤 의료 데이터도 공개하지 않는다.", "correct": false, "delta": [5, -15, -10]}, {"text": "생존율이 95% 미만인 병원은 다음 날 즉시 문을 닫게 처벌을 강화한다.", "correct": false, "delta": [-25, -30, -20]}]}, "law": "굿하트의 법칙(Goodhart's Law): 지표가 목표 자체가 되는 순간, 그 지표는 본래의 목적(환자 살리기)을 왜곡하기 시작합니다."}, {"id": "g4_2", "title": "시뮬레이션 #02 · 5초 AI 정답 힌트 안경", "context": "Every high school student receives smart glasses programmed to display step-by-step hints whenever the student hesitates on a problem for 5 seconds.", "flip": "조건 비틀기: 전국 모든 교실에서 5초만 멈칫해도 AI가 자동으로 정답 풀이 힌트를 띄워 준다면?", "stage1": {"q": "STEP 1 (1차 즉각 반응): 도입 첫 주, 교실과 숙제 현장에는 어떤 변화가 생길까?", "opts": [{"text": "숙제 완료 속도가 극적으로 빨라지고, 막힘으로 인한 짜증이 사라져 모두가 실력이 늘었다고 착각한다.", "correct": true, "delta": [10, 5, -25]}, {"text": "학생들이 힌트가 귀찮아서 첫날부터 전부 안경을 서랍에 넣어 둔다.", "correct": false, "delta": [0, 0, 0]}, {"text": "수학·영어 교과서 분량이 즉시 3배로 두꺼워진다.", "correct": false, "delta": [0, 0, 0]}]}, "stage2": {"q": "STEP 2 (2차 역설 부작용): 6개월 뒤, 안경을 벗고 치르는 실전 지필고사에서는 어떤 일이 벌어질까?", "opts": [{"text": "스스로 기억을 인출하고 버티는 뇌 회로가 약화되어, 낯선 문제 앞에서 5초 만에 사고가 멈추고 백지화된다.", "correct": true, "delta": [-20, -10, -30]}, {"text": "힌트를 너무 많이 봐서 안경 없이도 모든 문제가 암산으로 풀린다.", "correct": false, "delta": [0, 0, 0]}, {"text": "교사들이 할 일이 너무 많아져 야근이 세 배로 늘어난다.", "correct": false, "delta": [0, 0, 0]}]}, "stage3": {"q": "STEP 3 (시스템 균형 규칙 설계): AI의 장점을 살리면서도 스스로 생각하는 근육을 지키는 '건강한 마찰' 규칙은?", "opts": [{"text": "학생이 먼저 자기 가설이나 오답 시도를 2번 입력해야만, 정답 대신 '확인 질문 1개'를 주는 지연 힌트 모드를 적용한다.", "correct": true, "delta": [25, 25, 40]}, {"text": "5초를 1초로 줄여 아예 문제를 읽기도 전에 답을 알려 준다.", "correct": false, "delta": [-20, -10, -35]}, {"text": "학교 내 모든 전자기기와 사전 검색을 전면 금지한다.", "correct": false, "delta": [5, -10, -5]}]}, "law": "인지적 외주화(Cognitive Offloading) & 바람직한 어려움: AI가 사고의 출발 버튼까지 대신 눌러 주면 인간의 인출 근육이 퇴화합니다."}, {"id": "g4_3", "title": "시뮬레이션 #03 · 연비 2배 기적의 엔진", "context": "Engineers invent an affordable car engine that travels twice as far per liter of fuel, cutting per-kilometer driving costs in half.", "flip": "조건 비틀기: 기름값이 절반으로 줄어드는 초고효율 엔진이 별도의 교통 정책 없이 전국에 보급된다면?", "stage1": {"q": "STEP 1 (1차 즉각 반응): 운전 비용이 반값이 된 소비자들은 어떻게 행동할까?", "opts": [{"text": "운전이 훨씬 저렴해지자 기차 대신 자가용 장거리 여행을 늘리고, 더 크고 무거운 대형 SUV를 구매한다.", "correct": true, "delta": [5, 0, -10]}, {"text": "아낀 기름값만큼 자동차 운행 거리도 자발적으로 절반으로 줄인다.", "correct": false, "delta": [0, 0, 0]}, {"text": "모든 운전자가 자동차를 팔고 자전거로 출퇴근하기 시작한다.", "correct": false, "delta": [0, 0, 0]}]}, "stage2": {"q": "STEP 2 (2차 역설 부작용): 5년 뒤 국가 전체의 총 연료 소비량과 탄소 배출량은 어떻게 변할까?", "opts": [{"text": "개별 차량의 효율은 높아졌지만 전체 주행량과 대형차 비율이 폭증해 총 에너지 소비는 기대만큼 줄지 않거나 오히려 늘어난다.", "correct": true, "delta": [-25, -15, -5]}, {"text": "전 세계 석유 생산량이 정확히 50% 감소해 주유소 절반이 사라진다.", "correct": false, "delta": [0, 0, 0]}, {"text": "엔진 효율이 너무 높아 도로 아스팔트가 녹아내린다.", "correct": false, "delta": [0, 0, 0]}]}, "stage3": {"q": "STEP 3 (시스템 균형 규칙 설계): 기술 효율 혁신이 실제 총에너지 절감으로 이어지게 만드는 조합은?", "opts": [{"text": "고효율 기술 보급과 함께 탄소세·도심 혼잡통행료로 총수요를 관리하고 그 재원을 대중교통 확충에 투입한다.", "correct": true, "delta": [35, 30, 25]}, {"text": "고효율 엔진의 판매를 법으로 금지하고 구형 저연비 엔진만 쓰게 한다.", "correct": false, "delta": [-20, -20, -15]}, {"text": "운전자들의 양심에만 맡기고 어떤 도로·연료 정책도 건드리지 않는다.", "correct": false, "delta": [-10, -5, -5]}]}, "law": "제번스의 역설(Jevons Paradox / 반동 효과): 기술 효율 향상만으로는 총소비가 줄지 않으며, 수요 관리 설계가 함께 가야 합니다."}, {"id": "g4_4", "title": "시뮬레이션 #04 · 클릭 100% 뉴스 추천 피드", "context": "A giant social news platform optimizes its recommendation engine purely for one goal: maximizing clicks and one-tap shares.", "flip": "조건 비틀기: 플랫폼 알고리즘이 오직 '클릭 수와 원탭 공유 수'만 극대화하도록 설정된다면?", "stage1": {"q": "STEP 1 (1차 즉각 반응): 알고리즘이 피드 맨 위에 가장 많이 띄워 주는 콘텐츠 유형은?", "opts": [{"text": "차분한 팩트체크 기사보다 즉각적 분노·공포·편 가르기를 자극하는 선정적 헤드라인이 최상단을 점령한다.", "correct": true, "delta": [-10, -20, -15]}, {"text": "양쪽 입장을 50:50으로 균형 있게 정리한 긴 학술 보고서가 1위를 차지한다.", "correct": false, "delta": [0, 0, 0]}, {"text": "광고가 전혀 없는 지역 날씨 예보가 가장 많이 공유된다.", "correct": false, "delta": [0, 0, 0]}]}, "stage2": {"q": "STEP 2 (2차 역설 부작용): 시간이 흐른 뒤 이용자들의 정보 생태계는 어떻게 변질될까?", "opts": [{"text": "이용자들이 자기 기존 신념만 확인하는 '반향실(Echo Chamber)'에 갇히고, 미검증 루머가 반사 클릭으로 폭증한다.", "correct": true, "delta": [-25, -25, -20]}, {"text": "모든 이용자가 서로 다른 정치적 관점을 깊이 이해하게 된다.", "correct": false, "delta": [0, 0, 0]}, {"text": "사람들이 뉴스에 질려 종이 신문 구독률이 10배 급증한다.", "correct": false, "delta": [0, 0, 0]}]}, "stage3": {"q": "STEP 3 (시스템 균형 규칙 설계): 표현의 자유를 억압하지 않으면서 반사적 왜곡 확산을 줄이는 설계는?", "opts": [{"text": "기사를 열어 보지 않고 공유를 누르면 '본문을 먼저 읽으시겠습니까?' 확인 팝업(건설적 마찰)을 띄우고, 피드에 다양한 관점 슬롯을 일정 비율 배치한다.", "correct": true, "delta": [30, 35, 30]}, {"text": "공유 버튼 자체를 없애고 모든 기사를 정부가 사전 검열한다.", "correct": false, "delta": [-10, -30, -25]}, {"text": "클릭 수가 많은 자극적 기사에 보너스 상금을 더 지급한다.", "correct": false, "delta": [-25, -25, -20]}]}, "law": "주의력 경제 & 건설적 마찰(Constructive Friction): '무마찰 원탭'은 반사적 분노를 키우므로, 짧은 숙고의 틈을 설계하는 것이 핵심입니다."}, {"id": "g4_5", "title": "시뮬레이션 #05 · 단일 수종 초고속 조림 숲", "context": "State foresters clear messy, mixed-species forests and replant neat rows of a single fast-growing spruce tree to maximize timber output.", "flip": "조건 비틀기: 잡목과 썩은 통나무를 모두 밀어내고 오직 수익성 1위인 단일 수종만 줄 맞춰 심는다면?", "stage1": {"q": "STEP 1 (1차 즉각 반응): 첫 세대(20~30년) 동안 숲과 목재 수확량에는 어떤 일이 생길까?", "opts": [{"text": "목재량 계산과 벌목이 쉬워져 단기 수확량이 급증하고, 행정 보고서상 대성공처럼 보인다.", "correct": true, "delta": [15, 0, -15]}, {"text": "심자마자 첫해 겨울에 나무들이 한 그루도 자라지 못하고 죽는다.", "correct": false, "delta": [0, 0, 0]}, {"text": "야생 동물 종의 다양성이 즉시 5배로 늘어난다.", "correct": false, "delta": [0, 0, 0]}]}, "stage2": {"q": "STEP 2 (2차 역설 부작용): 2세대 이후 강풍이나 특정 해충이 닥치면 어떤 재앙이 벌어질까?", "opts": [{"text": "모든 나무가 같은 수종·같은 얕은 뿌리 구조를 공유해 단 한 번의 해충·폭풍에 숲 전체가 동시 붕괴하고 토양 지력도 고갈된다.", "correct": true, "delta": [-35, -10, -15]}, {"text": "나무들이 서로 같은 종이라 영양분을 더 잘 나눠 주어 태풍을 완벽히 막아낸다.", "correct": false, "delta": [0, 0, 0]}, {"text": "목재 가격이 너무 비싸져 모든 건물이 유리로만 지어진다.", "correct": false, "delta": [0, 0, 0]}]}, "stage3": {"q": "STEP 3 (시스템 균형 규칙 설계): 지속 가능한 목재 생산과 생태 회복력을 동시에 지키는 산림 설계는?", "opts": [{"text": "다양한 수종과 연령대의 나무를 혼합 식재하고, 토양 균류와 양분을 지키는 고사목·하층 식생을 일정 비율 보존한다.", "correct": true, "delta": [35, 25, 30]}, {"text": "해충을 막기 위해 숲 전체에 매일 대량의 화학 살충제를 공중 살포한다.", "correct": false, "delta": [-20, -15, -20]}, {"text": "아예 목재 사용을 전면 중단하고 모든 숲을 콘크리트 담장으로 봉쇄한다.", "correct": false, "delta": [-10, -15, -10]}]}, "law": "단일화의 취약성(Fragility of Monoculture): 관리 편의를 위해 복잡성과 다양성을 지우면, 시스템 전체가 단일 충격에 취약해집니다."}, {"id": "g4_6", "title": "시뮬레이션 #06 · 공유 어장 전면 무료 개방", "context": "A rich coastal fishery is opened to all local boats with zero catch limits, zero communication, and zero shared rules.", "flip": "조건 비틀기: 누구나 제한 없이 잡을 수 있는 공유 어장을 아무런 공동체 규칙 없이 방치한다면?", "stage1": {"q": "STEP 1 (1차 즉각 반응): 개별 어부 입장에서 가장 합리적으로 보이는 행동은?", "opts": [{"text": "‘내가 아껴도 어차피 내일 남이 다 잡아갈 것’이라 판단해, 각자 배를 키워 최대한 많이 잡아 올린다.", "correct": true, "delta": [0, -20, -10]}, {"text": "서로 말하지 않아도 모든 어부가 자발적으로 어획량을 절반으로 줄인다.", "correct": false, "delta": [0, 0, 0]}, {"text": "물고기가 너무 많아 어부들이 자발적으로 어업을 그만둔다.", "correct": false, "delta": [0, 0, 0]}]}, "stage2": {"q": "STEP 2 (2차 역설 부작용): 몇 년 뒤 이 어장과 마을 경제에는 어떤 결과가 찾아올까?", "opts": [{"text": "개별적 합리성이 집단적 남획으로 이어져 치어까지 씨가 마르고, 어장 전체가 붕괴해 모두가 생계를 잃는다.", "correct": true, "delta": [-35, -25, -10]}, {"text": "어획량이 늘어난 덕에 마을이 영구적으로 번영한다.", "correct": false, "delta": [0, 0, 0]}, {"text": "바닷물 염도가 급격히 낮아져 민물고기가 대신 서식한다.", "correct": false, "delta": [0, 0, 0]}]}, "stage3": {"q": "STEP 3 (시스템 균형 규칙 설계): 엘리너 오스트롬의 연구처럼 어장을 지속 가능하게 살리는 최선의 해법은?", "opts": [{"text": "어민들이 직접 얼굴을 맞대고 시즌별 어획 쿼터와 그물 규격을 합의한 뒤, 공정한 상호 감시와 단계적 제재 규칙을 운영한다.", "correct": true, "delta": [35, 35, 30]}, {"text": "어민 의견을 전혀 듣지 않고 바닷가 접근을 영구히 전면 봉쇄한다.", "correct": false, "delta": [-5, -25, -15]}, {"text": "잡는 물고기마다 보조금을 지급해 더 큰 어선을 사도록 장려한다.", "correct": false, "delta": [-30, -20, -20]}]}, "law": "공유지의 비극 & 자치 규범(Ostrom's Commons): 무규칙 개방은 파국을 부르지만, 당사자 간 투명한 소통·합의·상호 감시는 지속 가능성을 엽니다."}, {"id": "g4_7", "title": "시뮬레이션 #07 · 초강력 대낮 투광등 가로등 프로젝트", "context": "To make residential streets feel safer at night, a city replaces soft lamps with ultra-bright, unshielded glaring floodlights on every block.", "flip": "조건 비틀기: ‘밝을수록 무조건 안전하다’고 믿고 주택가 전체에 눈부신 초강력 투광등을 무차별 설치한다면?", "stage1": {"q": "STEP 1 (1차 즉각 반응): 투광등이 켜진 첫날 밤, 골목의 빛과 그림자에는 어떤 물리적 변화가 생길까?", "opts": [{"text": "강한 직사광 바로 옆에 칠흑같이 짙은 그림자 사각지대가 생기고, 빛을 마주 본 보행자의 야간 시력이 순간 마비된다.", "correct": true, "delta": [-15, -10, -10]}, {"text": "도시 전체에서 모든 그림자가 물리적으로 100% 사라진다.", "correct": false, "delta": [0, 0, 0]}, {"text": "밤하늘의 별이 전보다 열 배 더 선명하게 관측된다.", "correct": false, "delta": [0, 0, 0]}]}, "stage2": {"q": "STEP 2 (2차 역설 부작용): 몇 달 뒤 주민 안전과 도시 생태계에는 어떤 나비효과가 번질까?", "opts": [{"text": "사각지대와 눈부심 때문에 오히려 야간 보행·운전 시야가 악화되고, 철새 충돌과 야행성 곤충 감소 등 빛 공해가 심화된다.", "correct": true, "delta": [-25, -20, -15]}, {"text": "전력 소비가 줄어들고 도시 야생동물 개체 수가 두 배로 늘어난다.", "correct": false, "delta": [0, 0, 0]}, {"text": "모든 주민이 선글라스를 쓰고 밤에 산책하는 유행이 정착한다.", "correct": false, "delta": [0, 0, 0]}]}, "stage3": {"q": "STEP 3 (시스템 균형 규칙 설계): 야간 안전과 생태계·시야를 동시에 지키는 최선의 도시 조명 설계는?", "opts": [{"text": "위쪽 빛 번짐을 막는 하향 차폐 등기구(Shielded Fixture)와 눈부심 없는 균일한 중저조도 조명을 적정 간격으로 배치한다.", "correct": true, "delta": [35, 30, 30]}, {"text": "안전이 최우선이므로 가로등 밝기를 현재보다 세 배 더 강하게 올린다.", "correct": false, "delta": [-25, -20, -20]}, {"text": "생태계 보호를 위해 밤 9시 이후 도시의 모든 가로등을 전면 소등한다.", "correct": false, "delta": [-15, -25, -5]}]}, "law": "균일 가시성의 원리: 야간 안전은 ‘무조건 강한 밝기(raw brightness)’가 아니라 눈부심과 명암 사각지대를 줄이는 균일한 빛 분산에서 나옵니다."}, {"id": "g4_8", "title": "시뮬레이션 #08 · 객관식 점수 100% 학교 평가제", "context": "An education board decides to allocate school funding and teacher promotions solely based on students' standardized multiple-choice test scores.", "flip": "조건 비틀기: 학교 예산과 교사 평가가 오직 ‘객관식 표준화 시험 평균 점수’ 단 하나로만 결정된다면?", "stage1": {"q": "STEP 1 (1차 즉각 반응): 학교 커리큘럼과 수업 시간표는 당장 어떻게 바뀔까?", "opts": [{"text": "실험·토론·글쓰기·예술 수업을 대폭 줄이고, 객관식 기출 풀이 요령과 단기 암기 훈련에 수업 시간을 집중한다.", "correct": true, "delta": [5, -15, -25]}, {"text": "학교들이 시험 대비 시간을 줄이고 자유 토론과 철학 에세이를 두 배로 늘린다.", "correct": false, "delta": [0, 0, 0]}, {"text": "모든 학생이 객관식 시험을 거부하고 자발적으로 휴학한다.", "correct": false, "delta": [0, 0, 0]}]}, "stage2": {"q": "STEP 2 (2차 역설 부작용): 3년 뒤 시험 평균 점수는 올랐을지 몰라도, 졸업생들의 실제 역량에는 어떤 공동화(Hollowing-out)가 생길까?", "opts": [{"text": "지표(객관식 점수)는 높아졌지만 정작 교육의 본래 목적인 비판적 사고·탐구력·복합 문제 해결력이 텅 비어 버린다.", "correct": true, "delta": [-15, -20, -30]}, {"text": "객관식 찍기 기술이 발전해 노벨상급 창의적 연구가 폭발적으로 증가한다.", "correct": false, "delta": [0, 0, 0]}, {"text": "교과서 출판사들이 모두 문을 닫는다.", "correct": false, "delta": [0, 0, 0]}]}, "stage3": {"q": "STEP 3 (시스템 균형 규칙 설계): 기초 학력 점검을 유지하면서도 수업의 본질을 살리는 다면적 평가 설계는?", "opts": [{"text": "객관식 기초 진단과 함께 서술형·탐구 포트폴리오·성장도(초기 대비 향상폭)를 균형 있게 반영해 다각도 평가 지표를 운영한다.", "correct": true, "delta": [30, 35, 35]}, {"text": "시험 난이도를 극한으로 높여 전국 평균을 20점으로 낮춘다.", "correct": false, "delta": [-15, -25, -15]}, {"text": "모든 학습 평가와 피드백을 영구히 없애 성취도를 아예 측정하지 않는다.", "correct": false, "delta": [-10, -15, -10]}]}, "law": "교육의 굿하트 효과(Curriculum Narrowing): 단일 정량 지표로 교육을 통제하면, 지표 숫자만 최적화되고 측정되지 않는 핵심 역량이 사라집니다."}, {"id": "g4_9", "title": "시뮬레이션 #09 · 99.9% 완전 자동 조종 여객기", "context": "Airlines upgrade cockpits so computer algorithms handle 99.9% of takeoffs, cruising, and landings without requiring pilots to touch manual controls.", "flip": "조건 비틀기: 평상시 실수를 줄이려 조종사가 1년 내내 수동 조종간을 거의 잡지 않는 99.9% 자동화 시스템을 도입한다면?", "stage1": {"q": "STEP 1 (1차 즉각 반응): 평온한 수개월 동안 조종석의 조종사 역할은 어떻게 변할까?", "opts": [{"text": "일상적 실수는 줄어들지만, 조종사들이 능동적 조종자에서 화면만 지켜보는 수동적 감독자로 바뀌며 수동 감각이 서서히 무뎌진다.", "correct": true, "delta": [15, 0, -25]}, {"text": "자동 조종을 지켜보는 것만으로 조종사들의 수동 비행 기량이 두 배로 향상된다.", "correct": false, "delta": [0, 0, 0]}, {"text": "기상 악화 현상이 지구에서 완전히 사라진다.", "correct": false, "delta": [0, 0, 0]}]}, "stage2": {"q": "STEP 2 (2차 역설 부작용): 드문 날 오후, 센서 고장과 극한 난기류가 겹쳐 자동 조종이 갑자기 꺼지면 어떤 위기가 터질까?", "opts": [{"text": "가장 고난도인 비상 순간에 수동 감각이 퇴화하고 상황 파악이 늦은 인간에게 단 몇 초 만에 조종권이 넘어가 대형 사고 위험이 치솟는다.", "correct": true, "delta": [-35, -15, -25]}, {"text": "승객들이 직접 조종석으로 들어가 문제없이 착륙시킨다.", "correct": false, "delta": [0, 0, 0]}, {"text": "비행기가 스스로 목적지 공항을 다른 나라로 바꾼다.", "correct": false, "delta": [0, 0, 0]}]}, "stage3": {"q": "STEP 3 (시스템 균형 규칙 설계): 자동화의 정확성과 인간의 비상 대응 역량을 함께 지키는 최선의 운항 규칙은?", "opts": [{"text": "정기적인 수동 비행 시뮬레이터 훈련과 안전한 기상 구간에서의 수동 조종 할당을 의무화해 인간을 루프 안에(Human-in-the-loop) 유지한다.", "correct": true, "delta": [35, 25, 40]}, {"text": "안전한 컴퓨터를 100% 믿고 조종사를 아예 비행기에서 내리게 한다.", "correct": false, "delta": [-25, -20, -30]}, {"text": "모든 컴퓨터 항법 장치와 자동 조종 기능을 폐기하고 1930년대 나침반만 쓴다.", "correct": false, "delta": [-20, -10, -5]}]}, "law": "자동화의 역설(Ironies of Automation): 시스템이 평소 완벽할수록 인간의 개입 기회는 줄어들고, 정작 가장 어려운 예외 순간에 인간의 대처 능력은 최저가 됩니다."}, {"id": "g4_10", "title": "시뮬레이션 #10 · 모호한 '최적 품질 기한' 식품 라벨", "context": "Food manufacturers print conservative 'Sell-By' and 'Best-By' dates on every package to protect peak flavor, without distinguishing them from safety deadlines.", "flip": "조건 비틀기: ‘최고의 맛 기한’과 ‘부패 안전 기한’을 구분하지 않고 모든 식품에 보수적인 날짜 하나만 찍어 둔다면?", "stage1": {"q": "STEP 1 (1차 즉각 반응): 소비자들과 마트는 그 날짜가 하루 지난 식품을 보고 어떻게 행동할까?", "opts": [{"text": "품질 기한을 '먹으면 식중독 걸리는 위험 날짜'로 혼동해, 아직 멀쩡히 먹을 수 있는 식품을 즉각 쓰레기통에 버린다.", "correct": true, "delta": [-10, -15, -10]}, {"text": "모든 소비자가 집에서 미생물 현미경 검사를 한 뒤 먹을지 결정한다.", "correct": false, "delta": [0, 0, 0]}, {"text": "날짜가 지난 식품 가격이 오히려 두 배로 비싸진다.", "correct": false, "delta": [0, 0, 0]}]}, "stage2": {"q": "STEP 2 (2차 역설 부작용): 국가 전체 규모로 누적되면 어떤 경제·환경적 나비효과가 발생할까?", "opts": [{"text": "매년 수백만 톤의 멀쩡한 식량이 폐기되어 가계 식비 낭비와 매립지 메탄가스·탄소 배출이 폭증한다.", "correct": true, "delta": [-25, -20, -15]}, {"text": "음식물 쓰레기가 줄어들어 농부들의 일손이 크게 덜어진다.", "correct": false, "delta": [0, 0, 0]}, {"text": "모든 식료품점이 냉장고를 철거한다.", "correct": false, "delta": [0, 0, 0]}]}, "stage3": {"q": "STEP 3 (시스템 균형 규칙 설계): 공중 보건 안전은 100% 지키면서 멀쩡한 음식 폐기를 줄이는 라벨링 개혁은?", "opts": [{"text": "실제 부패 위험 품목에는 '소비기한(Use-by)'을, 맛·식감 기준 품목에는 '품질유지기한(Best-if-used-by)'을 표준화해 명확히 분리 표기한다.", "correct": true, "delta": [35, 35, 30]}, {"text": "모든 식품에서 날짜 표기 자체를 완전히 없애 버린다.", "correct": false, "delta": [-30, -25, -10]}, {"text": "안전을 위해 모든 식품의 표기 기한을 지금보다 절반 더 짧게 앞당긴다.", "correct": false, "delta": [-20, -15, -15]}]}, "law": "정보 설계와 소비 행동: 같은 안전 수준이라도 '표기 프레임'이 모호하면 사회적 낭비가 기하급수적으로 커집니다."}, {"id": "g4_11", "title": "시뮬레이션 #11 · 유전자 조각 50개 분할 특허", "context": "A patent office grants separate exclusive patents on fifty tiny gene fragments needed together to develop a single life-saving cancer therapy.", "flip": "조건 비틀기: 혁신을 장려한다며 하나의 신약에 꼭 필요한 50개 유전자 조각에 각각 다른 기업의 배타적 특허권을 부여한다면?", "stage1": {"q": "STEP 1 (1차 즉각 반응): 50개 특허를 모두 허가받아야 하는 신약 개발 연구팀은 어떤 벽에 부딪힐까?", "opts": [{"text": "50개 보유 기업 중 단 한 곳만 높은 로열티를 요구하거나 거부권(Veto)을 행사해도 전체 신약 연구가 협상 단계에서 멈춰 선다.", "correct": true, "delta": [-20, -20, -15]}, {"text": "50개 기업이 경쟁적으로 특허를 무료 공개해 다음 날 신약이 출시된다.", "correct": false, "delta": [0, 0, 0]}, {"text": "특허 수가 많아질수록 협상 서류 작업 시간이 절반으로 단축된다.", "correct": false, "delta": [0, 0, 0]}]}, "stage2": {"q": "STEP 2 (2차 역설 부작용): 장기적으로 의료 산업과 환자들에게는 어떤 역설적 결과가 벌어질까?", "opts": [{"text": "권리 조율 비용이 혁신 가치보다 커져 유망한 치료법이 실험실 선반에 잠들어 버리는 '과소 이용(반공유지의 비극)'이 발생한다.", "correct": true, "delta": [-30, -25, -20]}, {"text": "신약 개발 속도가 10배 빨라져 모든 질병이 5년 내에 완치된다.", "correct": false, "delta": [0, 0, 0]}, {"text": "병원들이 유전자 대신 허브 차만 처방하게 된다.", "correct": false, "delta": [0, 0, 0]}]}, "stage3": {"q": "STEP 3 (시스템 균형 규칙 설계): 발명가의 보상은 지키면서 과도한 특허 파편화 교착을 푸는 제도 설계는?", "opts": [{"text": "기초 유전자 단편에는 무분별한 특허를 제한하고, 필수 특허를 한 번에 공정 요율로 묶어 허가하는 '특허 풀(Patent Pool)' 제도를 도입한다.", "correct": true, "delta": [35, 35, 35]}, {"text": "모든 의약품 특허 제도를 전면 폐지해 신약 개발 유인을 0으로 만든다.", "correct": false, "delta": [-20, -15, -25]}, {"text": "특허 조각을 50개에서 500개로 더 잘게 쪼개어 배분한다.", "correct": false, "delta": [-30, -25, -25]}]}, "law": "반공유지의 비극(Tragedy of the Anticommons): 주인이 없어 남용되는 것도 비극이지만, 배타적 문지기가 너무 많아 아무도 못 쓰게 되는 교착도 똑같이 치명적입니다."}, {"id": "g4_12", "title": "시뮬레이션 #12 · 맑은 날마다 자가용을 택한 시골 마을", "context": "A small rural town has a reliable commuter train. On sunny days, each resident rationally drives a private car for convenience, expecting the train to be there whenever snowstorms hit.", "flip": "조건 비틀기: 마을 주민 모두가 ‘나 한 명쯤 오늘 차를 타도 기차는 다니겠지’라며 맑은 날마다 자가용만 탄다면?", "stage1": {"q": "STEP 1 (1차 즉각 반응): 수개월 동안 마을 기차역과 철도 운영사에는 어떤 일이 벌어질까?", "opts": [{"text": "평상시 탑승객과 승차권 수익이 급감해 철도 노선이 만성 적자에 빠진다.", "correct": true, "delta": [-15, -10, -10]}, {"text": "기차가 텅 비어 더 쾌적해지므로 철도 회사가 열차를 두 배로 증편한다.", "correct": false, "delta": [0, 0, 0]}, {"text": "눈보라가 칠 때만 승차권 수익이 1년 치 운영비를 전부 메워 준다.", "correct": false, "delta": [0, 0, 0]}]}, "stage2": {"q": "STEP 2 (2차 역설 부작용): 2년 뒤 폭설이 내린 겨울 아침, 주민들은 어떤 집단적 상실을 마주하게 될까?", "opts": [{"text": "적자를 견디지 못한 철도가 영구 폐선되어, 정작 모두가 절실히 원했던 겨울철 유일한 생명선 교통수단이 사라진다.", "correct": true, "delta": [-30, -25, -20]}, {"text": "모든 주민이 폭설 속에서도 자가용으로 안전하게 고속 주행한다.", "correct": false, "delta": [0, 0, 0]}, {"text": "기차역이 폐쇄되자 마을 땅값이 즉시 세 배로 오른다.", "correct": false, "delta": [0, 0, 0]}]}, "stage3": {"q": "STEP 3 (시스템 균형 규칙 설계): 개별적 작은 선택이 공익 인프라 붕괴로 이어지는 것을 막는 해법은?", "opts": [{"text": "정기 이용 패스 할인과 지자체 공동 분담금(공공 옵션 가치 반영)을 결합해 평시에도 철도 이용과 유지 기반을 함께 지탱한다.", "correct": true, "delta": [35, 35, 30]}, {"text": "주민들의 자가용 소유를 법으로 전면 금지한다.", "correct": false, "delta": [-10, -25, -10]}, {"text": "아무 대책 없이 시장 수익성에만 맡기고 폐선을 지켜본다.", "correct": false, "delta": [-25, -20, -15]}]}, "law": "작은 결정들의 횡포(Tyranny of Small Decisions): 개인 차원에선 매번 합리적이었던 작은 선택들이 누적되어, 결국 아무도 원치 않았던 집단적 상실을 만듭니다."}], "g5": [{"id": "g5_1", "word": "suspend", "etym": "sub- (아래에) + pendere (매달다)", "rootImg": "🪝 천장이나 공중에 줄로 '대롱대롱 매달아 둔' 물리적 상태", "leapQ": "물체를 땅에 내려놓지 않고 공중에 '매달아 멈춰 둔' 이미지를 생각·시간·제도로 확장하면 어떤 추상 뜻이 태어날까요?", "leapOpts": [{"text": "결론을 땅에 내리지 않고 공중에 띄워 두다 → ① 판단을 유보하다 / ② 활동을 일시 중단하다", "correct": true}, {"text": "무거운 물건을 바닥으로 빠르게 떨어뜨리다 → ① 즉시 확정하다 / ② 속도를 높이다", "correct": false}, {"text": "끊어진 줄을 강철로 영구히 이어 붙이다 → ① 영구히 유지하다 / ② 합병하다", "correct": false}], "branches": [{"id": "br1", "label": "Branch A · 인지/철학", "meaning": "(판단·요구·의심을) 잠시 유보하다·보류하다"}, {"id": "br2", "label": "Branch B · 제도/시간", "meaning": "(업무·수업·권한을) 일시 정지·중단하다"}], "sentences": [{"en": "To trust someone is to <u>suspend</u> the demand for exhaustive proof despite remaining risk.", "target": "br1", "ko": "누군가를 신뢰한다는 것은 위험이 남아 있음에도 철저한 증거 요구를 '유보하는' 것이다."}, {"en": "Due to the severe blizzard, the rail authority had to <u>suspend</u> all morning express trains.", "target": "br2", "ko": "극심한 눈보라 때문에 철도 당국은 모든 오전 급행열차 운행을 '일시 중단해야' 했다."}]}, {"id": "g5_2", "word": "currency", "etym": "라틴어 currere (달리다·흐르다) → current (물결·현재)", "rootImg": "🌊 강물이나 전류처럼 끊임없이 '흘러가고 순환하는' 이미지", "leapQ": "멈추지 않고 사람들 사이로 '흘러 다니는 것'이라는 이미지가 경제와 언어·사상 영역으로 뻗어 나가면?", "leapOpts": [{"text": "시장과 사회 속에서 널리 돌고 도는 상태 → ① 통용되는 화폐(통화) / ② 생각·표현의 통용성·인기", "correct": true}, {"text": "댐으로 물길을 완전히 막아 가둔 상태 → ① 영구적 고립 / ② 비밀 금고", "correct": false}, {"text": "강바닥에 가라앉은 오래된 퇴적물 → ① 시대에 뒤떨어진 유물 / ② 망각", "correct": false}], "branches": [{"id": "br1", "label": "Branch A · 경제", "meaning": "통화, 화폐 (시장에서 유통되는 돈)"}, {"id": "br2", "label": "Branch B · 사회/학술 (수능 킬러 2번 뜻!)", "meaning": "(생각·이론·단어의) 통용성, 널리 쓰임, 인기"}], "sentences": [{"en": "In the eleventh century, the Song dynasty issued the world's first official paper <u>currency</u>.", "target": "br1", "ko": "11세기에 송나라는 세계 최초의 공식 지폐(종이 화폐)를 발행했다."}, {"en": "Although the theory was mocked at first, it gained wide <u>currency</u> among young physicists.", "target": "br2", "ko": "그 이론은 처음엔 조롱받았지만, 젊은 물리학자들 사이에서 널리 '통용(인기)'되기 시작했다."}]}, {"id": "g5_3", "word": "digest", "etym": "di- (사방으로 나누어) + gerere (나르다·정리하다)", "rootImg": "🍽️ 큰 덩어리를 잘게 '분해해 필요한 곳으로 나누어 정리하는' 이미지", "leapQ": "음식을 위장에서 잘게 분해해 내 몸으로 흡수하는 이미지가 '정보·지식'의 영역으로 건너가면?", "leapOpts": [{"text": "복잡한 정보를 곱씹어 내 것으로 흡수하고 정리하다 → ① 깊이 이해·소화하다 / ② 핵심 요약집", "correct": true}, {"text": "정보를 읽지 않고 그대로 밖으로 내던지다 → ① 거부하다 / ② 폐기하다", "correct": false}, {"text": "짧은 문장을 열 배로 길게 부풀려 늘리다 → ① 과장하다 / ② 지연시키다", "correct": false}], "branches": [{"id": "br1", "label": "Branch A · 인지 (동사)", "meaning": "(복잡한 정보·충격을) 찬찬히 이해·소화하다"}, {"id": "br2", "label": "Branch B · 출판/문서 (명사)", "meaning": "핵심만 간추린 요약집, 다이제스트"}], "sentences": [{"en": "Students need quiet pauses between lectures to <u>digest</u> unfamiliar concepts rather than merely copying slides.", "target": "br1", "ko": "학생들은 슬라이드를 받아 적기만 하기보다 낯선 개념을 '이해하고 소화할' 조용한 멈춤이 필요하다."}, {"en": "Busy executives often read a weekly <u>digest</u> of global economic reports every Monday morning.", "target": "br2", "ko": "바쁜 경영진들은 매주 월요일 아침 세계 경제 보고서의 주간 '요약집'을 읽곤 한다."}]}, {"id": "g5_4", "word": "frame", "etym": "고대 영어 framian (앞으로 나아가게 뼈대를 짜다)", "rootImg": "🖼️ 창문이나 그림 주위에 네모난 '틀·뼈대를 세워 경계를 잡는' 이미지", "leapQ": "액자 틀이 '무엇을 그림 안에 넣고 무엇을 밖으로 잘라낼지' 결정하듯, 언어와 사고에서 'frame'이 쓰이면?", "leapOpts": [{"text": "특정 관점의 틀 안에 사건을 배치해 보이게 하다 → ① (문제를) 특정 관점으로 구성·표현하다 / ② 사건을 꾸며 누명을 씌우다", "correct": true}, {"text": "경계와 틀을 모두 부수어 없애다 → ① 완전히 해체하다 / ② 무작위로 섞다", "correct": false}, {"text": "그림의 물감을 씻어내어 백지로 만들다 → ① 기록을 삭제하다 / ② 용서하다", "correct": false}], "branches": [{"id": "br1", "label": "Branch A · 심리/수사학 (수능 빈출!)", "meaning": "(문제·사건을) 특정 관점·틀로 구성하다, 표현하다"}, {"id": "br2", "label": "Branch B · 사회/법률", "meaning": "(증거를 짜맞춰) ~에게 누명을 씌우다"}], "sentences": [{"en": "If we <u>frame</u> disagreement as a collaborative dance rather than warfare, compromise feels far more natural.", "target": "br1", "ko": "우리가 의견 충돌을 전쟁이 아닌 협력적 춤의 틀로 '구성(표현)한다면', 타협이 훨씬 자연스럽게 느껴진다."}, {"en": "The detective proved that the rival had forged receipts to <u>frame</u> an innocent clerk for the theft.", "target": "br2", "ko": "형사는 경쟁자가 무고한 직원에게 절도 '누명을 씌우기' 위해 영수증을 위조했음을 입증했다."}]}, {"id": "g5_5", "word": "cultivate", "etym": "라틴어 colere (땅을 갈고 돌보다 → culture, agriculture)", "rootImg": "🌱 밭을 갈고 씨를 뿌려 오랜 시간 정성껏 '가꾸고 기르는' 이미지", "leapQ": "농부가 밭을 꾸준히 돌보아 작물을 키우는 이미지가 인간의 마음·관계·습관으로 옮겨 가면?", "leapOpts": [{"text": "시간과 정성을 들여 서서히 자라게 하다 → ① (재능·습관·관계를) 기르다·함양하다 / ② 농작물을 경작하다", "correct": true}, {"text": "땅을 파헤쳐 건물을 단숨에 철거하다 → ① 파괴하다 / ② 단절하다", "correct": false}, {"text": "아무 노력 없이 우연히 보물을 줍다 → ① 횡재하다 / ② 즉흥적으로 얻다", "correct": false}], "branches": [{"id": "br1", "label": "Branch A · 농업 (1번 뜻)", "meaning": "(토지를) 경작하다, (작물을) 재배하다"}, {"id": "br2", "label": "Branch B · 인문/심리 (수능 핵심 뜻!)", "meaning": "(습관·호기심·인간관계를) 의식적으로 기르다, 함양하다"}], "sentences": [{"en": "Ancient farmers along the river valley learned to <u>cultivate</u> hardy grains that survived dry seasons.", "target": "br1", "ko": "강 유역의 고대 농부들은 건기에도 살아남는 튼튼한 곡물을 '재배하는' 법을 배웠다."}, {"en": "Reading diverse genres helps young thinkers <u>cultivate</u> intellectual curiosity and empathy.", "target": "br2", "ko": "다양한 장르의 독서는 젊은 사상가들이 지적 호기심과 공감을 '기르는(함양하는)' 데 도움을 준다."}]}, {"id": "g5_6", "word": "channel", "etym": "라틴어 canalis (물이 흐르는 관·수로 → canal)", "rootImg": "🏞️ 사방으로 흩어지던 물줄기를 한 방향으로 모아 흘려보내는 '수로(물길)' 이미지", "leapQ": "흩어지는 물줄기를 한 수로로 모아 흐르게 하는 이미지가 감정·에너지·자원에 적용되면?", "leapOpts": [{"text": "흩어진 에너지를 특정 목표로 집중해 흘려보내다 → ① (감정·자원·노력을) 특정 방향으로 쏟다·전환하다 / ② 소통·전달 경로", "correct": true}, {"text": "흐르는 강물을 얼려 완전히 정지시키다 → ① 억압하다 / ② 동결하다", "correct": false}, {"text": "물길을 사방으로 흩어지게 방치하다 → ① 낭비하다 / ② 산만해지다", "correct": false}], "branches": [{"id": "br1", "label": "Branch A · 심리/행동 (수능 킬러 동사!)", "meaning": "(감정·에너지·자금을) 특정 목적·방향으로 쏟다, 돌리다"}, {"id": "br2", "label": "Branch B · 소통/매체 (명사)", "meaning": "(정보·감정의) 전달 경로, 채널"}], "sentences": [{"en": "Rather than letting pre-exam anxiety paralyze them, top performers <u>channel</u> that nervous energy into focused preparation.", "target": "br1", "ko": "시험 전 불안에 마비되기보다, 최상위 수행자들은 그 긴장 에너지를 집중 준비라는 방향으로 '돌린다(쏟는다)'."}, {"en": "Informal neighborhood talks often serve as a faster <u>channel</u> for local news than official bulletins.", "target": "br2", "ko": "비공식적인 이웃 간 대화는 종종 공식 게시판보다 지역 소식의 더 빠른 '전달 경로' 역할을 한다."}]}, {"id": "g5_7", "word": "calibrate", "etym": "아랍어 qalib (거푸집) → caliber (대포 포신 구경·지름)", "rootImg": "🎯 대포 포신의 정확한 구경(지름)에 맞춰 포탄 크기와 조준 눈금을 '미세하게 맞추는' 이미지", "leapQ": "기계의 눈금을 오차 없이 정밀하게 맞춘다는 이미지가 인간의 감각·판단·전략으로 확장되면?", "leapOpts": [{"text": "상황과 기준에 맞게 미세하게 조율하다 → ① 계기의 눈금을 보정하다 / ② (감각·판단·위험 대응을) 정교하게 조율·가늠하다", "correct": true}, {"text": "기준 눈금을 무시하고 대충 어림잡다 → ① 거칠게 추측하다 / ② 과장하다", "correct": false}, {"text": "기계를 분해해 영구히 폐기하다 → ① 파괴하다 / ② 중단하다", "correct": false}], "branches": [{"id": "br1", "label": "Branch A · 공학/과학 (1번 뜻)", "meaning": "(계기·측정 기구의) 눈금을 정밀하게 보정하다"}, {"id": "br2", "label": "Branch B · 심리/전략 (수능 핵심 2번 뜻!)", "meaning": "(균형·위험 판단·행동을) 상황에 맞게 미세 조율하다"}], "sentences": [{"en": "Laboratory technicians must <u>calibrate</u> the digital scale every morning before weighing chemical samples.", "target": "br1", "ko": "실험실 기술자들은 화학 시료를 측정하기 전 매일 아침 전자저울의 눈금을 '보정해야' 한다."}, {"en": "Without manageable playground thrills, children lose the chance to <u>calibrate</u> their own physical limits and courage.", "target": "br2", "ko": "감당 가능한 놀이터 스릴이 없으면, 아이들은 자신의 신체 한계와 용기를 '미세 조율(가늠)할' 기회를 잃는다."}]}, {"id": "g5_8", "word": "leverage", "etym": "라틴어 levare (들어 올리다 → lever 지렛대)", "rootImg": "🏗️ 작은 힘으로 거대한 바위를 번쩍 들어 올리는 '지렛대(지레 원리)' 이미지", "leapQ": "지렛대로 작은 힘을 증폭해 큰 효과를 내는 물리 이미지가 경영·협상·학습 영역으로 뻗어 나가면?", "leapOpts": [{"text": "이미 가진 강점·자원을 지렛대 삼아 효과를 키우다 → ① (자원·기술을) 최대한 활용하다 / ② 협상력·영향력", "correct": true}, {"text": "무거운 짐을 맨손으로 버티다 주저앉다 → ① 포기하다 / ② 낭비하다", "correct": false}, {"text": "가진 자원을 절반으로 줄여 숨기다 → ① 축소하다 / ② 은폐하다", "correct": false}], "branches": [{"id": "br1", "label": "Branch A · 전략/동사 (수능 빈출!)", "meaning": "(기존 자원·강점을) 지렛대 삼아 최대한 활용하다"}, {"id": "br2", "label": "Branch B · 협상/명사", "meaning": "(협상·상황을 유리하게 이끄는) 지렛대, 영향력"}], "sentences": [{"en": "Clever startups <u>leverage</u> existing open-source tools to build global products with tiny teams.", "target": "br1", "ko": "영리한 스타트업들은 기존 오픈소스 도구를 '최대한 활용해' 소규모 팀으로도 글로벌 제품을 만든다."}, {"en": "Because the supplier held the only patent on that chip, it gained enormous <u>leverage</u> in price negotiations.", "target": "br2", "ko": "그 공급업체가 해당 칩의 유일한 특허를 보유했기 때문에 가격 협상에서 막대한 '영향력(지렛대)'을 얻었다."}]}, {"id": "g5_9", "word": "anchor", "etym": "그리스어 ankyra (구부러진 갈고리·배의 닻)", "rootImg": "⚓ 배가 파도에 떠밀리지 않도록 바다 바닥에 묵직하게 내려 고정하는 '닻' 이미지", "leapQ": "무거운 닻이 배의 위치를 한 지점에 묶어 두는 이미지가 심리학·기억·언론 영역으로 확장되면?", "leapOpts": [{"text": "생각이나 판단을 특정 기준점에 단단히 묶어 두다 → ① (토양·구조를) 단단히 고정하다 / ② (판단·추정을) 초기 기준점에 묶어 두다", "correct": true}, {"text": "배의 밧줄을 끊고 표류하게 두다 → ① 방치하다 / ② 흩어지게 하다", "correct": false}, {"text": "물 위를 빠르게 가로질러 질주하다 → ① 가속하다 / ② 뛰어넘다", "correct": false}], "branches": [{"id": "br1", "label": "Branch A · 물리/자연", "meaning": "(배를 정박시키듯 뿌리·기둥으로) 단단히 고정하다"}, {"id": "br2", "label": "Branch B · 인지심리/경제 (수능 킬러 뜻!)", "meaning": "(판단·가격 추정을) 초기 기준점에 묶어 두다, 닻을 내리다"}], "sentences": [{"en": "Once elk left the riverbanks, thriving willow roots helped <u>anchor</u> the eroding soil firmly in place.", "target": "br1", "ko": "사슴이 강가를 떠나자 번성한 버드나무 뿌리가 침식되던 토양을 제자리에 단단히 '고정하는' 데 도움을 주었다."}, {"en": "The first inflated price tag on a jacket quietly <u>anchors</u> shoppers' estimates of what counts as a bargain.", "target": "br2", "ko": "재킷에 붙은 첫 번째 부풀려진 가격표는 무엇이 싼 가격인지에 대한 소비자의 추정을 은밀히 '기준점으로 고정해 버린다'."}]}, {"id": "g5_10", "word": "erode", "etym": "라틴어 e- (밖으로) + rodere (갉아먹다 → rodent 설치류)", "rootImg": "🌊 바람과 파도가 해안 절벽과 바위를 조금씩 '갉아먹어 깎아내는' 이미지", "leapQ": "물과 바람이 단단한 바위를 티 나지 않게 서서히 깎아내는 이미지가 신뢰·제도·능력으로 확장되면?", "leapOpts": [{"text": "눈에 띄지 않게 서서히 갉아먹어 무너뜨리다 → ① (토양·암석을) 침식시키다 / ② (신뢰·규범·역량을) 서서히 약화·훼손하다", "correct": true}, {"text": "바위 위에 새 벽돌을 차곡차곡 쌓아 올리다 → ① 강화하다 / ② 확장하다", "correct": false}, {"text": "단 한 번의 폭발로 즉시 날려 버리다 → ① 즉각 점화하다 / ② 창조하다", "correct": false}], "branches": [{"id": "br1", "label": "Branch A · 지질/자연 (1번 뜻)", "meaning": "(물·바람이 토양·해안을) 침식시키다, 깎아내다"}, {"id": "br2", "label": "Branch B · 사회/인지 (수능 최빈출 2번 뜻!)", "meaning": "(신뢰·역량·회복력을) 서서히 갉아먹다, 약화시키다"}], "sentences": [{"en": "Storm waves steadily <u>erode</u> unprotected coastlines whenever natural kelp beds disappear.", "target": "br1", "ko": "자연 다시마 숲이 사라지면 폭풍 파도가 보호받지 못한 해안선을 꾸준히 '침식시킨다'."}, {"en": "Effortless instant answers can quietly <u>erode</u> the mental friction needed to build lasting understanding.", "target": "br2", "ko": "힘들이지 않고 얻는 즉각적 정답은 지속적 이해를 쌓는 데 필요한 지적 마찰을 조용히 '갉아먹을(약화시킬)' 수 있다."}]}, {"id": "g5_11", "word": "distill", "etym": "라틴어 de- (아래로) + stillare (한 방울씩 떨어뜨리다)", "rootImg": "⚗️ 액체를 끓여 불순물을 버리고 순수한 에센스만 '한 방울씩 증류해 모으는' 이미지", "leapQ": "잡다한 성분을 날려 보내고 가장 순수한 액기스만 뽑아내는 이미지가 글쓰기·사고·데이터로 확장되면?", "leapOpts": [{"text": "복잡한 것에서 거품을 걷어내고 핵심 정수만 추출하다 → ① 액체를 증류하다 / ② (방대한 정보·경험을) 핵심으로 압축·정제하다", "correct": true}, {"text": "맑은 물에 흙탕물을 섞어 양을 불리다 → ① 희석하다 / ② 복잡하게 만들다", "correct": false}, {"text": "중요한 핵심을 빼고 사소한 세부만 늘리다 → ① 나열하다 / ② 산만하게 하다", "correct": false}], "branches": [{"id": "br1", "label": "Branch A · 화학/제조 (1번 뜻)", "meaning": "(물·에센셜 오일 등을) 증류해 정제하다"}, {"id": "br2", "label": "Branch B · 독해/사고 (수능 킬러 2번 뜻!)", "meaning": "(방대한 자료·논의를) 핵심 정수로 압축·추출하다"}], "sentences": [{"en": "Coastal plants use solar heat to <u>distill</u> salty seawater into clean, drinkable freshwater.", "target": "br1", "ko": "해안 설비들은 태양열을 이용해 짠 바닷물을 깨끗한 식수로 '증류한다'."}, {"en": "Skilled handwriters actively <u>distill</u> a ninety-minute lecture into a few crystal-clear core principles.", "target": "br2", "ko": "숙련된 손필기 학습자들은 90분 강의를 몇 개의 명쾌한 핵심 원리로 능동적으로 '압축(추출)한다'."}]}, {"id": "g5_12", "word": "hedge", "etym": "고대 영어 hecg (밭과 집 경계에 촘촘히 심은 관목 울타리)", "rootImg": "🌿 농작물이 바람이나 침입자에 당하지 않도록 둘레에 둘러쳐 막아 주는 '산울타리' 이미지", "leapQ": "손해를 막기 위해 주변에 보호 울타리를 둘러치는 이미지가 금융·언어·의사결정으로 확장되면?", "leapOpts": [{"text": "한쪽에 올인해 큰 손실을 입지 않도록 안전 울타리를 치다 → ① (위험·손실에 대비해) 분산·방어하다 / ② (틀릴 위험을 피하려) 단정을 유보하고 에둘러 말하다", "correct": true}, {"text": "모든 울타리를 허물고 전 재산을 한 곳에 걸다 → ① 무모하게 도박하다 / ② 개방하다", "correct": false}, {"text": "확실한 증거 없이 단호하게 선언하다 → ① 확언하다 / ② 강요하다", "correct": false}], "branches": [{"id": "br1", "label": "Branch A · 금융/전략", "meaning": "(위험·손실에 대비해) 안전장치를 두다, 위험을 분산(헤지)하다"}, {"id": "br2", "label": "Branch B · 언어/화용 (수능 학술 독해 뜻!)", "meaning": "(단정을 피하려) 완곡하게 에둘러 말하다, 확답을 피하다"}], "sentences": [{"en": "Smart farmers plant multiple crop varieties to <u>hedge</u> against unexpected droughts or pests.", "target": "br1", "ko": "현명한 농부들은 예기치 못한 가뭄이나 해충에 '대비(위험 분산)하기' 위해 여러 품종을 함께 심는다."}, {"en": "Scientists often <u>hedge</u> early claims with words like 'suggests' or 'appears' until independent trials confirm them.", "target": "br2", "ko": "과학자들은 독립 검증이 확인되기 전까지 '시사한다', '~처럼 보인다' 같은 표현으로 초기 주장의 '단정을 피한다(유보한다)'."}]}], "g6": [{"id": "g6_1", "title": "편향 #01 · 자신감 넘치면 실력도 최고일까?", "biasTag": "더닝-크루거 효과 & 확증 검색", "claimKo": "“발표에서 망설임 없이 확신에 차서 말하는 사람일수록 해당 분야의 실력도 가장 뛰어날 것이다.”", "claimEn": "Claim: The more confident a speaker sounds, the more competent they must actually be.", "tests": [{"id": "t1", "kind": "확증 미끼 (Confirmation Trap)", "text": "명문대 교수나 우승 경력이 있는 자신감 넘치는 전문가 50명만 골라 실력을 확인한다.", "correct": false, "why": "이건 내 믿음에 맞는 사례만 골라 보는 전형적 '확증편향(Cherry-picking)'입니다! 실력이 낮은데도 자신감만 넘치는 반례를 아예 검사하지 않았습니다."}, {"id": "t2", "kind": "반증 검증 카드 (Falsification Test)", "text": "초보자부터 숙련자까지 전 구간의 참가자를 모아, 실제 시험 점수와 본인이 예상한 자신감 점수를 교차 비교한다.", "correct": true, "why": "정확합니다! '실력은 낮은데 자신감은 높은 집단(반례)'이 존재하는지 확인해야만 주장을 진짜로 검증할 수 있습니다."}, {"id": "t3", "kind": "무관 함정 (Irrelevant)", "text": "발표자들의 목소리 크기와 마이크 음질이 청중의 만족도에 미치는 영향을 측정한다.", "correct": false, "why": "음향 조건은 '자신감과 실제 실력의 관계'를 반증할 수 없는 무관한 변수입니다."}], "passage": "In a famous psychology experiment, David Dunning and Justin Kruger tested college students on logic, grammar, and humor. Surprisingly, participants who scored in the bottom quarter vastly overestimated their own ability, assuming they had outperformed most peers. Lacking the very skills needed to recognize their own errors, novices often feel an illusion of mastery. Meanwhile, top performers tended to underestimate their relative rank because they wrongly assumed tasks that felt easy to them were equally easy for everyone else.", "killSentence": "Lacking the very skills needed to recognize their own errors, novices often feel an illusion of mastery.", "verdicts": [{"id": "v1", "text": "High self-confidence can actually arise from lacking enough competence to spot one's own mistakes.", "correct": true, "why": "지문 근거 100% 일치! 자신의 오류를 알아차릴 역량이 부족해 오히려 과도한 확신(illusion of mastery)이 생길 수 있음을 정확히 짚었습니다."}, {"id": "v2", "text": "Students who express strong confidence during exams almost always rank among the highest scorers.", "correct": false, "tag": "[뇌피셜 투사]", "why": "기존 직관('자신감=실력')을 지문에 그대로 덮어쓴 확증편향 오답입니다! 지문은 하위 25%가 과대평가했다고 정반대로 말합니다."}, {"id": "v3", "text": "Genuine experts never feel confident about any task because they doubt all of their skills.", "correct": false, "tag": "[극단 반전]", "why": "지문은 상위권이 '상대 순위(relative rank)'를 과소평가하는 경향이 있다고 했지, '모든 능력을 의심해 절대 자신감이 없다(never)'고 하지 않았습니다."}], "csatRule": "수능 Anti-Bias 원칙: 내 직관이 맞다고 우기지도, 반대쪽으로 극단화(never/always)하지도 말고 지문이 제시한 '정확한 범위'만 남기세요!"}, {"id": "g6_2", "title": "편향 #02 · 스트레스는 무조건 몸을 망치는 독일까?", "biasTag": "단일 인과 고착 & 신념 편향", "claimKo": "“스트레스는 종류나 태도와 상관없이 무조건 심장과 건강을 해치는 치명적인 독이다.”", "claimEn": "Claim: High stress always damages physical health regardless of how a person perceives it.", "tests": [{"id": "t1", "kind": "확증 미끼 (Confirmation Trap)", "text": "스트레스를 심하게 받고 병원 치료 중인 환자 100명을 찾아 스트레스 수치를 조사한다.", "correct": false, "why": "이미 아픈 사람만 골라 조사하면 스트레스가 건강을 해친다는 기존 믿음만 확인하게 됩니다. 반례(스트레스가 높지만 건강한 집단)가 누락되었습니다!"}, {"id": "t2", "kind": "무관 함정 (Irrelevant)", "text": "직장인들이 주말에 가장 선호하는 휴식 활동과 평균 수면 시간을 설문 조사한다.", "correct": false, "why": "주말 휴식 취향은 '스트레스 인식이 건강에 미치는 영향'을 검증하지 못합니다."}, {"id": "t3", "kind": "반증 검증 카드 (Falsification Test)", "text": "높은 스트레스를 겪는 사람들을 '스트레스는 해롭다고 믿는 팀'과 '도전 에너지라고 믿는 팀'으로 나누어 장기 건강 지표를 추적한다.", "correct": true, "why": "완벽합니다! '스트레스가 높은데도 인식에 따라 건강 위험이 낮아지는 반례'가 있는지 직접 시험하는 과학적 반증 설계입니다."}], "passage": "For decades, health campaigns warned that high stress automatically leads to heart disease and premature death. Yet a large-scale tracking study of thirty thousand adults uncovered a startling twist. People who experienced severe stress faced a significantly higher mortality risk only if they also believed that stress was harmful to their health. Those who faced equally intense stress—but viewed a pounding heart as the body energizing itself to meet a challenge—showed some of the lowest health risks in the entire study.", "killSentence": "People who experienced severe stress faced a significantly higher mortality risk only if they also believed that stress was harmful to their health.", "verdicts": [{"id": "v1", "text": "How individuals interpret stress can critically alter whether intense stress harms their physical health.", "correct": true, "why": "지문 근거 100% 일치! 'only if they also believed ~'와 도전 에너지로 바라본 집단의 결과를 정확히 반영했습니다."}, {"id": "v2", "text": "Experiencing severe daily stress inevitably raises mortality risk regardless of personal beliefs.", "correct": false, "tag": "[뇌피셜 투사]", "why": "첫 문장의 통념과 평소 건강 상식에 낚여 'Yet' 이후의 핵심 반전(only if ~)을 무시한 확증편향 오답입니다!"}, {"id": "v3", "text": "People should intentionally seek extreme chronic stress every day because stress never causes illness.", "correct": false, "tag": "[극단 반전]", "why": "지문은 '스트레스에 대한 해석의 차이'를 말할 뿐, 만성 스트레스를 일부러 찾아야 한다거나 절대 병을 안 일으킨다고 하지 않았습니다."}], "csatRule": "수능 Anti-Bias 원칙: 'only if(~인 경우에만)' 같은 조건절은 기존 상식을 정밀하게 쪼개는 평가원 핵심 칼날입니다!"}, {"id": "g6_3", "title": "편향 #03 · 대도시가 시골보다 1인당 탄소 배출이 많을까?", "biasTag": "표면 인상 편향 (시각적 휴리스틱)", "claimKo": "“고층 빌딩과 자동차가 빽빽한 대도시 주민은 한적한 교외 주택 주민보다 1인당 탄소 배출량이 훨씬 많을 것이다.”", "claimEn": "Claim: Residents of dense skyscrapers emit far more carbon per person than suburban homeowners.", "tests": [{"id": "t1", "kind": "반증 검증 카드 (Falsification Test)", "text": "도심 아파트 주민과 교외 단독주택 주민의 '1인당' 연간 자가용 주행거리와 냉난방 에너지 소비량을 직접 비교한다.", "correct": true, "why": "정확합니다! 도시 전체의 '총량(눈에 보이는 빽빽함)'이 아니라 '1인당(per person)' 지표를 측정해야 시각적 편향을 깰 수 있습니다."}, {"id": "t2", "kind": "확증 미끼 (Confirmation Trap)", "text": "대도시 한복판의 출근 시간 매연 사진과 한적한 교외 숲속 주택의 공기 질을 비교한다.", "correct": false, "why": "밀집 지역의 총량·시각 이미지에 기대어 '도시=오염'이라는 기존 직관만 강화하는 확증 미끼입니다!"}, {"id": "t3", "kind": "무관 함정 (Irrelevant)", "text": "대도시와 교외 지역의 평균 아파트 매매 가격 상승률을 비교한다.", "correct": false, "why": "부동산 가격은 1인당 탄소 배출량 주장을 검증하는 근거가 될 수 없습니다."}], "passage": "Looking at gleaming skyscrapers and crowded avenues, many people assume that dense cities are ecological disasters compared with leafy suburbs. When environmental economists measure carbon emissions per resident, however, the picture flips dramatically. Suburban families typically heat larger standalone houses and drive long distances for groceries, school, and work. Dense city dwellers, by contrast, share insulated apartment walls and rely heavily on subways, buses, and walking—often producing less than half the per-capita carbon footprint of suburban neighbors.", "killSentence": "Dense city dwellers, by contrast, share insulated apartment walls and rely heavily on subways, buses, and walking—often producing less than half the per-capita carbon footprint of suburban neighbors.", "verdicts": [{"id": "v1", "text": "Compact urban living often lowers per-person carbon emissions through shared housing and public transit.", "correct": true, "why": "지문 근거 100% 일치! 공동 벽면 단열과 대중교통 덕분에 '1인당(per-person)' 탄소 발자국이 오히려 절반 이하임을 정확히 포착했습니다."}, {"id": "v2", "text": "Leafy suburban neighborhoods consistently produce lower per-capita emissions than crowded downtown districts.", "correct": false, "tag": "[뇌피셜 투사]", "why": "'푸른 교외=친환경'이라는 직관 이미지를 그대로 투사해 지문의 정반대 결론(the picture flips)을 놓친 확증편향 오답입니다!"}, {"id": "v3", "text": "High-density cities generate zero air pollution and require no environmental regulations at all.", "correct": false, "tag": "[극단 반전]", "why": "지문은 '1인당 탄소가 교외보다 적다'고 했지, 오염이 0이라거나 규제가 불필요하다고 극단화하지 않았습니다."}], "csatRule": "수능 Anti-Bias 원칙: '총량(total)'과 '1인당(per capita)' 같은 분모·단위 전환을 놓치면 표면 인상에 100% 낚입니다!"}, {"id": "g6_4", "title": "편향 #04 · ‘넌 정말 똑똑해!’ 칭찬이 도전 의식을 키울까?", "biasTag": "긍정 의도 착각 (Good-Intention Bias)", "claimKo": "“아이에게 ‘너는 머리가 정말 똑똑하다’고 재능을 칭찬할수록 어려운 문제에도 더 자신감 있게 도전할 것이다.”", "claimEn": "Claim: Praising children for being naturally smart boosts their willingness to attempt harder tasks.", "tests": [{"id": "t1", "kind": "확증 미끼 (Confirmation Trap)", "text": "‘똑똑하다’는 칭찬을 들은 직후 아이들의 표정이 얼마나 밝아졌는지 사진으로 기록한다.", "correct": false, "why": "칭찬 직후의 기분 좋음만 보면 기존 믿음만 확인하게 됩니다. '어려운 과제 앞에서 실제로 어떤 선택을 하는지'가 빠져 있습니다!"}, {"id": "t2", "kind": "반증 검증 카드 (Falsification Test)", "text": "'재능 칭찬' 그룹과 '노력·전략 칭찬' 그룹에게 다음 단계로 '쉬운 문제'와 '어렵지만 배울 게 많은 문제' 중 하나를 고르게 한다.", "correct": true, "why": "정확합니다! 재능 칭찬을 받은 아이들이 오히려 어려운 도전을 회피하는지(반례 여부)를 행동 선택으로 직접 검증할 수 있습니다."}, {"id": "t3", "kind": "무관 함정 (Irrelevant)", "text": "칭찬을 전혀 받지 못한 학생들의 평균 독서량을 1년간 조사한다.", "correct": false, "why": "'무칭찬 vs 독서량'은 '재능 칭찬이 도전 의식을 키우는가'를 직접 검증하지 못합니다."}], "passage": "When a child aces a quiz, parents naturally want to boost confidence by saying, 'You are so smart!' Yet psychologist Carol Dweck discovered an ironic backlash in classroom trials. Students praised for innate intelligence overwhelmingly chose an easy follow-up puzzle over a challenging one, afraid that a single mistake might strip away their 'smart' label. By contrast, students praised for their effort and strategy eagerly picked tougher tasks, treating errors as useful clues rather than threats to their identity.", "killSentence": "Students praised for innate intelligence overwhelmingly chose an easy follow-up puzzle over a challenging one, afraid that a single mistake might strip away their 'smart' label.", "verdicts": [{"id": "v1", "text": "Praising innate intelligence can discourage challenge-seeking by making mistakes feel like threats to one's label.", "correct": true, "why": "지문 근거 100% 일치! 타고난 지능 칭찬이 '똑똑함 꼬리표 상실 공포'를 낳아 쉬운 문제를 고르게 만드는 역효과를 정확히 짚었습니다."}, {"id": "v2", "text": "Telling students they are naturally gifted encourages them to embrace difficult problems fearlessly.", "correct": false, "tag": "[뇌피셜 투사]", "why": "'칭찬은 무조건 좋은 것'이라는 일상 통념을 투사해, 지문의 ironic backlash를 정반대로 읽은 확증편향 오답입니다!"}, {"id": "v3", "text": "Teachers should avoid giving any positive feedback whatsoever because all praise harms learning.", "correct": false, "tag": "[극단 반전]", "why": "지문은 '노력과 전략에 대한 칭찬'은 도전을 촉진한다고 명시했습니다. 모든 칭찬 금지(all praise harms)는 극단 반전 함정입니다."}], "csatRule": "수능 Anti-Bias 원칙: 지문이 A(재능 칭찬)를 비판하고 B(노력 칭찬)를 대안으로 제시할 때, 'A와 B 둘 다 나쁘다'로 일반화하는 선지를 반드시 경계하세요!"}, {"id": "g6_5", "title": "편향 #05 · 별점 리뷰가 압도적으로 많으면 진실일까?", "biasTag": "군집 동조 & 정보 폭포", "claimKo": "“수백 명이 만장일치에 가깝게 같은 의견이나 별점을 남겼다면, 그 집단 판단은 독립적인 진실에 매우 가깝다.”", "claimEn": "Claim: Near-unanimous agreement among hundreds of online reviewers reliably reflects independent truth.", "tests": [{"id": "t1", "kind": "무관 함정 (Irrelevant)", "text": "온라인 쇼핑몰의 별점 아이콘 색상을 노란색에서 파란색으로 바꿨을 때 클릭률을 비교한다.", "correct": false, "why": "아이콘 색상은 집단 합의가 '독립적 판단인지 모방인지'를 검증하지 못합니다."}, {"id": "t2", "kind": "확증 미끼 (Confirmation Trap)", "text": "별점 4.9점을 받은 인기 베스트셀러 20권의 판매량을 확인한다.", "correct": false, "why": "인기 상품의 판매량만 확인하는 것은 '다수의 선택=진실'이라는 기존 믿음만 되풀이하는 확증 함정입니다!"}, {"id": "t3", "kind": "반증 검증 카드 (Falsification Test)", "text": "똑같은 상품에 '초기 가짜 추천 1개'를 심어 앞사람 점수를 공개한 그룹과, 앞사람 점수를 가리고 독립 평가하게 한 그룹의 최종 순위를 비교한다.", "correct": true, "why": "정확합니다! 앞사람의 신호가 뒤따르는 수백 명의 판단을 눈덩이처럼 왜곡(정보 폭포)하는지 반증할 수 있는 결정적 실험입니다."}], "passage": "We instinctively trust a product or opinion backed by hundreds of agreeing voices, assuming each person weighed the evidence independently. Sociologists, however, warn that visible consensus often reflects an 'information cascade' rather than genuine proof. When early ratings are displayed publicly, later participants frequently doubt their own impressions and simply echo the crowd. In a controlled online study, adding a single artificial positive vote to a random comment boosted its final score by twenty-five percent—showing how fragile early signals can snowball into an illusion of unanimity.", "killSentence": "When early ratings are displayed publicly, later participants frequently doubt their own impressions and simply echo the crowd.", "verdicts": [{"id": "v1", "text": "Visible group consensus can be distorted by early social signals rather than reflecting independent judgment.", "correct": true, "why": "지문 근거 100% 일치! 초기의 작은 신호가 모방(echo the crowd)을 통해 거대한 합의 착각을 만들 수 있음을 정확히 요약했습니다."}, {"id": "v2", "text": "Large crowds on public platforms almost always correct early mistakes through independent reasoning.", "correct": false, "tag": "[뇌피셜 투사]", "why": "'집단 지성은 항상 옳다'는 편견을 투사해, 지문의 정보 폭포(snowball into illusion) 경고를 정반대로 읽은 오답입니다!"}, {"id": "v3", "text": "Online reviews are completely useless unless every reviewer is a certified professional scientist.", "correct": false, "tag": "[극단 반전]", "why": "지문은 '공개된 초기 평점의 연쇄 모방'을 지적할 뿐, 전문가만 리뷰를 써야 한다고 주장하지 않았습니다."}], "csatRule": "수능 Anti-Bias 원칙: 익숙한 긍정 개념(집단 지성·합의)이 나오더라도, 지문 속에 'illusion / cascade / echo' 같은 경고 신호가 뜨면 즉시 극성을 전환하세요!"}, {"id": "g6_6", "title": "편향 #06 · 똑똑할수록 확증편향에 덜 빠질까?", "biasTag": "편향 사각지대 (Bias Blind Spot)", "claimKo": "“논리력과 IQ가 뛰어난 똑똑한 사람일수록 감정적 편견에 흔들리지 않고 확증편향에 훨씬 덜 빠진다.”", "claimEn": "Claim: People with higher cognitive ability are naturally much less vulnerable to confirmation bias.", "tests": [{"id": "t1", "kind": "반증 검증 카드 (Falsification Test)", "text": "인지 능력 점수가 높은 집단과 보통 집단에게 각자 신념에 반대되는 복잡한 통계표를 주고, 누가 더 교묘하게 데이터를 왜곡·합리화하는지 측정한다.", "correct": true, "why": "완벽합니다! 높은 지능이 편향을 없애는지, 아니면 오히려 '자기 믿음을 변호하는 더 정교한 핑계'를 만드는 데 쓰이는지 정면으로 검증합니다!"}, {"id": "t2", "kind": "확증 미끼 (Confirmation Trap)", "text": "IQ가 높은 학생들이 중립적인 수학 퍼즐과 도형 추리 문제를 얼마나 빨리 푸는지 측정한다.", "correct": false, "why": "신념이 걸리지 않은 중립 수학 퍼즐은 '확증편향'을 전혀 시험하지 못합니다. 똑똑함=객관성이라는 착각만 강화합니다!"}, {"id": "t3", "kind": "무관 함정 (Irrelevant)", "text": "참가자들에게 스스로 '나는 남들보다 편견이 적은 편인가?'라고 자기 평가 점수를 적게 한다.", "correct": false, "why": "사람들은 누구나 자신이 객관적이라고 착각(편향 사각지대)하므로 자기 보고만으로는 실제 편향을 검증할 수 없습니다."}], "passage": "It feels reassuring to believe that sharper analytical intelligence automatically protects us from biased reasoning. Yet cognitive scientist Keith Stanovich found virtually zero correlation between high IQ and resistance to confirmation bias—and on emotionally charged topics, smarter participants sometimes showed even stronger bias. Rather than using their superior reasoning to test whether they might be wrong, clever minds often deploy their verbal and statistical skill to invent more elaborate excuses for what they already want to believe. Overcoming bias therefore depends less on raw intelligence than on actively practicing the habit of questioning one's own side.", "killSentence": "clever minds often deploy their verbal and statistical skill to invent more elaborate excuses for what they already want to believe.", "verdicts": [{"id": "v1", "text": "High intelligence alone does not prevent bias, as clever thinkers can use reasoning to defend existing beliefs.", "correct": true, "why": "지문 근거 100% 일치! 높은 지능이 편향을 자동 방어하지 못하며, 오히려 기존 신념을 합리화하는 정교한 변호사로 쓰일 수 있음을 정확히 포착했습니다."}, {"id": "v2", "text": "Individuals with superior statistical skills consistently set aside personal beliefs when reviewing evidence.", "correct": false, "tag": "[뇌피셜 투사]", "why": "'통계·논리력이 높으면 객관적일 것'이라는 직관을 투사해, 지문의 핵심 반전(virtually zero correlation)을 무시한 오답입니다!"}, {"id": "v3", "text": "Developing analytical and verbal skills is harmful because education makes rational thinking impossible.", "correct": false, "tag": "[극단 반전]", "why": "지문은 '지능만으로는 부족하며 자기 측을 의심하는 습관이 필요하다'고 했지, 분석력이나 교육이 해롭다고 하지 않았습니다."}], "csatRule": "수능 Anti-Bias 최종 원칙: '나는 안 속겠지'라는 자신감이 바로 확증편향의 시작입니다. 모든 지문에서 '내 믿음을 깨는 문장'부터 먼저 찾는 습관이 1등급을 만듭니다!"}, {"id": "g6_7", "title": "편향 #07 · 한 유형을 20번 연속 풀면 실력이 더 잘 늘까?", "biasTag": "유창성 착각 (Illusion of Fluency)", "claimKo": "“같은 유형의 문제를 한 번에 20문제씩 몰아서 연속 연습해야 실전 시험에서도 가장 잘 기억난다.”", "claimEn": "Claim: Drilling one single problem type twenty times in a row always produces stronger long-term test scores.", "tests": [{"id": "t1", "kind": "확증 미끼 (Confirmation Trap)", "text": "20문제를 연속으로 푼 직후 학생들에게 '지금 얼마나 잘 이해된 느낌이 드나요?'라고 만족도만 설문한다.", "correct": false, "why": "연습 직후의 '술술 풀리는 기분(유창성)'만 묻는 것은 기존 직관만 확인하는 확증 미끼입니다! 실제 일주일 뒤 실전 점수를 재지 않았습니다."}, {"id": "t2", "kind": "반증 검증 카드 (Falsification Test)", "text": "'한 유형 몰아 풀기(집중 연습)' 팀과 '여러 유형을 무작위로 섞어 풀기(교차 연습)' 팀에게 일주일 뒤 혼합 실전 시험을 치르게 해 점수를 비교한다.", "correct": true, "why": "정확합니다! 연습할 땐 더 헷갈리고 느린 '교차 연습'이 장기 실전 시험에서 오히려 압승하는지 반례를 직접 시험하는 설계입니다."}, {"id": "t3", "kind": "무관 함정 (Irrelevant)", "text": "문제집의 종이 재질과 글자 크기에 따른 학생들의 눈 피로도를 측정한다.", "correct": false, "why": "인쇄 상태는 '집중 연습 vs 교차 연습'의 기억 효과를 검증하지 못합니다."}], "passage": "Students learning a new math formula or grammar rule typically practice one problem type twenty times straight—a method called blocked practice. Because repeating the identical procedure feels smooth and effortless, learners walk away convinced they have mastered it. Yet controlled studies consistently show that 'interleaving'—unpredictably mixing different problem types within a single session—yields far higher scores on delayed tests. Although switching feels slower and more frustrating during study, it trains the brain to diagnose which strategy each problem requires.", "killSentence": "Although switching feels slower and more frustrating during study, it trains the brain to diagnose which strategy each problem requires.", "verdicts": [{"id": "v1", "text": "Mixing different problem types feels harder during practice but builds stronger long-term strategy selection.", "correct": true, "why": "지문 근거 100% 일치! 교차 연습(interleaving)이 연습 중엔 어렵게 느껴져도 전략 진단 능력을 길러 장기 시험 점수를 높인다는 핵심과 정확히 일치합니다."}, {"id": "v2", "text": "Blocked practice leads to superior delayed exam scores because smooth repetition builds lasting diagnostic skill.", "correct": false, "tag": "[뇌피셜 투사]", "why": "연습 중의 편안함('술술 풀리니까 잘 외워지겠지')을 투사해 지문의 정반대 결과를 뒤집어 읽은 확증편향 오답입니다!"}, {"id": "v3", "text": "Students should never review the same concept twice because repetition always destroys memory.", "correct": false, "tag": "[극단 반전]", "why": "지문은 '유형을 섞어서 반복하라(interleaving)'고 했지, 반복 자체를 금지하거나 기억을 파괴한다고 극단화하지 않았습니다."}], "csatRule": "수능 Anti-Bias 원칙: '편안하게 술술 읽히는 느낌(feels smooth)'은 지문에서 흔히 '착각의 신호'로 쓰입니다. 단기 느낌과 장기 결과를 분리하세요!"}, {"id": "g6_8", "title": "편향 #08 · 멀티태스킹을 잘할수록 숙제를 더 빨리 끝낼까?", "biasTag": "디지털 유능감 착각", "claimKo": "“채팅 답장·영상 시청·숙제를 동시에 처리하는 멀티태스킹에 익숙한 사람은 한 가지씩 하는 사람보다 시간 효율이 높다.”", "claimEn": "Claim: Frequent multitaskers process multiple attention-demanding tasks simultaneously and save total time.", "tests": [{"id": "t1", "kind": "반증 검증 카드 (Falsification Test)", "text": "스스로 멀티태스킹 고수라고 답한 학생과 단일 집중 학생 모두에게 방해 알림을 켜고 과제 완료 시간과 정확도를 측정한다.", "correct": true, "why": "정확합니다! '익숙한 사람(고수)'조차 전환 비용 때문에 오히려 더 느리고 오류가 많은지 직접 반증하는 결정적 실험입니다."}, {"id": "t2", "kind": "확증 미끼 (Confirmation Trap)", "text": "멀티태스킹을 즐기는 학생들에게 '동시에 여러 일을 하면 지루하지 않고 효율적인가요?'라고 자기 체감만 물어본다.", "correct": false, "why": "주관적 체감만 물으면 '나는 잘하고 있다'는 기존 착각만 재확인하게 됩니다!"}, {"id": "t3", "kind": "무관 함정 (Irrelevant)", "text": "학생들이 하루 동안 사용하는 스마트폰 배터리 소모량을 기종별로 조사한다.", "correct": false, "why": "배터리 소모량은 인간의 주의 전환 비용과 무관합니다."}], "passage": "Many heavy media users pride themselves on juggling homework, group chats, and video clips simultaneously. Yet neuroscience shows that the human brain cannot truly run two attention-heavy tasks at once; instead, it toggles rapidly back and forth. Every switch imposes a hidden 'restart cost' as the mind reloads context, quietly inflating completion time and error rates. Ironically, laboratory tests found that people who multitask most heavily often perform worse at filtering out distractions and switching cleanly than peers who focus on one task at a time.", "killSentence": "people who multitask most heavily often perform worse at filtering out distractions and switching cleanly than peers who focus on one task at a time.", "verdicts": [{"id": "v1", "text": "What feels like simultaneous multitasking is rapid task-switching that adds hidden restart costs and lowers accuracy.", "correct": true, "why": "지문 근거 100% 일치! 동시 처리가 아니라 빠른 전환(toggles)이며 재시작 비용이 시간과 오류를 늘린다는 내용을 정확히 포착했습니다."}, {"id": "v2", "text": "People who regularly multitask train their brains to filter distractions far better than single-task learners.", "correct": false, "tag": "[뇌피셜 투사]", "why": "'자주 하면 늘겠지'라는 직관을 투사해 지문의 정반대 실험 결과(perform worse)를 뒤집어 읽은 오답입니다!"}, {"id": "v3", "text": "Humans are biologically incapable of walking while listening to simple background music.", "correct": false, "tag": "[극단 반전]", "why": "지문은 '주의를 많이 요구하는 두 과제(two attention-heavy tasks)'의 동시 수행 한계를 말했지, 자동화된 걷기+음악까지 불가능하다고 하지 않았습니다."}], "csatRule": "수능 Anti-Bias 원칙: 지문 속 한정 수식어('attention-heavy tasks')를 놓치면, 일상 반례(걸으며 음악 듣기)를 떠올려 스스로 함정에 빠집니다!"}, {"id": "g6_9", "title": "편향 #09 · 첫인상이 깔끔하고 당당하면 업무 실력도 뛰어날까?", "biasTag": "후광 효과 (Halo Effect)", "claimKo": "“면접에서 옷차림이 단정하고 말투가 당당한 지원자는 실제 분석력·성실성·정확도도 전반적으로 높을 것이다.”", "claimEn": "Claim: A polished appearance and warm first impression reliably predict unrelated analytical and organizational skills.", "tests": [{"id": "t1", "kind": "확증 미끼 (Confirmation Trap)", "text": "면접관이 '첫인상이 좋았다'고 뽑은 사원들에게 면접관이 직접 3개월 뒤 주관적 근무 태도 점수를 매기게 한다.", "correct": false, "why": "같은 면접관이 주관적 점수를 매기면 처음의 호감이 그대로 번져 기존 판단만 정당화하는 확증 오류입니다!"}, {"id": "t2", "kind": "무관 함정 (Irrelevant)", "text": "지원자들이 면접 정장을 구매하는 데 지출한 평균 금액을 조사한다.", "correct": false, "why": "정장 가격은 첫인상과 무관한 업무 역량 간의 상관관계를 검증하지 못합니다."}, {"id": "t3", "kind": "반증 검증 카드 (Falsification Test)", "text": "지원자의 외모와 이름을 가린 '블라인드 업무 샘플 테스트' 점수와 대면 첫인상 점수가 실제로 얼마나 일치하는지 비교한다.", "correct": true, "why": "완벽합니다! 첫인상 정보를 차단한 객관적 실력 평가와 대조해야 후광 효과가 판단을 왜곡하는지 증명할 수 있습니다."}], "passage": "When a candidate enters an interview in a tailored suit and speaks with warm poise, evaluators routinely assume that the person is also punctual, analytical, and deeply trustworthy. Psychologists label this mental shortcut the 'halo effect': one vivid positive trait spills over to tint our judgment of completely unrelated abilities. The identical distortion operates in reverse when a single nervous stumble makes a thoroughly researched report seem sloppy. To judge fairly, hiring committees must score separate criteria blindly rather than trusting a single holistic impression.", "killSentence": "one vivid positive trait spills over to tint our judgment of completely unrelated abilities.", "verdicts": [{"id": "v1", "text": "One striking impression can bias evaluations of unrelated traits, requiring separate and structured assessment criteria.", "correct": true, "why": "지문 근거 100% 일치! 하나의 인상이 무관한 영역까지 물들이는 후광 효과와 항목별 분리 평가 해법을 정확히 요약했습니다."}, {"id": "v2", "text": "An evaluator's holistic first impression generally predicts a candidate's analytical precision accurately.", "correct": false, "tag": "[뇌피셜 투사]", "why": "'첫인상이 정확하다'는 직관을 투사해 지문의 핵심 경고(rather than trusting a single holistic impression)를 반대로 읽은 오답입니다!"}, {"id": "v3", "text": "Positive first impressions distort judgment strongly, whereas negative stumbles rarely affect how audiences judge a report.", "correct": false, "tag": "[부분 반전]", "why": "지문은 'The identical distortion operates in reverse(부정적 방향에서도 똑같이 작동)'라고 명시했습니다."}], "csatRule": "수능 Anti-Bias 원칙: 지문에 'works in reverse / the identical distortion'이 나오면 긍정·부정 양방향 모두 성립한다는 뜻입니다!"}, {"id": "g6_10", "title": "편향 #10 · 뉴스에 자주 나오는 비행기 사고가 자동차보다 더 위험할까?", "biasTag": "가용성 휴리스틱 (Availability Heuristic)", "claimKo": "“뉴스에서 비행기 사고나 상어 공격이 크게 보도될수록, 실제로 그런 사건이 일상 교통사고보다 훨씬 자주·위험하게 일어난다는 증거다.”", "claimEn": "Claim: Events that dominate news broadcasts and leap easily to mind are statistically more probable than routine hazards.", "tests": [{"id": "t1", "kind": "무관 함정 (Irrelevant)", "text": "저녁 뉴스 앵커의 말하기 속도와 시청률의 관계를 분석한다.", "correct": false, "why": "시청률 분석은 실제 사고 발생 확률과 머릿속 회상 용이성의 차이를 검증하지 못합니다."}, {"id": "t2", "kind": "확증 미끼 (Confirmation Trap)", "text": "최근 1년간 전 세계 TV 뉴스에 보도된 항공 사고 영상 클립의 총 재생 시간을 합산한다.", "correct": false, "why": "뉴스 보도량만 세는 것은 '자주 보도됨 = 실제로 흔함'이라는 가용성 편향 자체를 반복하는 함정입니다!"}, {"id": "t3", "kind": "반증 검증 카드 (Falsification Test)", "text": "같은 이동 거리(1억 km)당 항공기 사망률과 승용차 사망률의 실제 통계를 뉴스 보도 빈도와 나란히 비교한다.", "correct": true, "why": "정확합니다! 뉴스의 생생한 노출 빈도와 실제 기저 확률(동일 거리당 사고율)을 대조해야 머릿속 공포의 왜곡을 깰 수 있습니다."}], "passage": "Whenever a dramatic plane crash or shark encounter fills evening news feeds, public anxiety over flying and swimming surges—even though statistical records show that driving to the airport is vastly more hazardous per kilometer. Cognitive psychologists trace this mismatch to the 'availability heuristic': the brain estimates how likely an event is by how effortlessly vivid examples come to mind. Because rare, shocking tragedies are replayed endlessly while millions of safe journeys never make headlines, mental ease of recall routinely masquerades as real probability.", "killSentence": "mental ease of recall routinely masquerades as real probability.", "verdicts": [{"id": "v1", "text": "Vivid media coverage makes rare disasters easy to recall, tricking the brain into overestimating their actual probability.", "correct": true, "why": "지문 근거 100% 일치! 생생한 보도가 회상 용이성을 높여 실제 확률을 과대평가하게 만든다는 핵심을 정확히 짚었습니다."}, {"id": "v2", "text": "The more frequently a hazard appears on televised news, the higher its actual statistical risk per kilometer must be.", "correct": false, "tag": "[뇌피셜 투사]", "why": "뉴스 노출 빈도를 실제 위험도와 동일시하는 가용성 편향을 그대로 적은 오답입니다!"}, {"id": "v3", "text": "People accurately judge highway driving to be far deadlier than air travel because car accidents occur every day.", "correct": false, "tag": "[인과 착각]", "why": "일상적 자동차 사고는 헤드라인에 안 올라오므로(never make headlines) 오히려 사람들이 비행기보다 덜 무섭게 과소평가합니다."}], "csatRule": "수능 Anti-Bias 원칙: 'A masquerades as B (A가 B인 척 가장한다)'는 평가원이 사랑하는 '착각 vs 실체' 구문입니다!"}, {"id": "g6_11", "title": "편향 #11 · 어릴 때 두 언어를 쓰면 머리가 혼란스러워 학업이 느릴까?", "biasTag": "단일언어 고정관념 (Monolingual Myth)", "claimKo": "“어린 시절 두 가지 언어를 동시에 배우면 머릿속 용량이 뒤섞여 집중력과 인지 발달이 뒤처질 것이다.”", "claimEn": "Claim: Managing two languages simultaneously confuses children's minds and weakens their attention control.", "tests": [{"id": "t1", "kind": "확증 미끼 (Confirmation Trap)", "text": "이중언어 아동이 대화 중 두 언어 단어를 섞어 말하는 순간만 영상으로 모아 '혼란의 증거'로 제시한다.", "correct": false, "why": "단어를 섞어 쓰는 표면 현상만 골라 보는 것은 기존 편견만 확인하는 확증 미끼입니다. 실제 주의력·집행 제어 능력을 측정하지 않았습니다!"}, {"id": "t2", "kind": "반증 검증 카드 (Falsification Test)", "text": "가정 환경이 비슷한 이중언어 아동과 단일언어 아동에게 방해 자극을 무시하고 규칙을 빠르게 전환하는 '집행 기능 테스트'를 실시해 비교한다.", "correct": true, "why": "완벽합니다! 두 언어를 조율하는 과정이 혼란을 주는지, 아니면 오히려 주의 전환·방해 차단 능력을 단련시키는지 직접 검증합니다."}, {"id": "t3", "kind": "무관 함정 (Irrelevant)", "text": "전 세계에서 영어를 공용어로 사용하는 국가의 총 숫자를 조사한다.", "correct": false, "why": "공용어 국가 수는 이중언어 아동의 뇌 인지 발달과 무관합니다."}], "passage": "For decades, educators feared that exposing young children to two languages would confuse developing minds and hinder academic growth. Contemporary cognitive neuroscience, however, has overturned that worry. In a bilingual brain, both language networks stay active even while only one language is spoken. Constantly selecting the target word while inhibiting its competitor exercises the brain's executive control system, leaving bilinguals measurably sharper at switching attention and blocking irrelevant distractions than monolinguals.", "killSentence": "Constantly selecting the target word while inhibiting its competitor exercises the brain's executive control system, leaving bilinguals measurably sharper at switching attention...", "verdicts": [{"id": "v1", "text": "Juggling two active language systems strengthens the brain's executive control for attention switching and filtering distractions.", "correct": true, "why": "지문 근거 100% 일치! 경쟁 언어를 억제하고 목표어를 고르는 훈련이 집행 제어망을 단련한다는 핵심과 정확히 일치합니다."}, {"id": "v2", "text": "Keeping two language systems active at once overloads attention and makes bilingual children easier to distract.", "correct": false, "tag": "[뇌피셜 투사]", "why": "'두 개를 쓰면 과부하 걸릴 것'이라는 옛 통념을 투사해 지문의 정반대 결론(sharper at blocking distractions)을 놓친 오답입니다!"}, {"id": "v3", "text": "When bilingual speakers use one language, the brain completely shuts down the other language network to prevent errors.", "correct": false, "tag": "[세부 반전]", "why": "지문은 'both language networks stay active even while only one language is spoken(둘 다 계속 활성화)'이라고 명시했습니다."}], "csatRule": "수능 Anti-Bias 원칙: 'overturned that worry(그 우려를 뒤집었다)' 신호가 뜨는 순간, 도입부 통념과 정반대 방향으로 시야를 고정하세요!"}, {"id": "g6_12", "title": "편향 #12 · 공감이 강할수록 세상을 더 공정하게 도울 수 있을까?", "biasTag": "공감의 스포트라이트 편향", "claimKo": "“감정적 공감 능력이 강할수록 자원 배분과 구호 활동이 언제나 가장 공정하고 효과적으로 이루어진다.”", "claimEn": "Claim: Intense emotional empathy automatically produces the fairest and most effective distribution of social aid.", "tests": [{"id": "t1", "kind": "반증 검증 카드 (Falsification Test)", "text": "'눈에 띄는 피해자 1명의 사진과 사연'을 본 기부 그룹과 '수만 명의 위기 통계'를 본 기부 그룹의 자원 배분 편차를 비교한다.", "correct": true, "why": "정확합니다! 강한 감정이입이 소수의 눈에 띄는 사례에만 자원을 몰아주고 더 큰 위기를 방치하는지 직접 반증하는 실험입니다."}, {"id": "t2", "kind": "확증 미끼 (Confirmation Trap)", "text": "감동적인 사연 영상을 보고 눈물을 흘리며 기부한 사람들의 따뜻한 인터뷰 소감만 수집한다.", "correct": false, "why": "선한 의도와 감동만 수집하면 '공감=무조건 최선'이라는 기존 믿음만 확인하게 됩니다. 자원 배분의 사각지대를 보지 못했습니다!"}, {"id": "t3", "kind": "무관 함정 (Irrelevant)", "text": "자선 단체의 공식 로고 디자인이 기부 홈페이지 체류 시간에 미치는 영향을 조사한다.", "correct": false, "why": "로고 디자인은 공감의 자원 배분 왜곡 여부와 무관합니다."}], "passage": "We naturally praise intense empathy as the purest guide to ethical action, yet moral philosophers warn that unchecked empathy can distort large-scale compassion. Because empathy operates like a narrow spotlight, it illuminates the vivid suffering of one identifiable individual while leaving thousands of statistical victims in the dark. Driven by emotional identification, donors and policymakers often pour disproportionate aid into a single publicized tragedy while neglecting far broader crises. Fair societal compassion therefore requires balancing visceral empathy with impartial, reasoned assessment of scale.", "killSentence": "Fair societal compassion therefore requires balancing visceral empathy with impartial, reasoned assessment of scale.", "verdicts": [{"id": "v1", "text": "Unchecked empathy focuses narrowly on vivid individuals, so fair large-scale aid requires pairing empathy with reasoned assessment.", "correct": true, "why": "지문 근거 100% 일치! 공감의 스포트라이트 한계를 이성적·공정한 규모 평가와 균형 맞춰야 한다는 결론을 정확히 포착했습니다."}, {"id": "v2", "text": "Strong emotional identification ensures that policymakers distribute public funds proportionally across statistical crises.", "correct": false, "tag": "[뇌피셜 투사]", "why": "'공감=공정'이라는 도덕적 직관을 투사해 지문의 정반대 지적(pour disproportionate aid, neglecting broader crises)을 뒤집은 오답입니다!"}, {"id": "v3", "text": "Moral philosophers argue that human societies should eliminate all empathy and ban charitable donations completely.", "correct": false, "tag": "[극단 반전]", "why": "지문은 공감을 없애라는 게 아니라 '이성적 평가와 균형을 맞추라(balancing)'고 했습니다. 전면 폐지(eliminate all)는 극단 반전 함정입니다."}], "csatRule": "수능 Anti-Bias 최종 점검: '비판 = 전면 폐지'가 아닙니다! 평가원은 'A의 한계를 B로 보완·균형(balancing A with B)'하는 절제된 결론을 정답으로 씁니다."}]};
+
+const GAME_META = [
+  { id: 'g1', order: 'GAME 01', icon: '🎯', color: '#e11d48', title: '평가원 출제자 시뮬레이터', eng: 'Trap Architect', stat: '창의력 + 비판사고', desc: '수험생이 아닌 출제 위원이 되어 [반·예·짜·극·상] 블록으로 가장 매혹적인 S급 오답 선지를 설계합니다.', tags: ['역발상 출제', '오답률 시뮬레이션', '12케이스'] },
+  { id: 'g2', order: 'GAME 02', icon: '🕵️', color: '#d97706', title: '미스터리 베팅 수사대', eng: 'Paradox Detective', stat: '호기심 + 가설검증', desc: '역설적 사건 1줄만 보고 칩을 베팅한 뒤, 영문 단서 카드를 한 문장씩 열어 내 직관을 검증합니다.', tags: ['직관 베팅', '편견 파괴', '12사건'] },
+  { id: 'g3', order: 'GAME 03', icon: '🧪', color: '#7c3aed', title: '스키마 융합 연구소', eng: 'Concept Blender', stat: '창의 유추 + 추상화', desc: '서로 다른 분야의 영문 카드 2개를 융합해 공통 스키마를 뽑고, 3번째 낯선 일상 사례까지 연결합니다.', tags: ['이종 융합', '수직 패러프레이징', '12융합'] },
+  { id: 'g4', order: 'GAME 04', icon: '🦋', color: '#059669', title: '나비효과 시뮬레이터', eng: 'What-If Cascade', stat: '시스템 사고 + 설계', desc: '핵심 조건을 극단으로 뒤집었을 때의 1차 반응→2차 역설 부작용을 예측하고 균형 규칙을 설계합니다.', tags: ['조건 비틀기', '인과 연쇄', '12시나리오'] },
+  { id: 'g5', order: 'GAME 05', icon: '🌳', color: '#0284c7', title: '의미 진화 타임머신', eng: 'Metaphor Tree', stat: '언어 호기심 + 다의어', desc: '구체적 어원 뿌리에서 은유를 거쳐 수능 킬러 2·3번 다의어로 진화하는 의미 나무를 복원합니다.', tags: ['어원 이미지', '은유 확장', '12어근'] },
+  { id: 'g6', order: 'GAME 06', icon: '🛡️', color: '#0f766e', title: '확증편향 해체소', eng: 'Bias Breaker Lab', stat: '반증 사고 + Anti-Bias', desc: '직관 스캔→반증 검증 카드 사냥→지문 속 뇌피셜 부검 3단계로 내 편견과 확증편향을 해체합니다.', tags: ['반증 검증', '뇌피셜 차단', '12편향'] }
+];
+
+let state = loadState();
+let currentView = 'hub'; // 'hub' | 'g1'..'g5'
+let currentCaseIdx = { g1: 0, g2: 0, g3: 0, g4: 0, g5: 0, g6: 0 };
+let session = {}; // transient per-case interaction state
+let resetArmed = false;
+
+function defaultState() {
+  return {
+    theme: 'light',
+    studentName: '',
+    completed: { g1: [], g2: [], g3: [], g4: [], g5: [], g6: [] },
+    scores: { creativity: 0, curiosity: 0, thinking: 0 },
+    chips: 200,
+    biasBroken: 0,
+    analogies: {}
+  };
+}
+
+function loadState() {
+  try {
+    const raw = localStorage.getItem(STORAGE_KEY);
+    if (!raw) return defaultState();
+    const parsed = JSON.parse(raw);
+    const base = defaultState();
+    base.theme = parsed.theme || 'light';
+    base.studentName = parsed.studentName || '';
+    base.completed = Object.assign(base.completed, parsed.completed || {});
+    ['g1','g2','g3','g4','g5','g6'].forEach(k => { if (!Array.isArray(base.completed[k])) base.completed[k] = []; });
+    base.scores = Object.assign(base.scores, parsed.scores || {});
+    base.chips = typeof parsed.chips === 'number' ? parsed.chips : 200;
+    base.biasBroken = parsed.biasBroken || 0;
+    base.analogies = parsed.analogies || {};
+    return base;
+  } catch (e) {
+    return defaultState();
+  }
+}
+
+function escapeAttr(str) {
+  return String(str || '').split('&').join('&amp;').split('"').join('&quot;').split('<').join('&lt;').split('>').join('&gt;');
+}
+function saveState() {
+  try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch (e) {}
+}
+
+function totalMissionsCount() {
+  return ['g1','g2','g3','g4','g5','g6'].reduce((acc, g) => acc + DATA[g].length, 0);
+}
+
+function recalcScores() {
+  const r = g => (DATA[g].length ? state.completed[g].length / DATA[g].length : 0);
+  state.scores.creativity = Math.min(100, Math.round(r('g1')*25 + r('g2')*5 + r('g3')*30 + r('g4')*20 + r('g5')*10 + r('g6')*10));
+  state.scores.curiosity  = Math.min(100, Math.round(r('g1')*5 + r('g2')*30 + r('g3')*10 + r('g4')*5 + r('g5')*30 + r('g6')*20));
+  state.scores.thinking   = Math.min(100, Math.round(r('g1')*15 + r('g2')*10 + r('g3')*20 + r('g4')*25 + r('g5')*5 + r('g6')*25));
+}
+
+function markCompleted(gameId, caseId, addCre, addCur, addThk) {
+  if (!state.completed[gameId].includes(caseId)) {
+    state.completed[gameId].push(caseId);
+    recalcScores();
+    saveState();
+  }
+}
+
+function totalCompletedCount() {
+  return ['g1','g2','g3','g4','g5','g6'].reduce((acc, g) => acc + state.completed[g].length, 0);
+}
+
+function applyTheme() {
+  document.documentElement.setAttribute('data-theme', state.theme === 'dark' ? 'dark' : 'light');
+  document.getElementById('themeBtn').textContent = state.theme === 'dark' ? '☀️' : '🌙';
+}
+function toggleTheme() {
+  state.theme = state.theme === 'dark' ? 'light' : 'dark';
+  saveState();
+  applyTheme();
+}
+
+let toastTimer = null;
+function showToast(msg) {
+  const el = document.getElementById('toast');
+  el.textContent = msg;
+  el.classList.add('show');
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => el.classList.remove('show'), 2400);
+}
+
+function renderNav() {
+  const nav = document.getElementById('gameNavInner');
+  const hubTab = `<button class="nav-tab ${currentView === 'hub' ? 'active' : ''}" onclick="switchView('hub')">🏠 전체 허브 <span class="nav-count">${totalCompletedCount()}/${totalMissionsCount()}</span></button>`;
+  const gameTabs = GAME_META.map(g => {
+    const cnt = state.completed[g.id].length;
+    return `<button class="nav-tab ${currentView === g.id ? 'active' : ''}" onclick="switchView('${g.id}')">${g.icon} ${g.order.replace('GAME ','#')} ${g.title} <span class="nav-count">${cnt}/${DATA[g.id].length}</span></button>`;
+  }).join('');
+  nav.innerHTML = hubTab + gameTabs;
+}
+
+function switchView(view) {
+  currentView = view;
+  renderNav();
+  renderMain();
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+function selectCase(gameId, idx) {
+  currentCaseIdx[gameId] = idx;
+  renderMain();
+}
+
+function nextCase(gameId) {
+  const next = currentCaseIdx[gameId] + 1;
+  if (next < DATA[gameId].length) {
+    currentCaseIdx[gameId] = next;
+    renderMain();
+  } else {
+    const order = ['g1','g2','g3','g4','g5','g6'];
+    const gPos = order.indexOf(gameId);
+    if (gPos < order.length - 1) {
+      showToast('🎉 이 게임 12단계 완주! 다음 게임으로 이동합니다!');
+      switchView(order[gPos + 1]);
+    } else {
+      showToast('🏆 6종 통합팩 72미션 완주! 리포트를 확인해 보세요!');
+      switchView('hub');
+    }
+  }
+}
+
+function renderMain() {
+  const root = document.getElementById('appRoot');
+  if (currentView === 'hub') root.innerHTML = renderHub();
+  else if (currentView === 'g1') root.innerHTML = renderGame1();
+  else if (currentView === 'g2') root.innerHTML = renderGame2();
+  else if (currentView === 'g3') root.innerHTML = renderGame3();
+  else if (currentView === 'g4') root.innerHTML = renderGame4();
+  else if (currentView === 'g5') root.innerHTML = renderGame5();
+  else if (currentView === 'g6') root.innerHTML = renderGame6();
+}
+
+/* ==================== HUB VIEW ==================== */
+function renderHub() {
+  const doneAll = totalCompletedCount();
+  const totalAll = totalMissionsCount();
+  const pctAll = totalAll ? Math.round((doneAll / totalAll) * 100) : 0;
+  const rank = pctAll >= 90 ? 'Lv.5 르네상스 전략가' : pctAll >= 65 ? 'Lv.4 스키마 설계자' : pctAll >= 40 ? 'Lv.3 역발상 수사관' : pctAll >= 15 ? 'Lv.2 호기심 탐험가' : 'Lv.1 새싹 사상가';
+
+  const cards = GAME_META.map(g => {
+    const done = state.completed[g.id].length;
+    const tot = DATA[g.id].length;
+    const pct = tot ? Math.round((done / tot) * 100) : 0;
+    return `
+      <article class="hub-card">
+        <div class="hub-bar" style="background:${g.color}"></div>
+        <div>
+          <div class="hub-head">
+            <span class="order-tag" style="background:${g.color}18;color:${g.color}">${g.order} · ${g.stat}</span>
+            <span style="font-size:0.75rem;font-weight:800;color:${done===tot ? 'var(--emerald)' : 'var(--text-muted)'}">${done}/${tot} 완료</span>
+          </div>
+          <div class="hub-title-row">
+            <div class="hub-icon" style="background:${g.color}18">${g.icon}</div>
+            <div>
+              <div class="hub-title">${g.title}</div>
+              <div class="hub-sub">${g.eng}</div>
+            </div>
+          </div>
+        </div>
+        <p class="hub-desc">${g.desc}</p>
+        <div class="tag-row">${g.tags.map(t => `<span class="mini-tag">#${t}</span>`).join('')}</div>
+        <div>
+          <div class="bar-track" style="margin-bottom:10px;"><div class="bar-fill" style="width:${pct}%;background:${g.color}"></div></div>
+          <button class="btn btn-primary" style="width:100%;justify-content:center;" onclick="switchView('${g.id}')">▶ ${done === 0 ? '시작하기' : (done < tot ? '이어서 도전' : '다시 복습하기')}</button>
+        </div>
+      </article>
+    `;
+  }).join('');
+
+  return `
+    <section class="hero-stats">
+      <div class="stat-card">
+        <div class="stat-top"><span>🏆 통합 랭크</span><span>${pctAll}%</span></div>
+        <div class="stat-num" style="font-size:1.15rem;">${rank}</div>
+        <div class="bar-track"><div class="bar-fill" style="width:${pctAll}%;background:linear-gradient(90deg,#1e3a5f,#7c3aed)"></div></div>
+        <div style="font-size:0.74rem;color:var(--text-muted);">${doneAll} / ${totalAll} 미션 클리어</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-top"><span>✨ 창의력 지수</span><span>${state.scores.creativity} / 100</span></div>
+        <div class="stat-num" style="color:var(--violet)">${state.scores.creativity}pt</div>
+        <div class="bar-track"><div class="bar-fill" style="width:${state.scores.creativity}%;background:var(--violet)"></div></div>
+        <div style="font-size:0.74rem;color:var(--text-muted);">역발상 출제 · 이종 유추 · 규칙 설계</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-top"><span>🔍 호기심 지수</span><span>${state.scores.curiosity} / 100</span></div>
+        <div class="stat-num" style="color:var(--amber)">${state.scores.curiosity}pt</div>
+        <div class="bar-track"><div class="bar-fill" style="width:${state.scores.curiosity}%;background:var(--amber)"></div></div>
+        <div style="font-size:0.74rem;color:var(--text-muted);">수사 칩 ${state.chips} · 편견 파괴 ${state.biasBroken}회</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-top"><span>🧠 사고력 지수</span><span>${state.scores.thinking} / 100</span></div>
+        <div class="stat-num" style="color:var(--emerald)">${state.scores.thinking}pt</div>
+        <div class="bar-track"><div class="bar-fill" style="width:${state.scores.thinking}%;background:var(--emerald)"></div></div>
+        <div style="font-size:0.74rem;color:var(--text-muted);">추상 스키마 · 인과 예측 · 문맥 추론</div>
+      </div>
+    </section>
+
+    <div class="callout accent">
+      <strong>💡 수현T 추천 플레이 순서:</strong> <strong>#1 평가원 출제자</strong>로 오답 구조를 거꾸로 꿰뚫고 → <strong>#2 미스터리 수사대</strong>로 호기심·예측 독해를 켠 뒤 → <strong>#3 스키마 융합 → #4 나비효과 → #5 의미 진화 타임머신 → #6 확증편향 해체소</strong> 순으로 완주해 보세요! 특히 <strong>#6</strong>은 수능 독해 중 '뇌피셜 투사'를 막아 주는 Anti-Bias 핵심 훈련입니다.
+    </div>
+
+    <section class="hub-grid">${cards}</section>
+  `;
+}
+
+function renderStageBar(gameId, title, badgeColor) {
+  const list = DATA[gameId];
+  const idx = currentCaseIdx[gameId];
+  const dots = list.map((item, i) => {
+    const isDone = state.completed[gameId].includes(item.id);
+    return `<button class="case-dot ${i===idx?'active':''} ${isDone?'done':''}" onclick="selectCase('${gameId}', ${i})">${i+1}</button>`;
+  }).join('');
+  return `
+    <div class="stage-header">
+      <div>
+        <span class="order-tag" style="background:${badgeColor}18;color:${badgeColor}">${title}</span>
+        <h2 style="font-size:1.12rem;font-weight:900;margin-top:5px;">Case ${idx+1}. ${list[idx].title || list[idx].word}</h2>
+      </div>
+      <div class="stage-dots">${dots}</div>
+    </div>
+  `;
+}
+
+/* ==================== GAME 1: 평가원 출제자 시뮬레이터 ==================== */
+function getG1Sess(id) {
+  if (!session[id]) session[id] = { partA: null, partB: null, simulated: false };
+  return session[id];
+}
+
+function g1PickA(caseId, aId) {
+  const s = getG1Sess(caseId);
+  if (s.simulated) return;
+  s.partA = aId;
+  renderMain();
+}
+function g1PickB(caseId, bId) {
+  const s = getG1Sess(caseId);
+  if (s.simulated) return;
+  s.partB = bId;
+  renderMain();
+}
+function g1RunSim(caseId) {
+  const s = getG1Sess(caseId);
+  if (!s.partA || !s.partB) { showToast('먼저 1단계(미끼 앞부분)와 2단계(함정 비틀기)를 모두 선택하세요!'); return; }
+  s.simulated = true;
+  const item = DATA.g1[currentCaseIdx.g1];
+  const pA = item.partsA.find(x => x.id === s.partA);
+  const pB = item.partsB.find(x => x.id === s.partB);
+  const trapRate = Math.min(92, Math.max(8, pB.power + (pA.bait === 'high' ? 6 : -18)));
+  if (trapRate >= 50) {
+    markCompleted('g1', item.id, 7, 3, 6);
+    showToast(`🎯 가상 오답률 ${trapRate}% 달성! 출제 미션 성공!`);
+  } else {
+    showToast(`오답률 ${trapRate}% — 더 정교한 S급 함정으로 다시 조립해 보세요!`);
+  }
+  renderNav();
+  renderMain();
+}
+function g1ResetCase(caseId) {
+  session[caseId] = { partA: null, partB: null, simulated: false };
+  renderMain();
+}
+
+function renderGame1() {
+  const item = DATA.g1[currentCaseIdx.g1];
+  const s = getG1Sess(item.id);
+  const pA = item.partsA.find(x => x.id === s.partA);
+  const pB = item.partsB.find(x => x.id === s.partB);
+
+  let resultHtml = '';
+  if (s.simulated && pA && pB) {
+    const rate = Math.min(92, Math.max(8, pB.power + (pA.bait === 'high' ? 6 : -18)));
+    const grade = rate >= 72 ? 'S급 킬러 출제위원' : rate >= 45 ? 'A급 정예 출제위원' : 'B급 연습 출제위원';
+    const gColor = rate >= 72 ? 'var(--rose)' : rate >= 45 ? 'var(--amber)' : 'var(--text-muted)';
+    resultHtml = `
+      <div class="sim-meter-box">
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;">
+          <strong>🧪 가상 수험생 100명 시뮬레이션 결과</strong>
+          <span style="font-weight:900;font-size:1.05rem;color:${gColor}">${grade} (오답률 ${rate}%)</span>
+        </div>
+        <div class="sim-bar-wrap"><div class="sim-bar-fill" style="width:${rate}%"></div></div>
+        <p style="font-size:0.86rem;margin-top:8px;"><strong>🔍 함정 코드 분석 (${pB.code}):</strong> ${pB.analysis}</p>
+        <p style="font-size:0.82rem;color:var(--text-sub);margin-top:4px;"><strong>미끼 평가:</strong> ${pA.note}</p>
+        <div class="callout emerald" style="margin-top:10px;margin-bottom:10px;"><strong>🛡️ ${item.dodgeTip}</strong></div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;">
+          <button class="btn" onclick="g1ResetCase('${item.id}')">🔄 다른 함정 조합 실험</button>
+          <button class="btn btn-primary" onclick="nextCase('g1')">다음 케이스 ▶</button>
+        </div>
+      </div>
+    `;
+  }
+
+  return `
+    <div class="stage-shell">
+      ${renderStageBar('g1', 'GAME 01 · 평가원 출제자 시뮬레이터', '#e11d48')}
+      <div class="passage-box">${item.passage}</div>
+      <div class="callout emerald"><strong>✅ 실제 정답 (참고용):</strong> ${item.correct}</div>
+
+      <div class="section-label">📐 STEP 1. 미끼 앞부분(Hook) 선택 — 수험생이 안심하고 읽게 만들 도입부</div>
+      <div class="two-col">
+        ${item.partsA.map(a => `
+          <button class="choice-card ${s.partA===a.id?'selected':''}" ${s.simulated?'disabled':''} onclick="g1PickA('${item.id}','${a.id}')">
+            <div style="font-family:Georgia,serif;font-weight:700;">"${a.text} ..."</div>
+          </button>
+        `).join('')}
+      </div>
+
+      <div class="section-label">⚡ STEP 2. 함정 비틀기(Twist) 조립 — 가장 많은 수험생을 낚을 뒷부분 선택</div>
+      <div class="choice-list">
+        ${item.partsB.map(b => `
+          <button class="choice-card ${s.partB===b.id?'selected':''}" ${s.simulated?'disabled':''} onclick="g1PickB('${item.id}','${b.id}')">
+            <span class="mini-tag" style="margin-right:6px;">${b.code}</span>
+            <span style="font-family:Georgia,serif;">"... ${b.text}"</span>
+          </button>
+        `).join('')}
+      </div>
+
+      <div class="preview-trap">
+        <div style="font-size:0.74rem;font-family:sans-serif;font-weight:800;color:var(--violet);margin-bottom:4px;">📝 내가 조립한 가짜 오답 선지 미리보기</div>
+        ${pA ? pA.text : '<span style="opacity:0.45">[STEP 1 선택]</span>'} ${pB ? pB.text : '<span style="opacity:0.45">[STEP 2 선택]</span>'}
+      </div>
+
+      ${!s.simulated ? `<button class="btn btn-violet" onclick="g1RunSim('${item.id}')">🚀 가상 수험생 100명에게 출제하기!</button>` : resultHtml}
+    </div>
+  `;
+}
+
+/* ==================== GAME 2: 미스터리 베팅 수사대 ==================== */
+function getG2Sess(id) {
+  if (!session[id]) session[id] = { bet: 30, initialPick: null, currentPick: null, revealed: 0, lockedBet: false, submitted: false };
+  return session[id];
+}
+
+function g2SetBet(id, amt) {
+  const s = getG2Sess(id);
+  if (s.lockedBet) return;
+  s.bet = amt;
+  renderMain();
+}
+function g2PickHyp(id, hid) {
+  const s = getG2Sess(id);
+  if (s.submitted) return;
+  if (!s.lockedBet) {
+    s.initialPick = hid;
+    s.currentPick = hid;
+  } else {
+    s.currentPick = hid;
+  }
+  renderMain();
+}
+function g2LockBet(id) {
+  const s = getG2Sess(id);
+  if (!s.initialPick) { showToast('먼저 직관 가설(A/B/C)을 1개 선택하세요!'); return; }
+  s.lockedBet = true;
+  s.revealed = 1; // Clue 1 auto-opens!
+  showToast('🔍 베팅 확정! 영문 단서 #1이 열렸습니다.');
+  renderMain();
+}
+function g2OpenClue(id) {
+  const s = getG2Sess(id);
+  const item = DATA.g2[currentCaseIdx.g2];
+  if (s.revealed < item.clues.length) {
+    s.revealed++;
+    renderMain();
+  }
+}
+function g2Submit(id) {
+  const s = getG2Sess(id);
+  if (s.submitted) return;
+  const item = DATA.g2[currentCaseIdx.g2];
+  const cluesUsed = s.revealed;
+  s.submitted = true;
+  s.revealed = item.clues.length;
+  const chosen = item.hypotheses.find(h => h.id === s.currentPick);
+  const pivoted = s.initialPick !== s.currentPick;
+  if (chosen && chosen.correct) {
+    const mult = cluesUsed <= 2 ? 2 : 1.5;
+    const gain = Math.round(s.bet * mult);
+    state.chips += gain;
+    if (pivoted) { state.biasBroken++; showToast(`💥 편견 파괴 성공! +${gain} 칩 획득!`); }
+    else showToast(`🎉 수사 적중! +${gain} 칩 획득!`);
+    markCompleted('g2', item.id, 3, 8, 6);
+  } else {
+    state.chips = Math.max(0, state.chips - s.bet);
+    showToast(`😅 추리 빗나감 (-${s.bet} 칩). Kill-Sentence를 확인해 보세요!`);
+    saveState();
+  }
+  renderNav();
+  renderMain();
+}
+function g2Retry(id) {
+  session[id] = { bet: 30, initialPick: null, currentPick: null, revealed: 0, lockedBet: false, submitted: false };
+  renderMain();
+}
+
+function renderGame2() {
+  const item = DATA.g2[currentCaseIdx.g2];
+  const s = getG2Sess(item.id);
+  const chosen = item.hypotheses.find(h => h.id === s.currentPick);
+
+  const cluesHtml = s.lockedBet ? `
+    <div class="section-label">🗂️ 영문 수사 단서 파일 (${s.revealed} / ${item.clues.length} 열람)</div>
+    ${item.clues.map((c, i) => {
+      if (i < s.revealed) {
+        return `
+          <div class="clue-card ${s.submitted && c.kill ? 'kill' : ''}">
+            <div style="font-size:0.72rem;font-weight:800;color:var(--text-muted);margin-bottom:3px;">CLUE #${i+1} ${s.submitted && c.kill ? '⚡ KILL-SENTENCE' : ''}</div>
+            <div style="font-family:Georgia,serif;font-size:0.95rem;">${c.en}</div>
+            ${s.submitted ? `<div style="font-size:0.8rem;color:var(--text-sub);margin-top:4px;">${c.ko}</div>` : ''}
+          </div>
+        `;
+      }
+      return `
+        <div class="clue-card locked">
+          <span style="font-size:0.83rem;font-weight:700;">🔒 CLUE #${i+1} (잠김 — 영문 문장 단서)</span>
+          ${i === s.revealed && !s.submitted ? `<button class="btn btn-sm btn-amber" onclick="g2OpenClue('${item.id}')">🔓 단서 열기</button>` : '<span style="font-size:0.74rem;color:var(--text-muted);">순서대로 열람</span>'}
+        </div>
+      `;
+    }).join('')}
+  ` : '';
+
+  const verdictHtml = s.submitted ? `
+    <div class="callout ${chosen && chosen.correct ? 'emerald' : 'rose'}" style="margin-top:12px;">
+      <strong>${chosen && chosen.correct ? '✅ 사건 해결 완료!' : '❌ 아쉽지만 추리가 빗나갔습니다.'}</strong>
+      ${s.initialPick !== s.currentPick && chosen && chosen.correct ? '<span class="pill" style="margin-left:6px;">💥 편견 파괴 배지!</span>' : ''}
+      <p style="margin-top:6px;"><strong>🧠 핵심 원리:</strong> ${item.insight}</p>
+      <div style="display:flex;gap:8px;margin-top:10px;flex-wrap:wrap;">
+        <button class="btn btn-sm" onclick="g2Retry('${item.id}')">🔄 다시 수사</button>
+        <button class="btn btn-sm btn-primary" onclick="nextCase('g2')">다음 사건 ▶</button>
+      </div>
+    </div>
+  ` : '';
+
+  return `
+    <div class="stage-shell">
+      ${renderStageBar('g2', 'GAME 02 · 미스터리 베팅 수사대', '#d97706')}
+      <div class="callout amber">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:5px;">
+          <strong>🕵️ 미스터리 사건 브리핑</strong>
+          <span style="font-weight:900;color:var(--amber);">🪙 보유 칩: ${state.chips}</span>
+        </div>
+        <div style="font-size:0.96rem;font-weight:800;">${item.mystery}</div>
+      </div>
+
+      <div class="section-label">${!s.lockedBet ? '1단계 · 내 직관에 베팅하기 (단서 열기 전)' : '📌 수사 중 — 단서를 읽고 가설을 유지하거나 수정할 수 있습니다!'}</div>
+      <div class="choice-list">
+        ${item.hypotheses.map((h, i) => {
+          let cls = '';
+          if (s.submitted) {
+            if (h.correct) cls = 'correct';
+            else if (s.currentPick === h.id) cls = 'wrong';
+          } else if (s.currentPick === h.id) {
+            cls = 'selected';
+          }
+          return `
+            <button class="choice-card ${cls}" ${s.submitted?'disabled':''} onclick="g2PickHyp('${item.id}','${h.id}')">
+              <strong>가설 ${['A','B','C'][i]}.</strong> ${h.text}
+              ${s.lockedBet && s.initialPick === h.id && s.currentPick !== h.id ? '<span class="mini-tag" style="margin-left:6px;">초기 직관</span>' : ''}
+            </button>
+          `;
+        }).join('')}
+      </div>
+
+      ${!s.lockedBet ? `
+        <div class="bet-row">
+          <span style="font-size:0.82rem;font-weight:800;">베팅 칩:</span>
+          ${[10,30,50].map(amt => `<button class="bet-chip ${s.bet===amt?'active':''}" onclick="g2SetBet('${item.id}',${amt})">🪙 ${amt}</button>`).join('')}
+          <button class="btn btn-amber" onclick="g2LockBet('${item.id}')">🎲 베팅 확정 & 단서 수사 시작</button>
+        </div>
+      ` : ''}
+
+      ${cluesHtml}
+
+      ${s.lockedBet && !s.submitted ? `
+        <div style="margin-top:12px;display:flex;gap:8px;flex-wrap:wrap;">
+          <button class="btn btn-primary" onclick="g2Submit('${item.id}')">⚖️ 최종 수사 결론 제출!</button>
+        </div>
+      ` : ''}
+      ${verdictHtml}
+    </div>
+  `;
+}
+
+/* ==================== GAME 3: 스키마 융합 연구소 ==================== */
+function getG3Sess(id) {
+  if (!session[id]) session[id] = { schemaPick: null, schemaDone: false, bridgePick: null, bridgeDone: false };
+  return session[id];
+}
+
+function g3PickSchema(id, sid) {
+  const s = getG3Sess(id);
+  if (s.schemaDone) return;
+  const item = DATA.g3[currentCaseIdx.g3];
+  s.schemaPick = sid;
+  const chosen = item.schemas.find(x => x.id === sid);
+  if (chosen.correct) {
+    s.schemaDone = true;
+    showToast('🧪 공통 스키마 추출 성공! 이제 3번째 일상 사례를 연결하세요!');
+  } else {
+    showToast(`⚠️ 함정 주의! ${chosen.trap}`);
+  }
+  renderMain();
+}
+
+function g3PickBridge(id, brid) {
+  const s = getG3Sess(id);
+  if (s.bridgeDone) return;
+  const item = DATA.g3[currentCaseIdx.g3];
+  s.bridgePick = brid;
+  const chosen = item.bridges.find(x => x.id === brid);
+  if (chosen.correct) {
+    s.bridgeDone = true;
+    markCompleted('g3', item.id, 7, 4, 7);
+    showToast('✨ 3중 이종 개념 융합 완료!');
+    renderNav();
+  } else {
+    showToast('🤔 구조가 조금 다릅니다. 다시 비교해 보세요!');
+  }
+  renderMain();
+}
+
+function g3SaveAnalogy(id) {
+  const el = document.getElementById('analogyInput_' + id);
+  if (!el) return;
+  state.analogies[id] = el.value.trim();
+  saveState();
+  showToast('💡 나만의 창의 비유가 아이디어 보관함에 저장되었습니다!');
+}
+
+function renderGame3() {
+  const item = DATA.g3[currentCaseIdx.g3];
+  const s = getG3Sess(item.id);
+  const savedAnalogy = state.analogies[item.id] || '';
+
+  return `
+    <div class="stage-shell">
+      ${renderStageBar('g3', 'GAME 03 · 스키마 융합 연구소', '#7c3aed')}
+      <div class="two-col">
+        <div class="passage-box" style="margin-bottom:0;border-left-color:#2563eb;">
+          <div style="font-family:sans-serif;font-size:0.74rem;font-weight:800;color:#2563eb;margin-bottom:5px;">PORT A · ${item.domainA}</div>
+          ${item.textA}
+        </div>
+        <div class="passage-box" style="margin-bottom:0;border-left-color:#7c3aed;">
+          <div style="font-family:sans-serif;font-size:0.74rem;font-weight:800;color:#7c3aed;margin-bottom:5px;">PORT B · ${item.domainB}</div>
+          ${item.textB}
+        </div>
+      </div>
+
+      <div class="section-label">⚗️ STEP 1. 두 지문을 관통하는 공통 스키마(상위 원리) 융합하기</div>
+      <div class="choice-list">
+        ${item.schemas.map(sc => {
+          let cls = '';
+          if (s.schemaPick === sc.id) cls = sc.correct ? 'correct' : 'wrong';
+          else if (s.schemaDone && sc.correct) cls = 'correct';
+          return `
+            <button class="choice-card ${cls}" ${s.schemaDone?'disabled':''} onclick="g3PickSchema('${item.id}','${sc.id}')">
+              ${sc.text}
+              ${s.schemaPick === sc.id && !sc.correct ? `<div style="font-size:0.76rem;color:var(--rose);margin-top:4px;">❌ ${sc.trap}</div>` : ''}
+            </button>
+          `;
+        }).join('')}
+      </div>
+
+      ${s.schemaDone ? `
+        <div class="section-label">🌉 STEP 2. 창의적 전이 — 똑같은 원리가 작동하는 3번째 낯선 사례 연결!</div>
+        <div class="choice-list">
+          ${item.bridges.map(br => {
+            let cls = '';
+            if (s.bridgePick === br.id) cls = br.correct ? 'correct' : 'wrong';
+            else if (s.bridgeDone && br.correct) cls = 'correct';
+            return `
+              <button class="choice-card ${cls}" ${s.bridgeDone?'disabled':''} onclick="g3PickBridge('${item.id}','${br.id}')">
+                ${br.text}
+                ${(s.bridgePick === br.id || (s.bridgeDone && br.correct)) ? `<div style="font-size:0.78rem;margin-top:4px;color:${br.correct?'var(--emerald)':'var(--rose)'};">${br.correct?'✅':'❌'} ${br.why}</div>` : ''}
+              </button>
+            `;
+          }).join('')}
+        </div>
+      ` : ''}
+
+      ${s.bridgeDone ? `
+        <div class="callout violet">
+          <strong>✏️ STEP 3 (선택 · 창의 보너스). ${item.analogyPrompt}</strong>
+          <div style="display:flex;gap:8px;margin-top:8px;">
+            <input id="analogyInput_${item.id}" class="text-input" value="${escapeAttr(savedAnalogy)}" placeholder="예: 자동 사냥 게임은 무균 놀이터와 같다..." />
+            <button class="btn btn-violet" onclick="g3SaveAnalogy('${item.id}')">저장</button>
+          </div>
+          <div style="margin-top:10px;">
+            <button class="btn btn-primary" onclick="nextCase('g3')">다음 융합 실험 ▶</button>
+          </div>
+        </div>
+      ` : ''}
+    </div>
+  `;
+}
+
+/* ==================== GAME 4: 나비효과 시뮬레이터 ==================== */
+function getG4Sess(id) {
+  if (!session[id]) session[id] = { step: 1, picks: [null, null, null], meters: [60, 60, 60], done: false };
+  return session[id];
+}
+
+function g4Choose(id, stepNum, optIdx) {
+  const s = getG4Sess(id);
+  if (s.step !== stepNum || s.done) return;
+  const item = DATA.g4[currentCaseIdx.g4];
+  const stObj = stepNum === 1 ? item.stage1 : (stepNum === 2 ? item.stage2 : item.stage3);
+  const opt = stObj.opts[optIdx];
+  s.picks[stepNum - 1] = optIdx;
+  if (opt.correct) {
+    s.meters = s.meters.map((v, i) => Math.max(5, Math.min(100, v + opt.delta[i])));
+    if (stepNum < 3) {
+      s.step++;
+      showToast(`🦋 STEP ${stepNum} 인과 예측 성공! 다음 파급 단계로!`);
+    } else {
+      s.done = true;
+      markCompleted('g4', item.id, 6, 4, 8);
+      showToast('🌿 시스템 균형 복원 완료!');
+      renderNav();
+    }
+  } else {
+    showToast('⚠️ 현실의 인센티브와 시스템 반응을 다시 생각해 보세요!');
+  }
+  renderMain();
+}
+
+function renderGame4() {
+  const item = DATA.g4[currentCaseIdx.g4];
+  const s = getG4Sess(item.id);
+  const meterNames = ['⚖️ 시스템 안정성', '🤝 공정성·공익', '🌱 장기 역량'];
+  const meterColors = ['#2563eb', '#059669', '#7c3aed'];
+
+  const renderStage = (num, obj) => {
+    if (s.step < num && !s.done) return '';
+    const locked = s.step > num || s.done;
+    return `
+      <div class="section-label">${obj.q}</div>
+      <div class="choice-list">
+        ${obj.opts.map((o, i) => {
+          let cls = '';
+          if (locked && o.correct) cls = 'correct';
+          else if (s.picks[num-1] === i && !o.correct) cls = 'wrong';
+          return `<button class="choice-card ${cls}" ${locked?'disabled':''} onclick="g4Choose('${item.id}',${num},${i})">${o.text}</button>`;
+        }).join('')}
+      </div>
+    `;
+  };
+
+  return `
+    <div class="stage-shell">
+      ${renderStageBar('g4', 'GAME 04 · 나비효과 시뮬레이터', '#059669')}
+      <div class="passage-box">${item.context}</div>
+      <div class="callout amber"><strong>⚡ ${item.flip}</strong></div>
+
+      <div class="sys-meters">
+        ${meterNames.map((nm, i) => `
+          <div class="sys-meter">
+            <div class="sys-meter-head"><span>${nm}</span><span>${s.meters[i]}%</span></div>
+            <div class="bar-track"><div class="bar-fill" style="width:${s.meters[i]}%;background:${meterColors[i]}"></div></div>
+          </div>
+        `).join('')}
+      </div>
+
+      ${renderStage(1, item.stage1)}
+      ${renderStage(2, item.stage2)}
+      ${renderStage(3, item.stage3)}
+
+      ${s.done ? `
+        <div class="callout emerald">
+          <strong>📚 핵심 시스템 법칙:</strong> ${item.law}
+          <div style="margin-top:10px;"><button class="btn btn-primary" onclick="nextCase('g4')">다음 시나리오 ▶</button></div>
+        </div>
+      ` : ''}
+    </div>
+  `;
+}
+
+/* ==================== GAME 5: 의미 진화 타임머신 ==================== */
+function getG5Sess(id) {
+  if (!session[id]) session[id] = { leapDone: false, leapPick: null, sentDone: [false, false], sentWrong: [false, false] };
+  return session[id];
+}
+
+function g5PickLeap(id, idx) {
+  const s = getG5Sess(id);
+  if (s.leapDone) return;
+  const item = DATA.g5[currentCaseIdx.g5];
+  s.leapPick = idx;
+  if (item.leapOpts[idx].correct) {
+    s.leapDone = true;
+    showToast('🌳 은유 진화 가지가 열렸습니다! 이제 실전 예문 2개를 연결하세요!');
+  } else {
+    showToast('🤔 물리적 뿌리 이미지의 방향을 다시 떠올려 보세요!');
+  }
+  renderMain();
+}
+
+function g5MatchSent(id, sIdx, brId) {
+  const s = getG5Sess(id);
+  if (s.sentDone[sIdx]) return;
+  const item = DATA.g5[currentCaseIdx.g5];
+  if (item.sentences[sIdx].target === brId) {
+    s.sentDone[sIdx] = true;
+    s.sentWrong[sIdx] = false;
+    if (s.sentDone[0] && s.sentDone[1]) {
+      markCompleted('g5', item.id, 4, 8, 6);
+      showToast(`✨ '${item.word}' 의미 진화 트리 완성!`);
+      renderNav();
+    } else {
+      showToast('✅ 정확한 문맥 매칭!');
+    }
+  } else {
+    s.sentWrong[sIdx] = true;
+    showToast('❌ 문맥이 다른 가지입니다! 앞뒤 단어를 다시 보세요.');
+  }
+  renderMain();
+}
+
+function renderGame5() {
+  const item = DATA.g5[currentCaseIdx.g5];
+  const s = getG5Sess(item.id);
+  const allDone = s.leapDone && s.sentDone[0] && s.sentDone[1];
+
+  return `
+    <div class="stage-shell">
+      ${renderStageBar('g5', 'GAME 05 · 의미 진화 타임머신', '#0284c7')}
+
+      <div class="tree-visual">
+        <div style="font-size:0.75rem;font-weight:800;color:var(--text-muted);margin-bottom:6px;">🌱 어원 뿌리: ${item.etym}</div>
+        <div class="root-node">${item.word}</div>
+        <div style="font-size:0.86rem;font-weight:700;margin-top:8px;color:var(--text);">${item.rootImg}</div>
+        <div class="branch-grid">
+          ${item.branches.map(b => `
+            <div class="branch-node ${s.leapDone ? 'unlocked' : ''}">
+              <div style="font-size:0.72rem;font-weight:800;color:var(--emerald);">${b.label}</div>
+              <div style="font-size:0.88rem;font-weight:800;margin-top:3px;">${s.leapDone ? b.meaning : '🔒 은유 도약을 해금하면 의미가 열립니다'}</div>
+            </div>
+          `).join('')}
+        </div>
+      </div>
+
+      <div class="section-label">⏳ STEP 1. 은유적 의미 도약 추리 — ${item.leapQ}</div>
+      <div class="choice-list">
+        ${item.leapOpts.map((o, i) => {
+          let cls = '';
+          if (s.leapDone && o.correct) cls = 'correct';
+          else if (s.leapPick === i && !o.correct) cls = 'wrong';
+          return `<button class="choice-card ${cls}" ${s.leapDone?'disabled':''} onclick="g5PickLeap('${item.id}',${i})">${o.text}</button>`;
+        }).join('')}
+      </div>
+
+      ${s.leapDone ? `
+        <div class="section-label">🔍 STEP 2. 고1~2 실전 문맥 스캐너 — 각 예문이 어느 진화 가지인지 연결하세요!</div>
+        ${item.sentences.map((st, idx) => `
+          <div class="passage-box" style="margin-bottom:10px;border-left-color:${s.sentDone[idx]?'var(--emerald)':'var(--accent)'};">
+            <div style="margin-bottom:8px;"><strong>예문 ${idx+1}.</strong> ${st.en}</div>
+            ${s.sentDone[idx]
+              ? `<div style="font-family:sans-serif;font-size:0.82rem;color:var(--emerald);font-weight:700;">✅ 매칭 완료! (${item.branches.find(b=>b.id===st.target).label}) — ${st.ko}</div>`
+              : `<div style="display:flex;gap:8px;flex-wrap:wrap;">
+                  ${item.branches.map(b => `<button class="btn btn-sm" onclick="g5MatchSent('${item.id}',${idx},'${b.id}')">${b.label}: ${b.meaning}</button>`).join('')}
+                 </div>
+                 ${s.sentWrong[idx] ? '<div style="font-family:sans-serif;font-size:0.76rem;color:var(--rose);margin-top:5px;">다시 확인해 보세요!</div>' : ''}`
+            }
+          </div>
+        `).join('')}
+      ` : ''}
+
+      ${allDone ? `
+        <div class="callout emerald">
+          <strong>🎉 '${item.word}' 다의어 네트워크 완전 정복!</strong>
+          <div style="margin-top:9px;"><button class="btn btn-primary" onclick="nextCase('g5')">다음 어근 타임머신 ▶</button></div>
+        </div>
+      ` : ''}
+    </div>
+  `;
+}
+
+
+/* ==================== GAME 6: 확증편향 해체소 (Bias Breaker Lab) ==================== */
+function getG6Sess(id) {
+  if (!session[id]) session[id] = { gut: null, testPick: null, testDone: false, testTried: [], verdictPick: null, verdictDone: false };
+  return session[id];
+}
+
+function g6PickGut(id, stance) {
+  const s = getG6Sess(id);
+  if (s.gut) return;
+  s.gut = stance; // 'agree' | 'doubt'
+  showToast(stance === 'agree'
+    ? '📡 직관 레이더 기록 완료! 이제 내 직관을 깨뜨릴 "반증 카드"를 찾아보세요.'
+    : '🛡️ 의심 센서 ON! 이제 실제로 검증할 "반증 카드"를 골라 보세요.');
+  renderMain();
+}
+
+function g6PickTest(id, tid) {
+  const s = getG6Sess(id);
+  if (s.testDone) return;
+  const item = DATA.g6[currentCaseIdx.g6];
+  s.testPick = tid;
+  if (!s.testTried.includes(tid)) s.testTried.push(tid);
+  const chosen = item.tests.find(x => x.id === tid);
+  if (chosen.correct) {
+    s.testDone = true;
+    showToast('🔬 반증 검증 카드 적중! 이제 영어 지문 속 뇌피셜을 부검하세요!');
+  } else {
+    showToast('⚠️ 확증편향 경보! 내 믿음을 확인만 하는 카드 대신 반증할 카드를 고르세요.');
+  }
+  renderMain();
+}
+
+function g6PickVerdict(id, vid) {
+  const s = getG6Sess(id);
+  if (s.verdictDone) return;
+  const item = DATA.g6[currentCaseIdx.g6];
+  s.verdictPick = vid;
+  const chosen = item.verdicts.find(x => x.id === vid);
+  if (chosen.correct) {
+    s.verdictDone = true;
+    const wasNew = !state.completed.g6.includes(item.id);
+    markCompleted('g6', item.id, 5, 7, 8);
+    if (wasNew) {
+      state.biasBroken = (state.biasBroken || 0) + 1;
+      saveState();
+    }
+    showToast('💥 확증편향 해체 완료! Anti-Bias 내성이 상승했습니다!');
+    renderNav();
+  } else {
+    showToast(`🚨 ${chosen.tag || '오답'} 함정에 걸렸습니다! 지문의 근거 문장을 다시 확인하세요.`);
+  }
+  renderMain();
+}
+
+function renderGame6() {
+  const item = DATA.g6[currentCaseIdx.g6];
+  const s = getG6Sess(item.id);
+
+  return `
+    <div class="stage-shell">
+      ${renderStageBar('g6', 'GAME 06 · 확증편향 해체소 (Bias Breaker Lab)', '#0f766e')}
+
+      <div class="callout rose">
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px;margin-bottom:5px;">
+          <strong>🧠 흔한 통념 / 의심할 주장</strong>
+          <span class="mini-tag" style="color:var(--rose);border-color:rgba(225,29,72,0.3);">${item.biasTag}</span>
+        </div>
+        <div style="font-size:0.98rem;font-weight:900;margin-bottom:4px;">${item.claimKo}</div>
+        <div style="font-family:Georgia,serif;font-size:0.86rem;color:var(--text-sub);">${item.claimEn}</div>
+      </div>
+
+      <div class="section-label">📡 STEP 1. 내 직관 솔직히 노출하기 (점수 감점 없음 · 자기 메타인지)</div>
+      <div class="two-col">
+        <button class="choice-card ${s.gut==='agree'?'selected':''}" ${s.gut?'disabled':''} onclick="g6PickGut('${item.id}','agree')">
+          <strong>👍 솔직히 그럴 것 같다</strong>
+          <div style="font-size:0.78rem;color:var(--text-muted);margin-top:3px;">내 경험·상식에 비춰 보면 맞는 말처럼 들린다.</div>
+        </button>
+        <button class="choice-card ${s.gut==='doubt'?'selected':''}" ${s.gut?'disabled':''} onclick="g6PickGut('${item.id}','doubt')">
+          <strong>🤨 잠깐, 반례가 있을 것 같다</strong>
+          <div style="font-size:0.78rem;color:var(--text-muted);margin-top:3px;">조건이나 예외를 따져 봐야 진짜인지 알 수 있다.</div>
+        </button>
+      </div>
+
+      ${s.gut ? `
+        <div class="section-label">🔬 STEP 2. 반증 검증 카드 사냥 — 이 주장이 '거짓일 수도 있음'을 진짜로 시험할 조사는?</div>
+        <div class="choice-list">
+          ${item.tests.map(t => {
+            const tried = s.testTried.includes(t.id);
+            let cls = '';
+            if (s.testDone && t.correct) cls = 'correct';
+            else if (tried && !t.correct) cls = 'wrong';
+            return `
+              <button class="choice-card ${cls}" ${s.testDone?'disabled':''} onclick="g6PickTest('${item.id}','${t.id}')">
+                <div>${t.text}</div>
+                ${(tried || (s.testDone && t.correct)) ? `<div style="font-size:0.78rem;margin-top:5px;color:${t.correct?'var(--emerald)':'var(--rose)'};"><strong>${t.correct ? '✅ [반증 성공]' : '❌ [' + t.kind + ']'}</strong> ${t.why}</div>` : ''}
+              </button>
+            `;
+          }).join('')}
+        </div>
+      ` : ''}
+
+      ${s.testDone ? `
+        <div class="section-label">📖 STEP 3. 지문 속 뇌피셜 부검 — 내 상식을 끄고 오직 '영어 지문 근거'로만 살아남는 문장을 고르세요!</div>
+        <div class="passage-box">${item.passage}</div>
+        <div class="choice-list">
+          ${item.verdicts.map(v => {
+            let cls = '';
+            if (s.verdictDone && v.correct) cls = 'correct';
+            else if (s.verdictPick === v.id && !v.correct) cls = 'wrong';
+            return `
+              <button class="choice-card ${cls}" ${s.verdictDone?'disabled':''} onclick="g6PickVerdict('${item.id}','${v.id}')">
+                <div style="font-family:Georgia,serif;">${v.text}</div>
+                ${(s.verdictPick === v.id || (s.verdictDone && v.correct)) ? `<div style="font-size:0.79rem;margin-top:5px;color:${v.correct?'var(--emerald)':'var(--rose)'};"><strong>${v.correct ? '✅ [지문 100% 일치]' : '🚨 ' + v.tag}</strong> ${v.why}</div>` : ''}
+              </button>
+            `;
+          }).join('')}
+        </div>
+      ` : ''}
+
+      ${s.verdictDone ? `
+        <div class="callout emerald">
+          <div><strong>⚡ Kill-Sentence:</strong> <span style="font-family:Georgia,serif;font-style:italic;">"${item.killSentence}"</span></div>
+          <div style="margin-top:6px;"><strong>🛡️ ${item.csatRule}</strong></div>
+          <div style="margin-top:10px;"><button class="btn btn-primary" onclick="nextCase('g6')">다음 확증편향 해체 ▶</button></div>
+        </div>
+      ` : ''}
+    </div>
+  `;
+}
+
+/* ==================== 리포트 모달 ==================== */
+function openReportModal() {
+  resetArmed = false;
+  document.getElementById('resetBtn').textContent = '🗑️ 진행도 초기화';
+  document.getElementById('studentNameInput').value = state.studentName || '';
+  buildReport();
+  document.getElementById('reportModal').classList.add('open');
+}
+function closeReportModal() {
+  document.getElementById('reportModal').classList.remove('open');
+}
+function updateStudentName() {
+  state.studentName = document.getElementById('studentNameInput').value;
+  saveState();
+  buildReport();
+}
+function buildReport() {
+  const d = new Date();
+  const today = `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+  const name = (state.studentName || '').trim() || '(이름/반 미입력)';
+  const lines = GAME_META.map(g => `• ${g.order} ${g.title}: ${state.completed[g.id].length}/${DATA[g.id].length} 완료`);
+  const myAnalogies = Object.entries(state.analogies || {}).filter(([k,v]) => v);
+  const analogyLines = myAnalogies.length
+    ? ['[나만의 창의 비유 기록]', ...myAnalogies.map(([k,v]) => `  - ${v}`)]
+    : [];
+  const text = [
+    '[얼룩말영어학원 ZEBRA THINK ARCADE 리포트]',
+    `📅 날짜: ${today} | 👤 학생: ${name}`,
+    `🏆 종합 클리어: ${totalCompletedCount()}/${totalMissionsCount()}미션`,
+    `✨ 창의력 ${state.scores.creativity}pt | 🔍 호기심 ${state.scores.curiosity}pt | 🧠 사고력 ${state.scores.thinking}pt`,
+    `🪙 수사 칩: ${state.chips} | 💥 편견 파괴: ${state.biasBroken}회`,
+    '--------------------------------',
+    ...lines,
+    ...(analogyLines.length ? ['--------------------------------', ...analogyLines] : []),
+    '--------------------------------',
+    '수현T 확인 부탁드립니다 ^^'
+  ].join('\n');
+  document.getElementById('reportText').value = text;
+}
+function copyReport() {
+  const ta = document.getElementById('reportText');
+  ta.select();
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(ta.value).then(() => showToast('📋 리포트가 복사되었습니다!'));
+  } else {
+    document.execCommand('copy');
+    showToast('📋 리포트가 복사되었습니다!');
+  }
+}
+function safeReset() {
+  const btn = document.getElementById('resetBtn');
+  if (!resetArmed) {
+    resetArmed = true;
+    btn.textContent = '⚠️ 한 번 더 클릭하면 초기화';
+    return;
+  }
+  const keepTheme = state.theme;
+  state = defaultState();
+  state.theme = keepTheme;
+  session = {};
+  currentCaseIdx = { g1: 0, g2: 0, g3: 0, g4: 0, g5: 0, g6: 0 };
+  saveState();
+  closeReportModal();
+  renderNav();
+  renderMain();
+  showToast('🗑️ 모든 진행도를 초기화했습니다.');
+}
+
+document.getElementById('reportModal').addEventListener('click', e => {
+  if (e.target.id === 'reportModal') closeReportModal();
+});
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape') closeReportModal();
+});
+
+recalcScores();
+applyTheme();
+renderNav();
+renderMain();
+</script>
+</body>
+</html>
